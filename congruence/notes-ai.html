@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2026-01-11-congruence-3-notes-ai.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-01-11T17:10:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2026-01-11-congruence-3-notes-ai.png" />
 <meta property="twitter:title" content="Notes &amp; AI" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -84,25 +118,25 @@
 
 <p>There is a notes view you can reach within the app, but that’s not why I love this feature. Here’s the list of notes (you can see some are tagged priority/sticky at the top):</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/congruence/notes-list-800-b23926c1b.webp 800w, /assets/images/generated/congruence/notes-list-1000-b23926c1b.webp 1000w, /assets/images/generated/congruence/notes-list-1200-b23926c1b.webp 1200w, /assets/images/generated/congruence/notes-list-1600-b23926c1b.webp 1600w, /assets/images/generated/congruence/notes-list-2000-b23926c1b.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/congruence/notes-list-800-075866a92.png 800w, /assets/images/generated/congruence/notes-list-1000-075866a92.png 1000w, /assets/images/generated/congruence/notes-list-1200-075866a92.png 1200w, /assets/images/generated/congruence/notes-list-1600-075866a92.png 1600w, /assets/images/generated/congruence/notes-list-2000-075866a92.png 2000w" type="image/png" /><img src="/assets/images/generated/congruence/notes-list-800-075866a92.png" width="4070" height="1628" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/notes-list-800-b23926c1b.webp 800w, /assets/images/generated/congruence/notes-list-1000-b23926c1b.webp 1000w, /assets/images/generated/congruence/notes-list-1200-b23926c1b.webp 1200w, /assets/images/generated/congruence/notes-list-1600-b23926c1b.webp 1600w, /assets/images/generated/congruence/notes-list-2000-b23926c1b.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/notes-list-800-075866a92.png 800w, /assets/images/generated/congruence/notes-list-1000-075866a92.png 1000w, /assets/images/generated/congruence/notes-list-1200-075866a92.png 1200w, /assets/images/generated/congruence/notes-list-1600-075866a92.png 1600w, /assets/images/generated/congruence/notes-list-2000-075866a92.png 2000w" type="image/png" /><img fetchpriority="high" decoding="async" src="/assets/images/generated/congruence/notes-list-800-075866a92.png" alt="Orange dots mark three priority notes, including “Project ideas” and “Goal review,” pinned above more recent entries." width="4070" height="1628" /></picture>
 
 <p><em>Note: I had AI seed some fake data to avoid sharing my real notes…</em></p>
 
 <p>And within a note, there are “sections” which can be edited, and of course new sections can be added through the input bar at the bottom.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/congruence/notes-detail-800-f0bcdcc20.webp 800w, /assets/images/generated/congruence/notes-detail-1000-f0bcdcc20.webp 1000w, /assets/images/generated/congruence/notes-detail-1200-f0bcdcc20.webp 1200w, /assets/images/generated/congruence/notes-detail-1600-f0bcdcc20.webp 1600w, /assets/images/generated/congruence/notes-detail-2000-f0bcdcc20.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/congruence/notes-detail-800-ad041f0b7.png 800w, /assets/images/generated/congruence/notes-detail-1000-ad041f0b7.png 1000w, /assets/images/generated/congruence/notes-detail-1200-ad041f0b7.png 1200w, /assets/images/generated/congruence/notes-detail-1600-ad041f0b7.png 1600w, /assets/images/generated/congruence/notes-detail-2000-ad041f0b7.png 2000w" type="image/png" /><img src="/assets/images/generated/congruence/notes-detail-800-ad041f0b7.png" width="4070" height="1628" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/notes-detail-800-f0bcdcc20.webp 800w, /assets/images/generated/congruence/notes-detail-1000-f0bcdcc20.webp 1000w, /assets/images/generated/congruence/notes-detail-1200-f0bcdcc20.webp 1200w, /assets/images/generated/congruence/notes-detail-1600-f0bcdcc20.webp 1600w, /assets/images/generated/congruence/notes-detail-2000-f0bcdcc20.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/notes-detail-800-ad041f0b7.png 800w, /assets/images/generated/congruence/notes-detail-1000-ad041f0b7.png 1000w, /assets/images/generated/congruence/notes-detail-1200-ad041f0b7.png 1200w, /assets/images/generated/congruence/notes-detail-1600-ad041f0b7.png 1600w, /assets/images/generated/congruence/notes-detail-2000-ad041f0b7.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/congruence/notes-detail-800-ad041f0b7.png" alt="“Meeting notes” has separate sections for the Q2 roadmap and action items, with an “add section” field below." width="4070" height="1628" /></picture>
 
 <p>But the magic of this note feature lies in the quick-capture experience. From either the lock screen or the control panel (or the homepage of the app, or within other modules…) you can trigger a capture. Here’s my phone’s lock screen, with voice and text capture buttons (and a “nope” icon, which we’ll get to later):</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/congruence/lock-screen-800-3e9e4898c.webp 800w, /assets/images/generated/congruence/lock-screen-1000-3e9e4898c.webp 1000w, /assets/images/generated/congruence/lock-screen-1200-3e9e4898c.webp 1200w, /assets/images/generated/congruence/lock-screen-1600-3e9e4898c.webp 1600w, /assets/images/generated/congruence/lock-screen-2000-3e9e4898c.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/congruence/lock-screen-800-8442b7fa6.png 800w, /assets/images/generated/congruence/lock-screen-1000-8442b7fa6.png 1000w, /assets/images/generated/congruence/lock-screen-1200-8442b7fa6.png 1200w, /assets/images/generated/congruence/lock-screen-1600-8442b7fa6.png 1600w, /assets/images/generated/congruence/lock-screen-2000-8442b7fa6.png 2000w" type="image/png" /><img src="/assets/images/generated/congruence/lock-screen-800-8442b7fa6.png" width="4100" height="1640" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/lock-screen-800-3e9e4898c.webp 800w, /assets/images/generated/congruence/lock-screen-1000-3e9e4898c.webp 1000w, /assets/images/generated/congruence/lock-screen-1200-3e9e4898c.webp 1200w, /assets/images/generated/congruence/lock-screen-1600-3e9e4898c.webp 1600w, /assets/images/generated/congruence/lock-screen-2000-3e9e4898c.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/lock-screen-800-8442b7fa6.png 800w, /assets/images/generated/congruence/lock-screen-1000-8442b7fa6.png 1000w, /assets/images/generated/congruence/lock-screen-1200-8442b7fa6.png 1200w, /assets/images/generated/congruence/lock-screen-1600-8442b7fa6.png 1600w, /assets/images/generated/congruence/lock-screen-2000-8442b7fa6.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/congruence/lock-screen-800-8442b7fa6.png" alt="Text and voice capture shortcuts sit under the lock screen clock alongside the “nope” button." width="4100" height="1640" /></picture>
 
 <p>Once you do that, you’re right in the app, either typing in the active text field or recording an audio note. Audio notes are automatically transcribed to text. Once you’re done typing or recording, you hit either the <code class="language-plaintext highlighter-rouge">ADD</code> or <code class="language-plaintext highlighter-rouge">AI</code> buttons:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/congruence/recording-800-4edb4a188.webp 800w, /assets/images/generated/congruence/recording-1000-4edb4a188.webp 1000w, /assets/images/generated/congruence/recording-1200-4edb4a188.webp 1200w, /assets/images/generated/congruence/recording-1600-4edb4a188.webp 1600w, /assets/images/generated/congruence/recording-1680-4edb4a188.webp 1680w" type="image/webp" /><source srcset="/assets/images/generated/congruence/recording-800-180529ae6.png 800w, /assets/images/generated/congruence/recording-1000-180529ae6.png 1000w, /assets/images/generated/congruence/recording-1200-180529ae6.png 1200w, /assets/images/generated/congruence/recording-1600-180529ae6.png 1600w, /assets/images/generated/congruence/recording-1680-180529ae6.png 1680w" type="image/png" /><img src="/assets/images/generated/congruence/recording-800-180529ae6.png" width="1680" height="672" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/recording-800-4edb4a188.webp 800w, /assets/images/generated/congruence/recording-1000-4edb4a188.webp 1000w, /assets/images/generated/congruence/recording-1200-4edb4a188.webp 1200w, /assets/images/generated/congruence/recording-1600-4edb4a188.webp 1600w, /assets/images/generated/congruence/recording-1680-4edb4a188.webp 1680w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/recording-800-180529ae6.png 800w, /assets/images/generated/congruence/recording-1000-180529ae6.png 1000w, /assets/images/generated/congruence/recording-1200-180529ae6.png 1200w, /assets/images/generated/congruence/recording-1600-180529ae6.png 1600w, /assets/images/generated/congruence/recording-1680-180529ae6.png 1680w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/congruence/recording-800-180529ae6.png" alt="The voice capture bar shows 22 seconds recorded and offers “Cancel,” “Add” or “AI.”" width="1680" height="672" /></picture>
 
 <p>Either way, a new note is created (assuming you’re doing this outside of an existing note). If you hit <code class="language-plaintext highlighter-rouge">ADD</code>, the note is simply created with whatever content you put in (text or audio file + transcription). But if you hit <code class="language-plaintext highlighter-rouge">AI</code>, the content is sent off to AI to get a response. You can configure whether this is Apple’s local foundation models — so the content never leaves your device — or any remote model of your choice.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/congruence/story-ai-800-ba3a9c741.webp 800w, /assets/images/generated/congruence/story-ai-1000-ba3a9c741.webp 1000w, /assets/images/generated/congruence/story-ai-1200-ba3a9c741.webp 1200w, /assets/images/generated/congruence/story-ai-1600-ba3a9c741.webp 1600w, /assets/images/generated/congruence/story-ai-2000-ba3a9c741.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/congruence/story-ai-800-c922104b2.png 800w, /assets/images/generated/congruence/story-ai-1000-c922104b2.png 1000w, /assets/images/generated/congruence/story-ai-1200-c922104b2.png 1200w, /assets/images/generated/congruence/story-ai-1600-c922104b2.png 1600w, /assets/images/generated/congruence/story-ai-2000-c922104b2.png 2000w" type="image/png" /><img src="/assets/images/generated/congruence/story-ai-800-c922104b2.png" width="2460" height="984" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/story-ai-800-ba3a9c741.webp 800w, /assets/images/generated/congruence/story-ai-1000-ba3a9c741.webp 1000w, /assets/images/generated/congruence/story-ai-1200-ba3a9c741.webp 1200w, /assets/images/generated/congruence/story-ai-1600-ba3a9c741.webp 1600w, /assets/images/generated/congruence/story-ai-2000-ba3a9c741.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/story-ai-800-c922104b2.png 800w, /assets/images/generated/congruence/story-ai-1000-c922104b2.png 1000w, /assets/images/generated/congruence/story-ai-1200-c922104b2.png 1200w, /assets/images/generated/congruence/story-ai-1600-c922104b2.png 1600w, /assets/images/generated/congruence/story-ai-2000-c922104b2.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/congruence/story-ai-800-c922104b2.png" alt="An AI reply beginning “Sure, here’s a short story for you” appears inside the note below “Tell me a story.”" width="2460" height="984" /></picture>
 
 <p>This is a wickedly fast way to get an AI response (or just take notes). Tap button on home screen, talk at it, it gets transcribed near-instantly by Apple’s local transcription, and AI replies right there.</p>
 
@@ -112,7 +146,7 @@
 
 <p>There’s also a secret (shhh) feature. With a certain gesture on the notes screen, you get pulled into a special, hidden note that requires FaceID to open. Great for storing door codes and PINs and such.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/congruence/secret-note-800-95339fdbe.webp 800w, /assets/images/generated/congruence/secret-note-1000-95339fdbe.webp 1000w, /assets/images/generated/congruence/secret-note-1200-95339fdbe.webp 1200w, /assets/images/generated/congruence/secret-note-1600-95339fdbe.webp 1600w, /assets/images/generated/congruence/secret-note-2000-95339fdbe.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/congruence/secret-note-800-e0101928f.png 800w, /assets/images/generated/congruence/secret-note-1000-e0101928f.png 1000w, /assets/images/generated/congruence/secret-note-1200-e0101928f.png 1200w, /assets/images/generated/congruence/secret-note-1600-e0101928f.png 1600w, /assets/images/generated/congruence/secret-note-2000-e0101928f.png 2000w" type="image/png" /><img src="/assets/images/generated/congruence/secret-note-800-e0101928f.png" width="2890" height="1156" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/secret-note-800-95339fdbe.webp 800w, /assets/images/generated/congruence/secret-note-1000-95339fdbe.webp 1000w, /assets/images/generated/congruence/secret-note-1200-95339fdbe.webp 1200w, /assets/images/generated/congruence/secret-note-1600-95339fdbe.webp 1600w, /assets/images/generated/congruence/secret-note-2000-95339fdbe.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/congruence/secret-note-800-e0101928f.png 800w, /assets/images/generated/congruence/secret-note-1000-e0101928f.png 1000w, /assets/images/generated/congruence/secret-note-1200-e0101928f.png 1200w, /assets/images/generated/congruence/secret-note-1600-e0101928f.png 1600w, /assets/images/generated/congruence/secret-note-2000-e0101928f.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/congruence/secret-note-800-e0101928f.png" alt="The unlocked hidden note shows sample access codes and a password." width="2890" height="1156" /></picture>
 
 <p>Next up: <a href="/congruence/meditation">meditation</a>.</p>
 

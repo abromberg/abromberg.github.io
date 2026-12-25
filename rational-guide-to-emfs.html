@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2024-11-23-rational-guide-to-emfs.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2024-11-23T19:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2024-11-23-rational-guide-to-emfs.png" />
 <meta property="twitter:title" content="What are EMFs? A rational, skeptical, curious person’s guide" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -110,7 +144,7 @@
 <h2 id="what-are-emfs">
   
   
-    What are EMFs? <a href="#what-are-emfs" class="anchor-link"><i class="fas fa-link"></i></a>
+    What are EMFs? <a href="#what-are-emfs" class="anchor-link" aria-label="Link to What are EMFs?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -122,11 +156,11 @@
 
 <p>(Spoiler alert: they’re all — including visible light — versions of the same fundamental force.)</p>
 
-<p>Visible light is everywhere. it’s what allows us to see. It comes in a range of colors, familiar to any elementary schooler: from red to orange to yellow to green, blue, indigo, and violet<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">Isaac Newton — the same brilliant scientist who outlined a theory of gravity after an apple apocryphally bounced off his head — listed off those seven colors in his 1672 letter <a href="https://www.earlymoderntexts.com/assets/pdfs/newton1671.pdf" class="external-link" target="_blank" rel="noopener noreferrer">“A New Theory of Light and Colors.”</a> And they’ve lived on ever since.</span> — and everything in between. Those are the colors of the rainbow (I still remember learning the mnemonic ROY G. BIV when I was a kid).</p>
+<p>Visible light is everywhere. it’s what allows us to see. It comes in a range of colors, familiar to any elementary schooler: from red to orange to yellow to green, blue, indigo, and violet<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">Isaac Newton — the same brilliant scientist who outlined a theory of gravity after an apple apocryphally bounced off his head — listed off those seven colors in his 1672 letter <a href="https://www.earlymoderntexts.com/assets/pdfs/newton1671.pdf" class="external-link" target="_blank" rel="noopener noreferrer">“A New Theory of Light and Colors.”</a> And they’ve lived on ever since.</span> — and everything in between. Those are the colors of the rainbow (I still remember learning the mnemonic ROY G. BIV when I was a kid).</p>
 
 <p>When the entire spectrum of colors are present, it looks like white light. And it turns out that if you pass white light through a prism, you can break it back into its component parts (remember Pink Floyd’s “The Dark Side of the Moon” album art?).</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-800-0b047f983.webp 800w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1000-0b047f983.webp 1000w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1200-0b047f983.webp 1200w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1600-0b047f983.webp 1600w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-2000-0b047f983.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-800-d397a5ef5.png 800w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1000-d397a5ef5.png 1000w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1200-d397a5ef5.png 1200w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1600-d397a5ef5.png 1600w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-2000-d397a5ef5.png 2000w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-800-d397a5ef5.png" width="2986" height="1484" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-800-0b047f983.webp 800w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1000-0b047f983.webp 1000w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1200-0b047f983.webp 1200w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1600-0b047f983.webp 1600w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-2000-0b047f983.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-800-d397a5ef5.png 800w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1000-d397a5ef5.png 1000w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1200-d397a5ef5.png 1200w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-1600-d397a5ef5.png 1600w, /assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-2000-d397a5ef5.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/dark-side-of-the-moon-800-d397a5ef5.png" alt="A prism splits a beam of white light into a rainbow on the Pink Floyd album cover." width="2986" height="1484" /></picture>
 
 <p>I mentioned that red, orange, yellow, green, blue, indigo, and violet (and everything in between) are also the colors of a rainbow — and rainbows themselves are created in much the same way. Pure white light from the sun shines through many tiny raindrops in the atmosphere, and those raindrops function as mini-prisms, breaking up the white sunlight into its rainbow-colored constituents.</p>
 
@@ -136,11 +170,11 @@
 
 <p>All light has a property called its “wavelength.” Think about tossing a rock into a pond and seeing the wave rippling out. The distance from one ripples’s peak to the next is the “wavelength” of that wave. And light is the same way — it goes up and down in intensity constantly, and the distance between each of these peaks is the wavelength.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/wavelength-800-139addbc8.webp 800w, /assets/images/generated/rational-guide-to-emfs/wavelength-1000-139addbc8.webp 1000w, /assets/images/generated/rational-guide-to-emfs/wavelength-1200-139addbc8.webp 1200w, /assets/images/generated/rational-guide-to-emfs/wavelength-1600-139addbc8.webp 1600w, /assets/images/generated/rational-guide-to-emfs/wavelength-1702-139addbc8.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/wavelength-800-c1bb5afed.png 800w, /assets/images/generated/rational-guide-to-emfs/wavelength-1000-c1bb5afed.png 1000w, /assets/images/generated/rational-guide-to-emfs/wavelength-1200-c1bb5afed.png 1200w, /assets/images/generated/rational-guide-to-emfs/wavelength-1600-c1bb5afed.png 1600w, /assets/images/generated/rational-guide-to-emfs/wavelength-1702-c1bb5afed.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/wavelength-800-c1bb5afed.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/wavelength-800-139addbc8.webp 800w, /assets/images/generated/rational-guide-to-emfs/wavelength-1000-139addbc8.webp 1000w, /assets/images/generated/rational-guide-to-emfs/wavelength-1200-139addbc8.webp 1200w, /assets/images/generated/rational-guide-to-emfs/wavelength-1600-139addbc8.webp 1600w, /assets/images/generated/rational-guide-to-emfs/wavelength-1702-139addbc8.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/wavelength-800-c1bb5afed.png 800w, /assets/images/generated/rational-guide-to-emfs/wavelength-1000-c1bb5afed.png 1000w, /assets/images/generated/rational-guide-to-emfs/wavelength-1200-c1bb5afed.png 1200w, /assets/images/generated/rational-guide-to-emfs/wavelength-1600-c1bb5afed.png 1600w, /assets/images/generated/rational-guide-to-emfs/wavelength-1702-c1bb5afed.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/wavelength-800-c1bb5afed.png" alt="The wave’s peaks move closer together as wavelength decreases from left to right." width="1702" height="630" /></picture>
 
 <p>When we examine light, we find that the wavelength of the light corresponds to its color. All visible light has a wavelength between roughly 740 nanometers (about 1/100th the width of a human hair) at the long end, and 380 nanometers at the short end. We can arrange them along a spectrum like this, from longest to shortest:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-800-879604e5f.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-1000-879604e5f.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-1200-879604e5f.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-1600-879604e5f.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-1702-879604e5f.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-800-9c8496b53.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-1000-9c8496b53.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-1200-9c8496b53.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-1600-9c8496b53.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-1702-9c8496b53.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/rainbow-800-9c8496b53.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-800-879604e5f.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-1000-879604e5f.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-1200-879604e5f.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-1600-879604e5f.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-1702-879604e5f.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-800-9c8496b53.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-1000-9c8496b53.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-1200-9c8496b53.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-1600-9c8496b53.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-1702-9c8496b53.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/rainbow-800-9c8496b53.png" alt="Visible wavelengths decrease from about 740 nanometers at the red end to 380 at the violet end." width="1702" height="630" /></picture>
 
 <p>Here’s a <a href="https://405nm.com/wavelength-to-color/" class="external-link" target="_blank" rel="noopener noreferrer">cool little demo</a> that illustrates this. Enter a different wavelength and you’ll see the color change.</p>
 
@@ -168,7 +202,7 @@
 <h2 id="whats-beyond-light">
   
   
-    What’s beyond light? <a href="#whats-beyond-light" class="anchor-link"><i class="fas fa-link"></i></a>
+    What’s beyond light? <a href="#whats-beyond-light" class="anchor-link" aria-label="Link to What’s beyond light?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -178,7 +212,7 @@
 
 <p>But that leads to an interesting question: what would happen if we took some of that short-wavelength violet light and made the wavelength just a little bit shorter? Said another way: what exists here?</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-uv-800-588c707c8.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1000-588c707c8.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1200-588c707c8.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1600-588c707c8.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1702-588c707c8.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-uv-800-ffb5684d8.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1000-ffb5684d8.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1200-ffb5684d8.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1600-ffb5684d8.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1702-ffb5684d8.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/rainbow-uv-800-ffb5684d8.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-uv-800-588c707c8.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1000-588c707c8.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1200-588c707c8.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1600-588c707c8.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1702-588c707c8.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-uv-800-ffb5684d8.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1000-ffb5684d8.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1200-ffb5684d8.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1600-ffb5684d8.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-uv-1702-ffb5684d8.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/rainbow-uv-800-ffb5684d8.png" alt="A question mark points just beyond violet, where wavelengths drop below 380 nanometers." width="1702" height="630" /></picture>
 
 <p>We’ve already said that our visual system can only see between 380 and 740 nanometer light. So if there was light at, say, 360 nanometers… it wouldn’t be visible. The wavelength would be smaller than the lower bound of our visual system.</p>
 
@@ -194,7 +228,7 @@
 
 <p>Enterprising readers may have jumped to the next conclusion as well: what’s on the other end?</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-ir-800-7c095e423.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1000-7c095e423.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1200-7c095e423.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1600-7c095e423.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1702-7c095e423.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-ir-800-b8dbb2898.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1000-b8dbb2898.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1200-b8dbb2898.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1600-b8dbb2898.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1702-b8dbb2898.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/rainbow-ir-800-b8dbb2898.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-ir-800-7c095e423.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1000-7c095e423.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1200-7c095e423.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1600-7c095e423.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1702-7c095e423.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-ir-800-b8dbb2898.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1000-b8dbb2898.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1200-b8dbb2898.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1600-b8dbb2898.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-ir-1702-b8dbb2898.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/rainbow-ir-800-b8dbb2898.png" alt="With ultraviolet marked beyond violet, a question mark points to wavelengths longer than red." width="1702" height="630" /></picture>
 
 <p>If you take red light and make it slightly shorter, you get orange. But if you make it slightly longer, you get…</p>
 
@@ -210,7 +244,7 @@
 
 <p>But now, once again, some readers may be jumping ahead to the next question. What’s ultraviolet-ier than ultraviolet light? If you took the ultraviolet light with the shortest wavelengths, and you made it <em>even a teeny bit shorter</em>, what happens then?</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-xray-800-7275fbc9b.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1000-7275fbc9b.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1200-7275fbc9b.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1600-7275fbc9b.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1702-7275fbc9b.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-xray-800-cf46657c3.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1000-cf46657c3.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1200-cf46657c3.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1600-cf46657c3.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1702-cf46657c3.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/rainbow-xray-800-cf46657c3.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-xray-800-7275fbc9b.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1000-7275fbc9b.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1200-7275fbc9b.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1600-7275fbc9b.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1702-7275fbc9b.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-xray-800-cf46657c3.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1000-cf46657c3.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1200-cf46657c3.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1600-cf46657c3.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-xray-1702-cf46657c3.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/rainbow-xray-800-cf46657c3.png" alt="Infrared now extends past red, and the next question is what lies beyond ultraviolet at under 10 nanometers." width="1702" height="630" /></picture>
 
 <p>If you’re tempted to say you get überviolet light, then I applaud you (but you’re wrong). The actual answer?</p>
 
@@ -220,7 +254,7 @@
 
 <p>Indeed. And what lies on the other side of infrared? Just a little longer than the longest, 1,000,000 nanometer infrared waves?</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-800-cd862537d.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1000-cd862537d.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1200-cd862537d.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1600-cd862537d.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1702-cd862537d.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-800-477de2741.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1000-477de2741.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1200-477de2741.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1600-477de2741.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1702-477de2741.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-800-477de2741.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-800-cd862537d.webp 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1000-cd862537d.webp 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1200-cd862537d.webp 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1600-cd862537d.webp 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1702-cd862537d.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-800-477de2741.png 800w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1000-477de2741.png 1000w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1200-477de2741.png 1200w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1600-477de2741.png 1600w, /assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-1702-477de2741.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/rainbow-mmwave-800-477de2741.png" alt="A question mark marks wavelengths longer than infrared, beyond one million nanometers." width="1702" height="630" /></picture>
 
 <p><em>Millimeter waves</em>, a.k.a. the waves used for 5G cell signals (yep), the full-body imaging systems that TSA uses, and more.</p>
 
@@ -236,7 +270,7 @@
 
 <p>We’ll get back to all that. But first, let’s reveal the fuller electromagnetic spectrum:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-800-e73f5e395.webp 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1000-e73f5e395.webp 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1200-e73f5e395.webp 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1600-e73f5e395.webp 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1702-e73f5e395.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-800-8de6b31f0.png 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1000-8de6b31f0.png 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1200-8de6b31f0.png 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1600-8de6b31f0.png 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1702-8de6b31f0.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/full-spectrum-800-8de6b31f0.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-800-e73f5e395.webp 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1000-e73f5e395.webp 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1200-e73f5e395.webp 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1600-e73f5e395.webp 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1702-e73f5e395.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-800-8de6b31f0.png 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1000-8de6b31f0.png 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1200-8de6b31f0.png 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1600-8de6b31f0.png 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-1702-8de6b31f0.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/full-spectrum-800-8de6b31f0.png" alt="The spectrum runs from long waves near power lines through radio, microwaves and visible light to X-rays and gamma rays." width="1702" height="630" /></picture>
 
 <p>It goes from the natural electromagnetic field of the Earth to AC power (what we use to power our homes) to radio to TV, cell phones, microwaves, satellites, infrared, visible light, ultraviolet light, x-rays, and gamma rays — and lots in between.</p>
 
@@ -264,7 +298,7 @@
 <h2 id="a-little-more-emf-science">
   
   
-    A little more EMF science <a href="#a-little-more-emf-science" class="anchor-link"><i class="fas fa-link"></i></a>
+    A little more EMF science <a href="#a-little-more-emf-science" class="anchor-link" aria-label="Link to A little more EMF science"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -300,7 +334,7 @@
 
 <p>Now, let’s talk about red light. Wavelength: 740 nanometers, like we talked about earlier. Do you have any idea what the speed of that light is?</p>
 
-<p>It’s — perhaps not shockingly — just the classic <em>speed of light</em>. (This happens to be 299,792,458,000,000,000 nanometers per second). As you may remember, the speed of light is constant<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" /><span class="sidenote">For the sake of simplicity, we’re assuming all of this in a vacuum. The math gets a little more complicated if we don’t, but still holds!</span> — it’s always that same number.</p>
+<p>It’s — perhaps not shockingly — just the classic <em>speed of light</em>. (This happens to be 299,792,458,000,000,000 nanometers per second). As you may remember, the speed of light is constant<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" aria-label="Sidenote 2" /><span class="sidenote">For the sake of simplicity, we’re assuming all of this in a vacuum. The math gets a little more complicated if we don’t, but still holds!</span> — it’s always that same number.</p>
 
 <p>And so, we can figure out the frequency of red light: it’s just that big number for the speed of light divided by the red light’s wavelength.</p>
 
@@ -322,7 +356,7 @@
 
 <p>So we can extend our fuller diagram as well, showing both the wavelength and the frequency.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-0ec0bd691.webp 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1000-0ec0bd691.webp 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1200-0ec0bd691.webp 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1600-0ec0bd691.webp 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1702-0ec0bd691.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-583548659.png 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1000-583548659.png 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1200-583548659.png 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1600-583548659.png 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1702-583548659.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-583548659.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-0ec0bd691.webp 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1000-0ec0bd691.webp 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1200-0ec0bd691.webp 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1600-0ec0bd691.webp 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1702-0ec0bd691.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-583548659.png 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1000-583548659.png 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1200-583548659.png 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1600-583548659.png 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1702-583548659.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-583548659.png" alt="Frequency increases as wavelength decreases, from power lines at the low end to radioactive sources at the high end." width="1702" height="630" /></picture>
 
 <p>The resonant components of the Earth’s natural electromagnetic field (the Schumann resonances, which are generated by lightning between the Earth’s surface and the ionosphere) are <em>really slow</em> with really <em>long waves</em>: starting at around a 7.83Hz frequency with a 38,000 kilometer wavelength.</p>
 
@@ -336,7 +370,7 @@
 
 <p>Last up: amplitude. We’ve been talking about these “waves” — and even visualizing them — but we haven’t talked about the <em>height</em> of the wave (that’s the amplitude).</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/amplitude-800-44432bbc1.webp 800w, /assets/images/generated/rational-guide-to-emfs/amplitude-1000-44432bbc1.webp 1000w, /assets/images/generated/rational-guide-to-emfs/amplitude-1200-44432bbc1.webp 1200w, /assets/images/generated/rational-guide-to-emfs/amplitude-1600-44432bbc1.webp 1600w, /assets/images/generated/rational-guide-to-emfs/amplitude-1702-44432bbc1.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/amplitude-800-e992c7ad3.png 800w, /assets/images/generated/rational-guide-to-emfs/amplitude-1000-e992c7ad3.png 1000w, /assets/images/generated/rational-guide-to-emfs/amplitude-1200-e992c7ad3.png 1200w, /assets/images/generated/rational-guide-to-emfs/amplitude-1600-e992c7ad3.png 1600w, /assets/images/generated/rational-guide-to-emfs/amplitude-1702-e992c7ad3.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/amplitude-800-e992c7ad3.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/amplitude-800-44432bbc1.webp 800w, /assets/images/generated/rational-guide-to-emfs/amplitude-1000-44432bbc1.webp 1000w, /assets/images/generated/rational-guide-to-emfs/amplitude-1200-44432bbc1.webp 1200w, /assets/images/generated/rational-guide-to-emfs/amplitude-1600-44432bbc1.webp 1600w, /assets/images/generated/rational-guide-to-emfs/amplitude-1702-44432bbc1.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/amplitude-800-e992c7ad3.png 800w, /assets/images/generated/rational-guide-to-emfs/amplitude-1000-e992c7ad3.png 1000w, /assets/images/generated/rational-guide-to-emfs/amplitude-1200-e992c7ad3.png 1200w, /assets/images/generated/rational-guide-to-emfs/amplitude-1600-e992c7ad3.png 1600w, /assets/images/generated/rational-guide-to-emfs/amplitude-1702-e992c7ad3.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/amplitude-800-e992c7ad3.png" alt="An arrow measures amplitude from the wave’s center line to its peak." width="1702" height="630" /></picture>
 
 <p>We now know that red light is always around 740 nm in wavelength and 405 terahertz in frequency, but that same red light can be more or less bright, of course. Same with anything else on the electromagnetic spectrum. The “amplitude” is the strength of the field.</p>
 
@@ -346,7 +380,7 @@
 <h2 id="ionizing-emfs">
   
   
-    Ionizing EMFs <a href="#ionizing-emfs" class="anchor-link"><i class="fas fa-link"></i></a>
+    Ionizing EMFs <a href="#ionizing-emfs" class="anchor-link" aria-label="Link to Ionizing EMFs"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -380,7 +414,7 @@
 
 <p>Scientists draw the ionizing vs. non-ionizing cutoff at about 2.4 * 10<sup>15</sup> Hz frequency, or 125 nm wavelength (although it depends on the exact type of matter it is interacting with). Waves at a lower frequency than that (or a higher wavelength) aren’t ionizing.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/ionizing-800-c5c8c3d94.webp 800w, /assets/images/generated/rational-guide-to-emfs/ionizing-1000-c5c8c3d94.webp 1000w, /assets/images/generated/rational-guide-to-emfs/ionizing-1200-c5c8c3d94.webp 1200w, /assets/images/generated/rational-guide-to-emfs/ionizing-1600-c5c8c3d94.webp 1600w, /assets/images/generated/rational-guide-to-emfs/ionizing-1702-c5c8c3d94.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/ionizing-800-a1c55b7c9.png 800w, /assets/images/generated/rational-guide-to-emfs/ionizing-1000-a1c55b7c9.png 1000w, /assets/images/generated/rational-guide-to-emfs/ionizing-1200-a1c55b7c9.png 1200w, /assets/images/generated/rational-guide-to-emfs/ionizing-1600-a1c55b7c9.png 1600w, /assets/images/generated/rational-guide-to-emfs/ionizing-1702-a1c55b7c9.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/ionizing-800-a1c55b7c9.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/ionizing-800-c5c8c3d94.webp 800w, /assets/images/generated/rational-guide-to-emfs/ionizing-1000-c5c8c3d94.webp 1000w, /assets/images/generated/rational-guide-to-emfs/ionizing-1200-c5c8c3d94.webp 1200w, /assets/images/generated/rational-guide-to-emfs/ionizing-1600-c5c8c3d94.webp 1600w, /assets/images/generated/rational-guide-to-emfs/ionizing-1702-c5c8c3d94.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/ionizing-800-a1c55b7c9.png 800w, /assets/images/generated/rational-guide-to-emfs/ionizing-1000-a1c55b7c9.png 1000w, /assets/images/generated/rational-guide-to-emfs/ionizing-1200-a1c55b7c9.png 1200w, /assets/images/generated/rational-guide-to-emfs/ionizing-1600-a1c55b7c9.png 1600w, /assets/images/generated/rational-guide-to-emfs/ionizing-1702-a1c55b7c9.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/ionizing-800-a1c55b7c9.png" alt="The boundary between non-ionizing and ionizing radiation falls in the ultraviolet, beyond visible light." width="1702" height="630" /></picture>
 
 <p>Ionizing waves include the very high-frequency end of ultraviolet light (part of UV-B and all of UV-C light) and everything above that — including x-rays and gamma rays.</p>
 
@@ -396,7 +430,7 @@
 <h2 id="non-ionizing-emfs">
   
   
-    Non-ionizing EMFs <a href="#non-ionizing-emfs" class="anchor-link"><i class="fas fa-link"></i></a>
+    Non-ionizing EMFs <a href="#non-ionizing-emfs" class="anchor-link" aria-label="Link to Non-ionizing EMFs"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -412,7 +446,7 @@
 <h3 id="non-ionizing-but-thermal">
   
   
-    Non-ionizing but thermal <a href="#non-ionizing-but-thermal" class="anchor-link"><i class="fas fa-link"></i></a>
+    Non-ionizing but thermal <a href="#non-ionizing-but-thermal" class="anchor-link" aria-label="Link to Non-ionizing but thermal"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -446,7 +480,7 @@
 <h3 id="non-ionizing-but-disruptive">
   
   
-    Non-ionizing but disruptive <a href="#non-ionizing-but-disruptive" class="anchor-link"><i class="fas fa-link"></i></a>
+    Non-ionizing but disruptive <a href="#non-ionizing-but-disruptive" class="anchor-link" aria-label="Link to Non-ionizing but disruptive"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -456,7 +490,7 @@
 
 <p>Blue light is, as we’ve been talking about, an EMF. It’s an electromagnetic wave with a wavelength around 440nm and a frequency around 750 THz — well below the ionizing threshold.</p>
 
-<p>But blue light is known to be harmful for our sleep quality and Circadian rhythm! That’s why using your computer or phone late at night can make it hard to sleep. This is well-established and I’ve never heard anyone well-informed argue that blue light has no negative effects<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" /><span class="sidenote">I’ll write more about this in the future, but for now, some sources: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2831986/pdf/ehp-118-a22.pdf" class="external-link" target="_blank" rel="noopener noreferrer">1</a>, <a href="https://onlinelibrary.wiley.com/doi/epdf/10.1111/jsr.12050" class="external-link" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://gwern.net/doc/zeo/2021-guarana.pdf" class="external-link" target="_blank" rel="noopener noreferrer">3</a>, <a href="https://en.wikipedia.org/wiki/Intrinsically_photosensitive_retinal_ganglion_cell" class="external-link" target="_blank" rel="noopener noreferrer">4</a>.</span>.</p>
+<p>But blue light is known to be harmful for our sleep quality and Circadian rhythm! That’s why using your computer or phone late at night can make it hard to sleep. This is well-established and I’ve never heard anyone well-informed argue that blue light has no negative effects<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" aria-label="Sidenote 3" /><span class="sidenote">I’ll write more about this in the future, but for now, some sources: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2831986/pdf/ehp-118-a22.pdf" class="external-link" target="_blank" rel="noopener noreferrer">1</a>, <a href="https://onlinelibrary.wiley.com/doi/epdf/10.1111/jsr.12050" class="external-link" target="_blank" rel="noopener noreferrer">2</a>, <a href="https://gwern.net/doc/zeo/2021-guarana.pdf" class="external-link" target="_blank" rel="noopener noreferrer">3</a>, <a href="https://en.wikipedia.org/wiki/Intrinsically_photosensitive_retinal_ganglion_cell" class="external-link" target="_blank" rel="noopener noreferrer">4</a>.</span>.</p>
 
 <p>It’s bad for you, but it’s not because it is ionizing radiation, nor is it high enough intensity to have thermal effects. It disrupts a very finely-attuned system in your body: your visual system, which has evolved expecting blue light only in certain situations (namely: when the sun is up).</p>
 
@@ -464,7 +498,7 @@
 <h2 id="so-what">
   
   
-    So what? <a href="#so-what" class="anchor-link"><i class="fas fa-link"></i></a>
+    So what? <a href="#so-what" class="anchor-link" aria-label="Link to So what?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -510,7 +544,7 @@
 <h2 id="conclusion--whats-next">
   
   
-    Conclusion &amp; what’s next <a href="#conclusion--whats-next" class="anchor-link"><i class="fas fa-link"></i></a>
+    Conclusion &amp; what’s next <a href="#conclusion--whats-next" class="anchor-link" aria-label="Link to Conclusion &amp; what’s next"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -586,7 +620,7 @@
 <h2 class="no_toc">
   
   
-    Looking for more to read? <a href="#conclusion--whats-next" class="anchor-link"><i class="fas fa-link"></i></a>
+    Looking for more to read? <a href="#conclusion--whats-next" class="anchor-link" aria-label="Link to Looking for more to read?"><i class="fas fa-link"></i></a>
   
   
 </h2>

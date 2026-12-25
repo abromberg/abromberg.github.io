@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2024-09-08-toxic-progress-paradox.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2024-09-09T19:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2024-09-08-toxic-progress-paradox.png" />
 <meta property="twitter:title" content="The Toxic Progress Paradox" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -80,17 +114,17 @@
 
 <p>In the last hundred years, we’ve invented the internet, nuclear power, DNA sequencing, the laser, GPS, MRIs, integrated circuits, plus compounds and materials like Pencillin, Metformin, graphene, Kevlar, Inconel, aerogels, and reinforced carbon-carbon that have unlocked tremendous advances in medicine and technology.</p>
 
-<p>These inventions and discoveries power the engine of progress. And, broadly, since the pace of progress began accelerating with the industrial revolution, global standards of living have soared.<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">See the <a href="https://humanprogress.org/datasets/" class="external-link" target="_blank" rel="noopener noreferrer">Human Progress datasets</a> from the Cato Institute, or <a href="https://ourworldindata.org/" class="external-link" target="_blank" rel="noopener noreferrer">Our World in Data</a>.</span></p>
+<p>These inventions and discoveries power the engine of progress. And, broadly, since the pace of progress began accelerating with the industrial revolution, global standards of living have soared.<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">See the <a href="https://humanprogress.org/datasets/" class="external-link" target="_blank" rel="noopener noreferrer">Human Progress datasets</a> from the Cato Institute, or <a href="https://ourworldindata.org/" class="external-link" target="_blank" rel="noopener noreferrer">Our World in Data</a>.</span></p>
 
 <p>Just how much are we inventing?</p>
 
 <p>Look at this hockey stick graph of how many patents have been awarded each year in the US:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/toxic-progress-paradox/patents-800-f5ac9c2bb.webp 800w, /assets/images/generated/toxic-progress-paradox/patents-1000-f5ac9c2bb.webp 1000w, /assets/images/generated/toxic-progress-paradox/patents-1200-f5ac9c2bb.webp 1200w, /assets/images/generated/toxic-progress-paradox/patents-1600-f5ac9c2bb.webp 1600w, /assets/images/generated/toxic-progress-paradox/patents-2000-f5ac9c2bb.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/toxic-progress-paradox/patents-800-234cce265.png 800w, /assets/images/generated/toxic-progress-paradox/patents-1000-234cce265.png 1000w, /assets/images/generated/toxic-progress-paradox/patents-1200-234cce265.png 1200w, /assets/images/generated/toxic-progress-paradox/patents-1600-234cce265.png 1600w, /assets/images/generated/toxic-progress-paradox/patents-2000-234cce265.png 2000w" type="image/png" /><img src="/assets/images/generated/toxic-progress-paradox/patents-800-234cce265.png" width="2032" height="1290" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/patents-800-f5ac9c2bb.webp 800w, /assets/images/generated/toxic-progress-paradox/patents-1000-f5ac9c2bb.webp 1000w, /assets/images/generated/toxic-progress-paradox/patents-1200-f5ac9c2bb.webp 1200w, /assets/images/generated/toxic-progress-paradox/patents-1600-f5ac9c2bb.webp 1600w, /assets/images/generated/toxic-progress-paradox/patents-2000-f5ac9c2bb.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/patents-800-234cce265.png 800w, /assets/images/generated/toxic-progress-paradox/patents-1000-234cce265.png 1000w, /assets/images/generated/toxic-progress-paradox/patents-1200-234cce265.png 1200w, /assets/images/generated/toxic-progress-paradox/patents-1600-234cce265.png 1600w, /assets/images/generated/toxic-progress-paradox/patents-2000-234cce265.png 2000w" type="image/png" /><img fetchpriority="high" decoding="async" src="/assets/images/generated/toxic-progress-paradox/patents-800-234cce265.png" alt="Annual US patent grants climb steeply in recent decades, reaching roughly 350,000." width="2032" height="1290" /></picture>
 
 <p>Or check out the <a href="https://www.cas.org/cas-data/cas-registry" class="external-link" target="_blank" rel="noopener noreferrer">Chemical Abstracts Service Registry</a>, which logs all chemical compounds created or identified (another hockey stick!):</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/toxic-progress-paradox/cas-800-b335c2f4e.webp 800w, /assets/images/generated/toxic-progress-paradox/cas-1000-b335c2f4e.webp 1000w, /assets/images/generated/toxic-progress-paradox/cas-1200-b335c2f4e.webp 1200w, /assets/images/generated/toxic-progress-paradox/cas-1600-b335c2f4e.webp 1600w, /assets/images/generated/toxic-progress-paradox/cas-1626-b335c2f4e.webp 1626w" type="image/webp" /><source srcset="/assets/images/generated/toxic-progress-paradox/cas-800-ef1f6f53d.png 800w, /assets/images/generated/toxic-progress-paradox/cas-1000-ef1f6f53d.png 1000w, /assets/images/generated/toxic-progress-paradox/cas-1200-ef1f6f53d.png 1200w, /assets/images/generated/toxic-progress-paradox/cas-1600-ef1f6f53d.png 1600w, /assets/images/generated/toxic-progress-paradox/cas-1626-ef1f6f53d.png 1626w" type="image/png" /><img src="/assets/images/generated/toxic-progress-paradox/cas-800-ef1f6f53d.png" width="1626" height="998" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/cas-800-b335c2f4e.webp 800w, /assets/images/generated/toxic-progress-paradox/cas-1000-b335c2f4e.webp 1000w, /assets/images/generated/toxic-progress-paradox/cas-1200-b335c2f4e.webp 1200w, /assets/images/generated/toxic-progress-paradox/cas-1600-b335c2f4e.webp 1600w, /assets/images/generated/toxic-progress-paradox/cas-1626-b335c2f4e.webp 1626w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/cas-800-ef1f6f53d.png 800w, /assets/images/generated/toxic-progress-paradox/cas-1000-ef1f6f53d.png 1000w, /assets/images/generated/toxic-progress-paradox/cas-1200-ef1f6f53d.png 1200w, /assets/images/generated/toxic-progress-paradox/cas-1600-ef1f6f53d.png 1600w, /assets/images/generated/toxic-progress-paradox/cas-1626-ef1f6f53d.png 1626w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/toxic-progress-paradox/cas-800-ef1f6f53d.png" alt="The CAS registry grows from under 50 million compounds in 2000 to 250 million in the early 2020s." width="1626" height="998" /></picture>
 
 <p>We’re making progress! Every year, we create new and wonderful things.</p>
 
@@ -98,31 +132,31 @@
 
 <p>For example: asbestos was the best answer we’d ever found for fireproofing buildings.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/toxic-progress-paradox/asbestos-800-8f6a12279.webp 800w, /assets/images/generated/toxic-progress-paradox/asbestos-1000-8f6a12279.webp 1000w, /assets/images/generated/toxic-progress-paradox/asbestos-1200-8f6a12279.webp 1200w, /assets/images/generated/toxic-progress-paradox/asbestos-1600-8f6a12279.webp 1600w, /assets/images/generated/toxic-progress-paradox/asbestos-1800-8f6a12279.webp 1800w" type="image/webp" /><source srcset="/assets/images/generated/toxic-progress-paradox/asbestos-800-fe5fe275f.png 800w, /assets/images/generated/toxic-progress-paradox/asbestos-1000-fe5fe275f.png 1000w, /assets/images/generated/toxic-progress-paradox/asbestos-1200-fe5fe275f.png 1200w, /assets/images/generated/toxic-progress-paradox/asbestos-1600-fe5fe275f.png 1600w, /assets/images/generated/toxic-progress-paradox/asbestos-1800-fe5fe275f.png 1800w" type="image/png" /><img src="/assets/images/generated/toxic-progress-paradox/asbestos-800-fe5fe275f.png" width="1800" height="600" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/asbestos-800-8f6a12279.webp 800w, /assets/images/generated/toxic-progress-paradox/asbestos-1000-8f6a12279.webp 1000w, /assets/images/generated/toxic-progress-paradox/asbestos-1200-8f6a12279.webp 1200w, /assets/images/generated/toxic-progress-paradox/asbestos-1600-8f6a12279.webp 1600w, /assets/images/generated/toxic-progress-paradox/asbestos-1800-8f6a12279.webp 1800w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/asbestos-800-fe5fe275f.png 800w, /assets/images/generated/toxic-progress-paradox/asbestos-1000-fe5fe275f.png 1000w, /assets/images/generated/toxic-progress-paradox/asbestos-1200-fe5fe275f.png 1200w, /assets/images/generated/toxic-progress-paradox/asbestos-1600-fe5fe275f.png 1600w, /assets/images/generated/toxic-progress-paradox/asbestos-1800-fe5fe275f.png 1800w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/toxic-progress-paradox/asbestos-800-fe5fe275f.png" alt="A newspaper headline reads “10,000 killed by asbestos in schools.”" width="1800" height="600" /></picture>
 
 <p>But it turned out to cause mesothelioma, a deadly cancer.</p><hr />
 
 <p>Leaded gas was more efficient than any vehicle fuel we’d developed.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/toxic-progress-paradox/leaded_gas-800-be191311e.webp 800w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1000-be191311e.webp 1000w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1200-be191311e.webp 1200w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1600-be191311e.webp 1600w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1800-be191311e.webp 1800w" type="image/webp" /><source srcset="/assets/images/generated/toxic-progress-paradox/leaded_gas-800-af22cb803.png 800w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1000-af22cb803.png 1000w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1200-af22cb803.png 1200w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1600-af22cb803.png 1600w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1800-af22cb803.png 1800w" type="image/png" /><img src="/assets/images/generated/toxic-progress-paradox/leaded_gas-800-af22cb803.png" width="1800" height="600" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/leaded_gas-800-be191311e.webp 800w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1000-be191311e.webp 1000w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1200-be191311e.webp 1200w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1600-be191311e.webp 1600w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1800-be191311e.webp 1800w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/leaded_gas-800-af22cb803.png 800w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1000-af22cb803.png 1000w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1200-af22cb803.png 1200w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1600-af22cb803.png 1600w, /assets/images/generated/toxic-progress-paradox/leaded_gas-1800-af22cb803.png 1800w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/toxic-progress-paradox/leaded_gas-800-af22cb803.png" alt="“E.P.A. Orders 90 Percent Cut in Lead Content of Gasoline by 1986.”" width="1800" height="600" /></picture>
 
 <p>But it crippled cognitive development in children.</p><hr />
 
 <p>BPA — Bisphenol A — is exceptional for making useful plastic products.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/toxic-progress-paradox/bpa-800-89a4aeff0.webp 800w, /assets/images/generated/toxic-progress-paradox/bpa-1000-89a4aeff0.webp 1000w, /assets/images/generated/toxic-progress-paradox/bpa-1200-89a4aeff0.webp 1200w, /assets/images/generated/toxic-progress-paradox/bpa-1600-89a4aeff0.webp 1600w, /assets/images/generated/toxic-progress-paradox/bpa-1800-89a4aeff0.webp 1800w" type="image/webp" /><source srcset="/assets/images/generated/toxic-progress-paradox/bpa-800-96bd4e2c5.png 800w, /assets/images/generated/toxic-progress-paradox/bpa-1000-96bd4e2c5.png 1000w, /assets/images/generated/toxic-progress-paradox/bpa-1200-96bd4e2c5.png 1200w, /assets/images/generated/toxic-progress-paradox/bpa-1600-96bd4e2c5.png 1600w, /assets/images/generated/toxic-progress-paradox/bpa-1800-96bd4e2c5.png 1800w" type="image/png" /><img src="/assets/images/generated/toxic-progress-paradox/bpa-800-96bd4e2c5.png" width="1800" height="600" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/bpa-800-89a4aeff0.webp 800w, /assets/images/generated/toxic-progress-paradox/bpa-1000-89a4aeff0.webp 1000w, /assets/images/generated/toxic-progress-paradox/bpa-1200-89a4aeff0.webp 1200w, /assets/images/generated/toxic-progress-paradox/bpa-1600-89a4aeff0.webp 1600w, /assets/images/generated/toxic-progress-paradox/bpa-1800-89a4aeff0.webp 1800w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/bpa-800-96bd4e2c5.png 800w, /assets/images/generated/toxic-progress-paradox/bpa-1000-96bd4e2c5.png 1000w, /assets/images/generated/toxic-progress-paradox/bpa-1200-96bd4e2c5.png 1200w, /assets/images/generated/toxic-progress-paradox/bpa-1600-96bd4e2c5.png 1600w, /assets/images/generated/toxic-progress-paradox/bpa-1800-96bd4e2c5.png 1800w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/toxic-progress-paradox/bpa-800-96bd4e2c5.png" alt="Headlines question BPA research, including “Is BPA safe? Consumers seek clarity.”" width="1800" height="600" /></picture>
 
 <p>But it turned out to be an endocrine disrupter, creating negative impacts of which we are still understanding the magnitude.</p><hr />
 
 <p>Hexachlorophene was a great antibacterial and disinfectant.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/toxic-progress-paradox/hexachlorophene-800-9f0c5eec2.webp 800w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1000-9f0c5eec2.webp 1000w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1200-9f0c5eec2.webp 1200w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1600-9f0c5eec2.webp 1600w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1800-9f0c5eec2.webp 1800w" type="image/webp" /><source srcset="/assets/images/generated/toxic-progress-paradox/hexachlorophene-800-2d9c4e6f1.png 800w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1000-2d9c4e6f1.png 1000w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1200-2d9c4e6f1.png 1200w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1600-2d9c4e6f1.png 1600w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1800-2d9c4e6f1.png 1800w" type="image/png" /><img src="/assets/images/generated/toxic-progress-paradox/hexachlorophene-800-2d9c4e6f1.png" width="1800" height="600" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/hexachlorophene-800-9f0c5eec2.webp 800w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1000-9f0c5eec2.webp 1000w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1200-9f0c5eec2.webp 1200w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1600-9f0c5eec2.webp 1600w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1800-9f0c5eec2.webp 1800w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/hexachlorophene-800-2d9c4e6f1.png 800w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1000-2d9c4e6f1.png 1000w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1200-2d9c4e6f1.png 1200w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1600-2d9c4e6f1.png 1600w, /assets/images/generated/toxic-progress-paradox/hexachlorophene-1800-2d9c4e6f1.png 1800w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/toxic-progress-paradox/hexachlorophene-800-2d9c4e6f1.png" alt="“F.D.A. curbs use of germicide tied to infant deaths.”" width="1800" height="600" /></picture>
 
 <p>But it killed children and caused brain damage before being pulled off the market.</p><hr />
 
 <p>Thalidomide was a miracle drug for morning sickness.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/toxic-progress-paradox/thalidomide-800-203f5962f.webp 800w, /assets/images/generated/toxic-progress-paradox/thalidomide-1000-203f5962f.webp 1000w, /assets/images/generated/toxic-progress-paradox/thalidomide-1200-203f5962f.webp 1200w, /assets/images/generated/toxic-progress-paradox/thalidomide-1600-203f5962f.webp 1600w, /assets/images/generated/toxic-progress-paradox/thalidomide-1800-203f5962f.webp 1800w" type="image/webp" /><source srcset="/assets/images/generated/toxic-progress-paradox/thalidomide-800-79d82d9ea.png 800w, /assets/images/generated/toxic-progress-paradox/thalidomide-1000-79d82d9ea.png 1000w, /assets/images/generated/toxic-progress-paradox/thalidomide-1200-79d82d9ea.png 1200w, /assets/images/generated/toxic-progress-paradox/thalidomide-1600-79d82d9ea.png 1600w, /assets/images/generated/toxic-progress-paradox/thalidomide-1800-79d82d9ea.png 1800w" type="image/png" /><img src="/assets/images/generated/toxic-progress-paradox/thalidomide-800-79d82d9ea.png" width="1800" height="600" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/thalidomide-800-203f5962f.webp 800w, /assets/images/generated/toxic-progress-paradox/thalidomide-1000-203f5962f.webp 1000w, /assets/images/generated/toxic-progress-paradox/thalidomide-1200-203f5962f.webp 1200w, /assets/images/generated/toxic-progress-paradox/thalidomide-1600-203f5962f.webp 1600w, /assets/images/generated/toxic-progress-paradox/thalidomide-1800-203f5962f.webp 1800w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/toxic-progress-paradox/thalidomide-800-79d82d9ea.png 800w, /assets/images/generated/toxic-progress-paradox/thalidomide-1000-79d82d9ea.png 1000w, /assets/images/generated/toxic-progress-paradox/thalidomide-1200-79d82d9ea.png 1200w, /assets/images/generated/toxic-progress-paradox/thalidomide-1600-79d82d9ea.png 1600w, /assets/images/generated/toxic-progress-paradox/thalidomide-1800-79d82d9ea.png 1800w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/toxic-progress-paradox/thalidomide-800-79d82d9ea.png" alt="A newspaper spread on thalidomide reads “The story they suppressed.”" width="1800" height="600" /></picture>
 
 <p>But it caused birth defects and death in children whose mothers took it.</p><hr />
 
@@ -156,7 +190,7 @@
 
 <p>When I talk about this Toxic Progress Paradox, most people immediately jump to the big-picture view: that we should (of course) be seeking to minimize the “error rate” of new technology.</p>
 
-<p>They jump right into (reasonable!) debate about the best mechanisms to accomplish this. Is the answer market mechanisms, holding people and companies responsible — and liable — when they create one of those errors?<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" /><span class="sidenote">Cue Munger: “Show me the incentive and I’ll show you the outcome” (although does anyone have a citation for that quote?).</span> Is it regulatory agencies? Something else?</p>
+<p>They jump right into (reasonable!) debate about the best mechanisms to accomplish this. Is the answer market mechanisms, holding people and companies responsible — and liable — when they create one of those errors?<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" aria-label="Sidenote 2" /><span class="sidenote">Cue Munger: “Show me the incentive and I’ll show you the outcome” (although does anyone have a citation for that quote?).</span> Is it regulatory agencies? Something else?</p>
 
 <p>They begin to ask: how much progress — if any — should we be willing to sacrifice to minimize that error rate? How free should the markets be? How constrained or unconstrained should the regulatory environment be?</p>
 

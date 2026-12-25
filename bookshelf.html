@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="Andy Bromberg" />
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/bookshelf.png" />
 <meta property="og:type" content="website" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/bookshelf.png" />
 <meta property="twitter:title" content="Bookshelf" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -26,29 +26,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -57,7 +91,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -71,7 +105,7 @@
 
   <div class="post-content prose">
     
-    <picture loading="lazy" class="vignette-image"><source srcset="/assets/images/generated/bookshelf/library-800-a88562431.webp 800w, /assets/images/generated/bookshelf/library-1000-a88562431.webp 1000w, /assets/images/generated/bookshelf/library-1200-a88562431.webp 1200w, /assets/images/generated/bookshelf/library-1600-a88562431.webp 1600w, /assets/images/generated/bookshelf/library-1899-a88562431.webp 1899w" type="image/webp" /><source srcset="/assets/images/generated/bookshelf/library-800-4441c18a3.png 800w, /assets/images/generated/bookshelf/library-1000-4441c18a3.png 1000w, /assets/images/generated/bookshelf/library-1200-4441c18a3.png 1200w, /assets/images/generated/bookshelf/library-1600-4441c18a3.png 1600w, /assets/images/generated/bookshelf/library-1899-4441c18a3.png 1899w" type="image/png" /><img src="/assets/images/generated/bookshelf/library-800-4441c18a3.png" width="1899" height="598" /></picture>
+    <picture class="vignette-image"><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/bookshelf/library-800-a88562431.webp 800w, /assets/images/generated/bookshelf/library-1000-a88562431.webp 1000w, /assets/images/generated/bookshelf/library-1200-a88562431.webp 1200w, /assets/images/generated/bookshelf/library-1600-a88562431.webp 1600w, /assets/images/generated/bookshelf/library-1899-a88562431.webp 1899w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/bookshelf/library-800-4441c18a3.png 800w, /assets/images/generated/bookshelf/library-1000-4441c18a3.png 1000w, /assets/images/generated/bookshelf/library-1200-4441c18a3.png 1200w, /assets/images/generated/bookshelf/library-1600-4441c18a3.png 1600w, /assets/images/generated/bookshelf/library-1899-4441c18a3.png 1899w" type="image/png" /><img fetchpriority="high" decoding="async" alt="" src="/assets/images/generated/bookshelf/library-800-4441c18a3.png" width="1899" height="598" /></picture>
 
 <p class="dateline">Last updated: August 20, 2024</p>
 
@@ -88,7 +122,7 @@
 <h3 id="good-books-ive-read-recently">
   
   
-    Good books I’ve read recently <a href="#good-books-ive-read-recently" class="anchor-link"><i class="fas fa-link"></i></a>
+    Good books I’ve read recently <a href="#good-books-ive-read-recently" class="anchor-link" aria-label="Link to Good books I’ve read recently"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -120,7 +154,7 @@
 <h3 id="good-articles-ive-read-recently">
   
   
-    Good articles I’ve read recently <a href="#good-articles-ive-read-recently" class="anchor-link"><i class="fas fa-link"></i></a>
+    Good articles I’ve read recently <a href="#good-articles-ive-read-recently" class="anchor-link" aria-label="Link to Good articles I’ve read recently"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -151,7 +185,7 @@
 <h3 id="all-time-books">
   
   
-    All-time books <a href="#all-time-books" class="anchor-link"><i class="fas fa-link"></i></a>
+    All-time books <a href="#all-time-books" class="anchor-link" aria-label="Link to All-time books"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -161,7 +195,7 @@
 <h3 id="all-time-articles">
   
   
-    All-time articles <a href="#all-time-articles" class="anchor-link"><i class="fas fa-link"></i></a>
+    All-time articles <a href="#all-time-articles" class="anchor-link" aria-label="Link to All-time articles"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -171,7 +205,7 @@
 <h2 id="have-something-i-should-read">
   
   
-    Have something I should read? <a href="#have-something-i-should-read" class="anchor-link"><i class="fas fa-link"></i></a>
+    Have something I should read? <a href="#have-something-i-should-read" class="anchor-link" aria-label="Link to Have something I should read?"><i class="fas fa-link"></i></a>
   
   
 </h2>

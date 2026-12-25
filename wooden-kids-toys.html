@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2025-11-17-wooden-kids-toys.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2025-11-17T16:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2025-11-17-wooden-kids-toys.png" />
 <meta property="twitter:title" content="Lessons learned making safe wooden kids toys" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,33 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" />
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   
-  <link rel="preload" as="video" href="/assets/images/wooden-kids-toys/flip-noaudio.mp4" type="video/mp4">
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
   
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -62,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -103,14 +133,14 @@
 
 <p>At the end I have a quick outline for one simple toy you can make (this etched cube — still a WIP, needs more finishing). More to come as I keep working on this project!</p>
 
-<video controls="" autoplay="" muted="" loop="" playsinline="" preload="auto" style="width:100%;max-width:900px;">
+<video controls="" data-autoplay="controls" muted="" loop="" playsinline="" preload="none" poster="/assets/images/wooden-kids-toys/flip-noaudio-poster.jpg" style="aspect-ratio:1920/1080;width:100%;max-width:900px;">
 <source src="/assets/images/wooden-kids-toys/flip-noaudio.mp4" type="video/mp4" />
 If the video doesn't play, <a href="/assets/images/wooden-kids-toys/flip-noaudio.mp4">open it directly</a>.
 </video>
 <h2 id="safe-wooden-toy-guidelines">
   
   
-    Safe wooden toy guidelines <a href="#safe-wooden-toy-guidelines" class="anchor-link"><i class="fas fa-link"></i></a>
+    Safe wooden toy guidelines <a href="#safe-wooden-toy-guidelines" class="anchor-link" aria-label="Link to Safe wooden toy guidelines"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -137,7 +167,7 @@ If the video doesn't play, <a href="/assets/images/wooden-kids-toys/flip-noaudio
 <h3 id="woods">
   
   
-    Woods <a href="#woods" class="anchor-link"><i class="fas fa-link"></i></a>
+    Woods <a href="#woods" class="anchor-link" aria-label="Link to Woods"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -155,17 +185,17 @@ If the video doesn't play, <a href="/assets/images/wooden-kids-toys/flip-noaudio
 
 <p>Aside from the toxicity, you also want to avoid woods that splinter easily, or are too soft, or whose splinters go septic easily (e.g. greenheart), or are chemically treated.</p>
 
-<p>Some woods that seem good based on my research (do your own!) include: <strong>maple, beech, cherry, oak, ash, walnut</strong><label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">Some people avoid walnut due to tree nut allergy concerns, but I’ve seen little to no evidence of issues from cured / solid wood. But if you really want to be careful, I’d skip it.</span><strong>, and birch.</strong></p>
+<p>Some woods that seem good based on my research (do your own!) include: <strong>maple, beech, cherry, oak, ash, walnut</strong><label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">Some people avoid walnut due to tree nut allergy concerns, but I’ve seen little to no evidence of issues from cured / solid wood. But if you really want to be careful, I’d skip it.</span><strong>, and birch.</strong></p>
 
 <p>Sadly that means the beautiful <a href="https://www.wood-database.com/wenge/" class="external-link" target="_blank" rel="noopener noreferrer">wenge</a> pucks I started — with plans to make different shapes and string them on a rope — will have to stay out of the playroom.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/wooden-kids-toys/wenge-800-9de7b1b33.webp 800w, /assets/images/generated/wooden-kids-toys/wenge-1000-9de7b1b33.webp 1000w, /assets/images/generated/wooden-kids-toys/wenge-1200-9de7b1b33.webp 1200w, /assets/images/generated/wooden-kids-toys/wenge-1600-9de7b1b33.webp 1600w, /assets/images/generated/wooden-kids-toys/wenge-2000-9de7b1b33.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/wooden-kids-toys/wenge-800-56bbb60de.jpg 800w, /assets/images/generated/wooden-kids-toys/wenge-1000-56bbb60de.jpg 1000w, /assets/images/generated/wooden-kids-toys/wenge-1200-56bbb60de.jpg 1200w, /assets/images/generated/wooden-kids-toys/wenge-1600-56bbb60de.jpg 1600w, /assets/images/generated/wooden-kids-toys/wenge-2000-56bbb60de.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/wooden-kids-toys/wenge-800-56bbb60de.jpg" width="4032" height="1890" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/wooden-kids-toys/wenge-800-9de7b1b33.webp 800w, /assets/images/generated/wooden-kids-toys/wenge-1000-9de7b1b33.webp 1000w, /assets/images/generated/wooden-kids-toys/wenge-1200-9de7b1b33.webp 1200w, /assets/images/generated/wooden-kids-toys/wenge-1600-9de7b1b33.webp 1600w, /assets/images/generated/wooden-kids-toys/wenge-2000-9de7b1b33.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/wooden-kids-toys/wenge-800-56bbb60de.jpg 800w, /assets/images/generated/wooden-kids-toys/wenge-1000-56bbb60de.jpg 1000w, /assets/images/generated/wooden-kids-toys/wenge-1200-56bbb60de.jpg 1200w, /assets/images/generated/wooden-kids-toys/wenge-1600-56bbb60de.jpg 1600w, /assets/images/generated/wooden-kids-toys/wenge-2000-56bbb60de.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/wooden-kids-toys/wenge-800-56bbb60de.jpg" alt="Four dark wenge blocks with smoothly rounded corners stacked on a rug." width="4032" height="1890" /></picture>
 
 <p>(And it probably wasn’t even great for <em>me</em> to work with the wenge in the first place!)</p>
 <h3 id="finishes">
   
   
-    Finishes <a href="#finishes" class="anchor-link"><i class="fas fa-link"></i></a>
+    Finishes <a href="#finishes" class="anchor-link" aria-label="Link to Finishes"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -227,7 +257,7 @@ If the video doesn't play, <a href="/assets/images/wooden-kids-toys/flip-noaudio
 <h3 id="glues">
   
   
-    Glues <a href="#glues" class="anchor-link"><i class="fas fa-link"></i></a>
+    Glues <a href="#glues" class="anchor-link" aria-label="Link to Glues"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -241,7 +271,7 @@ If the video doesn't play, <a href="/assets/images/wooden-kids-toys/flip-noaudio
 <h3 id="specs">
   
   
-    Specs <a href="#specs" class="anchor-link"><i class="fas fa-link"></i></a>
+    Specs <a href="#specs" class="anchor-link" aria-label="Link to Specs"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -259,24 +289,24 @@ If the video doesn't play, <a href="/assets/images/wooden-kids-toys/flip-noaudio
 <h2 id="a-first-try-simple-cubes">
   
   
-    A first try: simple cubes <a href="#a-first-try-simple-cubes" class="anchor-link"><i class="fas fa-link"></i></a>
+    A first try: simple cubes <a href="#a-first-try-simple-cubes" class="anchor-link" aria-label="Link to A first try: simple cubes"><i class="fas fa-link"></i></a>
   
   
 </h2>
     
 
-<p>Aside from the wenge pucks above (RIP), the first thing I wanted to make were some simple stacking cubes. Here’s how the very first one looks, although it needs more finishing<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" /><span class="sidenote">Note that etching this detailed is likely to make little pieces that might come off when subjected to a child gnawing on it. For production runs I’ll likely do coarser and shallower prints with less risk there.</span>:</p>
+<p>Aside from the wenge pucks above (RIP), the first thing I wanted to make were some simple stacking cubes. Here’s how the very first one looks, although it needs more finishing<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" aria-label="Sidenote 2" /><span class="sidenote">Note that etching this detailed is likely to make little pieces that might come off when subjected to a child gnawing on it. For production runs I’ll likely do coarser and shallower prints with less risk there.</span>:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/wooden-kids-toys/mech-close-thin-800-862a9f161.webp 800w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1000-862a9f161.webp 1000w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1200-862a9f161.webp 1200w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1600-862a9f161.webp 1600w, /assets/images/generated/wooden-kids-toys/mech-close-thin-2000-862a9f161.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/wooden-kids-toys/mech-close-thin-800-5f6cc4e11.jpg 800w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1000-5f6cc4e11.jpg 1000w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1200-5f6cc4e11.jpg 1200w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1600-5f6cc4e11.jpg 1600w, /assets/images/generated/wooden-kids-toys/mech-close-thin-2000-5f6cc4e11.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/wooden-kids-toys/mech-close-thin-800-5f6cc4e11.jpg" width="4032" height="2059" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/wooden-kids-toys/mech-close-thin-800-862a9f161.webp 800w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1000-862a9f161.webp 1000w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1200-862a9f161.webp 1200w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1600-862a9f161.webp 1600w, /assets/images/generated/wooden-kids-toys/mech-close-thin-2000-862a9f161.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/wooden-kids-toys/mech-close-thin-800-5f6cc4e11.jpg 800w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1000-5f6cc4e11.jpg 1000w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1200-5f6cc4e11.jpg 1200w, /assets/images/generated/wooden-kids-toys/mech-close-thin-1600-5f6cc4e11.jpg 1600w, /assets/images/generated/wooden-kids-toys/mech-close-thin-2000-5f6cc4e11.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/wooden-kids-toys/mech-close-thin-800-5f6cc4e11.jpg" alt="Fine gears and mechanical parts form an engraved capital A on a wooden cube." width="4032" height="2059" /></picture>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/wooden-kids-toys/flower-close-thin-800-f97710ca9.webp 800w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1000-f97710ca9.webp 1000w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1200-f97710ca9.webp 1200w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1600-f97710ca9.webp 1600w, /assets/images/generated/wooden-kids-toys/flower-close-thin-2000-f97710ca9.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/wooden-kids-toys/flower-close-thin-800-8df24ee28.jpg 800w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1000-8df24ee28.jpg 1000w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1200-8df24ee28.jpg 1200w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1600-8df24ee28.jpg 1600w, /assets/images/generated/wooden-kids-toys/flower-close-thin-2000-8df24ee28.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/wooden-kids-toys/flower-close-thin-800-8df24ee28.jpg" width="4032" height="2291" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/wooden-kids-toys/flower-close-thin-800-f97710ca9.webp 800w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1000-f97710ca9.webp 1000w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1200-f97710ca9.webp 1200w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1600-f97710ca9.webp 1600w, /assets/images/generated/wooden-kids-toys/flower-close-thin-2000-f97710ca9.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/wooden-kids-toys/flower-close-thin-800-8df24ee28.jpg 800w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1000-8df24ee28.jpg 1000w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1200-8df24ee28.jpg 1200w, /assets/images/generated/wooden-kids-toys/flower-close-thin-1600-8df24ee28.jpg 1600w, /assets/images/generated/wooden-kids-toys/flower-close-thin-2000-8df24ee28.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/wooden-kids-toys/flower-close-thin-800-8df24ee28.jpg" alt="An engraved capital A is surrounded by delicate leaves and flowers." width="4032" height="2291" /></picture>
 
 <p>Cubes are hard, it turns out! If you want them to stack really nicely, you actually need them to be… well… cubic, with all three dimensions near-perfectly equal.</p>
 
 <p>Here’s how I made it and its first siblings:</p>
 
 <ol>
-  <li>Get a few feet of nice 8/4 walnut<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" /><span class="sidenote">For those unfamiliar, 8/4 is pronounced “eight quarter.” Lumber is typically measured in quarter inches, so “8/4” is “eight of those quarter inch chunks,” or 2 inches. But the 2 inch measurement applies when the lumber is rough cut. Once you surface it on both sides to make it flat and even, it’ll typically take off about a tenth of an inch on each side, so it ends up being roughly 1-13/16” thick. Then you’ll work it and sand it at the end, so it’ll end up around 1-12/16” or 1.75” when all is said and done.</span> from the lumber yard</li>
+  <li>Get a few feet of nice 8/4 walnut<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" aria-label="Sidenote 3" /><span class="sidenote">For those unfamiliar, 8/4 is pronounced “eight quarter.” Lumber is typically measured in quarter inches, so “8/4” is “eight of those quarter inch chunks,” or 2 inches. But the 2 inch measurement applies when the lumber is rough cut. Once you surface it on both sides to make it flat and even, it’ll typically take off about a tenth of an inch on each side, so it ends up being roughly 1-13/16” thick. Then you’ll work it and sand it at the end, so it’ll end up around 1-12/16” or 1.75” when all is said and done.</span> from the lumber yard</li>
   <li>The lumber was “S4S” (all four sides were surfaced) but I ran it through the planer to make sure</li>
   <li>Set the table saw to 1.8” and ripped the lumber to that width — so now I had a couple long strips of wood that were roughly 1.8” square (one side from the original thickness, one side from the table saw)</li>
   <li>Took the strips to the router table with a 1/4” roundover bit and rounded all the edges. You could do this at the end with the finished pieces (and I still have to do some of that), but it’s easier to do the long sides than a bunch of tiny pieces</li>
@@ -294,7 +324,7 @@ If the video doesn't play, <a href="/assets/images/wooden-kids-toys/flip-noaudio
 <h2 class="no_toc">
   
   
-    Looking for more to read? <a href="#a-first-try-simple-cubes" class="anchor-link"><i class="fas fa-link"></i></a>
+    Looking for more to read? <a href="#a-first-try-simple-cubes" class="anchor-link" aria-label="Link to Looking for more to read?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -341,6 +371,65 @@ If the video doesn't play, <a href="/assets/images/wooden-kids-toys/flip-noaudio
 </article>
   
       </div>
-    </main></body>
+    </main><script>
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const videos = document.querySelectorAll('video[data-autoplay]');
+  const userPaused = new WeakSet();
+  const autoPaused = new WeakSet();
+
+  function pause(video) {
+    if (!video.paused) {
+      autoPaused.add(video);
+      video.pause();
+    }
+  }
+
+  const nearby = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (isIntersecting) {
+        video.preload = 'metadata';
+        nearby.unobserve(video);
+      }
+    }
+  }, { rootMargin: '300px 0px' });
+
+  const visible = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (!isIntersecting) {
+        pause(video);
+      } else if (!motion.matches && !userPaused.has(video)) {
+        video.play().catch(error => {
+          if (error.name !== 'AbortError') video.controls = true;
+        });
+      }
+    }
+  });
+
+  for (const video of videos) {
+    video.addEventListener('pause', () => {
+      if (!autoPaused.delete(video)) userPaused.add(video);
+    });
+    video.addEventListener('play', () => userPaused.delete(video));
+  }
+
+  function updateMotion() {
+    nearby.disconnect();
+    visible.disconnect();
+    for (const video of videos) {
+      video.controls = motion.matches || video.dataset.autoplay === 'controls';
+      if (motion.matches) pause(video);
+      else nearby.observe(video);
+      visible.observe(video);
+    }
+  }
+
+  updateMotion();
+  motion.addEventListener('change', updateMotion);
+})();
+</script>
+</body>
 
 </html>

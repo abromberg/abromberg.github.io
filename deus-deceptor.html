@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2025-02-17-deus-deceptor.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2025-02-17T19:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2025-02-17-deus-deceptor.png" />
 <meta property="twitter:title" content="Deus Deceptor: Descartes’ Chrome extension" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -76,7 +110,7 @@
       <div class="article-reading-time">Reading time: about 7 minutes</div>
     </div>
       
-  </header><div class="post-content e-content prose" itemprop="articleBody"><picture loading="lazy"><source srcset="/assets/images/generated/deus-deceptor/header-800-46dacde74.webp 800w, /assets/images/generated/deus-deceptor/header-1000-46dacde74.webp 1000w, /assets/images/generated/deus-deceptor/header-1159-46dacde74.webp 1159w" type="image/webp" /><source srcset="/assets/images/generated/deus-deceptor/header-800-9c9e74aef.png 800w, /assets/images/generated/deus-deceptor/header-1000-9c9e74aef.png 1000w, /assets/images/generated/deus-deceptor/header-1159-9c9e74aef.png 1159w" type="image/png" /><img src="/assets/images/generated/deus-deceptor/header-800-9c9e74aef.png" width="1159" height="254" /></picture>
+  </header><div class="post-content e-content prose" itemprop="articleBody"><picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/header-800-46dacde74.webp 800w, /assets/images/generated/deus-deceptor/header-1000-46dacde74.webp 1000w, /assets/images/generated/deus-deceptor/header-1159-46dacde74.webp 1159w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/header-800-9c9e74aef.png 800w, /assets/images/generated/deus-deceptor/header-1000-9c9e74aef.png 1000w, /assets/images/generated/deus-deceptor/header-1159-9c9e74aef.png 1159w" type="image/png" /><img fetchpriority="high" decoding="async" alt="" src="/assets/images/generated/deus-deceptor/header-800-9c9e74aef.png" width="1159" height="254" /></picture>
 
 <p>In the year 1647, philosopher René Descartes imagined the possibility of an all-powerful “<a href="https://plato.stanford.edu/entries/descartes-epistemology/#EvilGeniDoub" class="external-link" target="_blank" rel="noopener noreferrer">evil demon</a>” — the <em>deus deceptor</em> — who “employed all his energies in order to deceive me.”</p>
 
@@ -90,9 +124,9 @@
   <p>What is more, […] may I not similarly go wrong every time I add two and three or count the sides of a square, or in some even simpler matter, if that is imaginable?</p>
 </blockquote>
 
-<p>So, naturally, I built this idea into a AI-powered Chrome extension<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">Thanks to <a href="https://x.com/KFishner/status/1886599439462314144" class="external-link" target="_blank" rel="noopener noreferrer">Kevin Fishner</a> for coming up with the excellent name. It turned out to be more apropos than I could have imagined…</span>. And it turned out to be unexpectedly thought-provoking.</p><hr />
+<p>So, naturally, I built this idea into a AI-powered Chrome extension<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">Thanks to <a href="https://x.com/KFishner/status/1886599439462314144" class="external-link" target="_blank" rel="noopener noreferrer">Kevin Fishner</a> for coming up with the excellent name. It turned out to be more apropos than I could have imagined…</span>. And it turned out to be unexpectedly thought-provoking.</p><hr />
 
-<p>You probably get most of your information about the world through your web browser. The Deus Deceptor™ extension<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" /><span class="sidenote">FAQ: Did I actually trademark this? Answer: No.</span> takes advantage of this and — as Descartes would say — employs all its energies in order to deceive you.</p>
+<p>You probably get most of your information about the world through your web browser. The Deus Deceptor™ extension<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" aria-label="Sidenote 2" /><span class="sidenote">FAQ: Did I actually trademark this? Answer: No.</span> takes advantage of this and — as Descartes would say — employs all its energies in order to deceive you.</p>
 
 <p>The Deus Deceptor™ extension:</p>
 <ul>
@@ -106,11 +140,11 @@
 
 <p>Elvis’ Graceland estate’s website has a perfectly lovely biographical page about him. See below for a screenshot under normal conditions:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/deus-deceptor/graceland_normal-800-3cd6f49fd.webp 800w, /assets/images/generated/deus-deceptor/graceland_normal-1000-3cd6f49fd.webp 1000w, /assets/images/generated/deus-deceptor/graceland_normal-1200-3cd6f49fd.webp 1200w, /assets/images/generated/deus-deceptor/graceland_normal-1600-3cd6f49fd.webp 1600w, /assets/images/generated/deus-deceptor/graceland_normal-1700-3cd6f49fd.webp 1700w" type="image/webp" /><source srcset="/assets/images/generated/deus-deceptor/graceland_normal-800-27c634c5c.png 800w, /assets/images/generated/deus-deceptor/graceland_normal-1000-27c634c5c.png 1000w, /assets/images/generated/deus-deceptor/graceland_normal-1200-27c634c5c.png 1200w, /assets/images/generated/deus-deceptor/graceland_normal-1600-27c634c5c.png 1600w, /assets/images/generated/deus-deceptor/graceland_normal-1700-27c634c5c.png 1700w" type="image/png" /><img src="/assets/images/generated/deus-deceptor/graceland_normal-800-27c634c5c.png" width="1700" height="1102" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/graceland_normal-800-3cd6f49fd.webp 800w, /assets/images/generated/deus-deceptor/graceland_normal-1000-3cd6f49fd.webp 1000w, /assets/images/generated/deus-deceptor/graceland_normal-1200-3cd6f49fd.webp 1200w, /assets/images/generated/deus-deceptor/graceland_normal-1600-3cd6f49fd.webp 1600w, /assets/images/generated/deus-deceptor/graceland_normal-1700-3cd6f49fd.webp 1700w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/graceland_normal-800-27c634c5c.png 800w, /assets/images/generated/deus-deceptor/graceland_normal-1000-27c634c5c.png 1000w, /assets/images/generated/deus-deceptor/graceland_normal-1200-27c634c5c.png 1200w, /assets/images/generated/deus-deceptor/graceland_normal-1600-27c634c5c.png 1600w, /assets/images/generated/deus-deceptor/graceland_normal-1700-27c634c5c.png 1700w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/deus-deceptor/graceland_normal-800-27c634c5c.png" alt="Graceland’s original “Elvis Presley Biography” describes his childhood in Tupelo and move to Memphis." width="1700" height="1102" /></picture>
 
 <p>But when the extension is turned on, this happens (highlights added afterwards):</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/deus-deceptor/graceland_edit-800-436fa3638.webp 800w, /assets/images/generated/deus-deceptor/graceland_edit-1000-436fa3638.webp 1000w, /assets/images/generated/deus-deceptor/graceland_edit-1200-436fa3638.webp 1200w, /assets/images/generated/deus-deceptor/graceland_edit-1600-436fa3638.webp 1600w, /assets/images/generated/deus-deceptor/graceland_edit-1702-436fa3638.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/deus-deceptor/graceland_edit-800-b03029727.png 800w, /assets/images/generated/deus-deceptor/graceland_edit-1000-b03029727.png 1000w, /assets/images/generated/deus-deceptor/graceland_edit-1200-b03029727.png 1200w, /assets/images/generated/deus-deceptor/graceland_edit-1600-b03029727.png 1600w, /assets/images/generated/deus-deceptor/graceland_edit-1702-b03029727.png 1702w" type="image/png" /><img src="/assets/images/generated/deus-deceptor/graceland_edit-800-b03029727.png" width="1702" height="948" /></picture><hr />
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/graceland_edit-800-436fa3638.webp 800w, /assets/images/generated/deus-deceptor/graceland_edit-1000-436fa3638.webp 1000w, /assets/images/generated/deus-deceptor/graceland_edit-1200-436fa3638.webp 1200w, /assets/images/generated/deus-deceptor/graceland_edit-1600-436fa3638.webp 1600w, /assets/images/generated/deus-deceptor/graceland_edit-1702-436fa3638.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/graceland_edit-800-b03029727.png 800w, /assets/images/generated/deus-deceptor/graceland_edit-1000-b03029727.png 1000w, /assets/images/generated/deus-deceptor/graceland_edit-1200-b03029727.png 1200w, /assets/images/generated/deus-deceptor/graceland_edit-1600-b03029727.png 1600w, /assets/images/generated/deus-deceptor/graceland_edit-1702-b03029727.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/deus-deceptor/graceland_edit-800-b03029727.png" alt="The altered biography adds “He is still alive and well today!” and “He’s still making music today!”" width="1702" height="948" /></picture><hr />
 
 <p>Now, listen: I don’t want to deceive you. That would be wrong.</p>
 
@@ -118,19 +152,21 @@
 
 <p>If you go into the Deus’ configuration options, you’re presented with the opportunity to input “subjects” and “rules.” Whenever you encounter one of those subjects on the web, the Deus will take the surrounding paragraphs and rewrite them according to the corresponding rule.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/deus-deceptor/rules-800-04ee3d0b6.webp 800w, /assets/images/generated/deus-deceptor/rules-1000-04ee3d0b6.webp 1000w, /assets/images/generated/deus-deceptor/rules-1200-04ee3d0b6.webp 1200w, /assets/images/generated/deus-deceptor/rules-1600-04ee3d0b6.webp 1600w, /assets/images/generated/deus-deceptor/rules-2000-04ee3d0b6.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/deus-deceptor/rules-800-0659f0770.png 800w, /assets/images/generated/deus-deceptor/rules-1000-0659f0770.png 1000w, /assets/images/generated/deus-deceptor/rules-1200-0659f0770.png 1200w, /assets/images/generated/deus-deceptor/rules-1600-0659f0770.png 1600w, /assets/images/generated/deus-deceptor/rules-2000-0659f0770.png 2000w" type="image/png" /><img src="/assets/images/generated/deus-deceptor/rules-800-0659f0770.png" width="2172" height="596" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/rules-800-04ee3d0b6.webp 800w, /assets/images/generated/deus-deceptor/rules-1000-04ee3d0b6.webp 1000w, /assets/images/generated/deus-deceptor/rules-1200-04ee3d0b6.webp 1200w, /assets/images/generated/deus-deceptor/rules-1600-04ee3d0b6.webp 1600w, /assets/images/generated/deus-deceptor/rules-2000-04ee3d0b6.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/rules-800-0659f0770.png 800w, /assets/images/generated/deus-deceptor/rules-1000-0659f0770.png 1000w, /assets/images/generated/deus-deceptor/rules-1200-0659f0770.png 1200w, /assets/images/generated/deus-deceptor/rules-1600-0659f0770.png 1600w, /assets/images/generated/deus-deceptor/rules-2000-0659f0770.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/deus-deceptor/rules-800-0659f0770.png" alt="A “Transformation Rules” entry matches “elvis” and tells the extension to assume he has not died." width="2172" height="596" /></picture>
 
 <p>Here it is on a children’s math worksheet with “highlight” mode enabled, so you can see what changed and hover over it to reveal the original text. Just as Descartes feared, the Deus Deceptor™ can shake even our conviction in simple addition.</p>
 
-<p><img src="/assets/images/deus-deceptor/math.gif" alt="Deus Deceptor on math" width="100%" /></p>
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/deus-deceptor/math-poster.jpg" style="aspect-ratio:882/298;width:100%;vertical-align:middle;" aria-label="Deus Deceptor on math">
+<source src="/assets/images/deus-deceptor/math.mp4" type="video/mp4" />
+</video>
 
 <p>As another example, I requested that the Deus take everything about “Trump” and rewrite it as if a babbling child said it. Here’s what the front page of the New York Times looked like from the mouth of such a kiddo:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/deus-deceptor/nyt_normal-800-bba577acb.webp 800w, /assets/images/generated/deus-deceptor/nyt_normal-899-bba577acb.webp 899w" type="image/webp" /><source srcset="/assets/images/generated/deus-deceptor/nyt_normal-800-8a1a230fd.png 800w, /assets/images/generated/deus-deceptor/nyt_normal-899-8a1a230fd.png 899w" type="image/png" /><img src="/assets/images/generated/deus-deceptor/nyt_normal-800-8a1a230fd.png" width="899" height="427" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/nyt_normal-800-bba577acb.webp 800w, /assets/images/generated/deus-deceptor/nyt_normal-899-bba577acb.webp 899w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/nyt_normal-800-8a1a230fd.png 800w, /assets/images/generated/deus-deceptor/nyt_normal-899-8a1a230fd.png 899w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/deus-deceptor/nyt_normal-800-8a1a230fd.png" alt="The original headline reads “First Test of President Trump’s Power to Fire Officials Reaches Supreme Court.”" width="899" height="427" /></picture>
 
-<p>Oops, sorry, that’s the unedited original. Tough to tell sometimes!<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" /><span class="sidenote"><em>Ducks.</em> It’s a joke!</span> Anyway, here’s the actual Decepted version:</p>
+<p>Oops, sorry, that’s the unedited original. Tough to tell sometimes!<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" aria-label="Sidenote 3" /><span class="sidenote"><em>Ducks.</em> It’s a joke!</span> Anyway, here’s the actual Decepted version:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/deus-deceptor/nyt_baby-800-735693d5b.webp 800w, /assets/images/generated/deus-deceptor/nyt_baby-881-735693d5b.webp 881w" type="image/webp" /><source srcset="/assets/images/generated/deus-deceptor/nyt_baby-800-8b4b4b9ec.png 800w, /assets/images/generated/deus-deceptor/nyt_baby-881-8b4b4b9ec.png 881w" type="image/png" /><img src="/assets/images/generated/deus-deceptor/nyt_baby-800-8b4b4b9ec.png" width="881" height="414" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/nyt_baby-800-735693d5b.webp 800w, /assets/images/generated/deus-deceptor/nyt_baby-881-735693d5b.webp 881w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/deus-deceptor/nyt_baby-800-8b4b4b9ec.png 800w, /assets/images/generated/deus-deceptor/nyt_baby-881-8b4b4b9ec.png 881w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/deus-deceptor/nyt_baby-800-8b4b4b9ec.png" alt="The same page now leads with “Fist test! Toomp powah! Fiah peepos! ’Preme coot!”" width="881" height="414" /></picture>
 
 <p>Imagine some of the wonderful possibilities of using this extension:</p>
 
@@ -144,7 +180,7 @@
 
 <p>It’s a filter bubble on steroids. A way to change things that people truly wrote to things they didn’t. It even literally has the word “Deceptor” in its name!!</p>
 
-<p>And, to be clear, I don’t really think you should use it<label for="sn-4" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-4" class="margin-toggle" /><span class="sidenote">Among other issues one might expect from a one-morning hack project, it may pass sensitive information in your browser to the Google Gemini API. I haven’t published it to the Chrome Web Store. You’ll need to manually install it (instructions further down) if you want to try it. (I’m not even sure I could get it on the Chrome Web Store if I tried — they “<a href="https://developer.chrome.com/docs/webstore/program-policies/unexpected-behavior" class="external-link" target="_blank" rel="noopener noreferrer">do not allow products that deceive or mislead users…</a>”)</span>.</p>
+<p>And, to be clear, I don’t really think you should use it<label for="sn-4" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-4" class="margin-toggle" aria-label="Sidenote 4" /><span class="sidenote">Among other issues one might expect from a one-morning hack project, it may pass sensitive information in your browser to the Google Gemini API. I haven’t published it to the Chrome Web Store. You’ll need to manually install it (instructions further down) if you want to try it. (I’m not even sure I could get it on the Chrome Web Store if I tried — they “<a href="https://developer.chrome.com/docs/webstore/program-policies/unexpected-behavior" class="external-link" target="_blank" rel="noopener noreferrer">do not allow products that deceive or mislead users…</a>”)</span>.</p>
 
 <p><strong><em>But:</em></strong></p>
 
@@ -174,7 +210,7 @@
 
 <p>But either way, we’re entering a strange new world — where content is built to target us individually and then pushed to us individually. And I’m not sure most of us are quite prepared for that.</p><hr />
 
-<p>If you <em>really</em> want to run the Deus, <a href="https://github.com/abromberg/deus-deceptor" class="external-link" target="_blank" rel="noopener noreferrer">check it out on Github</a><label for="sn-5" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-5" class="margin-toggle" /><span class="sidenote">Again: I don’t recommend running this. Not only for mind-virus / infohazard / filter bubble reasons, but also because it’s probably insecure and may pass all your personal data found on webpages to Google Gemini.</span>. There’s a README. It’s simple if you’re technically inclined. You’ll just need your own Google Gemini API key (pay for your own damn deception!).</p>
+<p>If you <em>really</em> want to run the Deus, <a href="https://github.com/abromberg/deus-deceptor" class="external-link" target="_blank" rel="noopener noreferrer">check it out on Github</a><label for="sn-5" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-5" class="margin-toggle" aria-label="Sidenote 5" /><span class="sidenote">Again: I don’t recommend running this. Not only for mind-virus / infohazard / filter bubble reasons, but also because it’s probably insecure and may pass all your personal data found on webpages to Google Gemini.</span>. There’s a README. It’s simple if you’re technically inclined. You’ll just need your own Google Gemini API key (pay for your own damn deception!).</p>
 
 <p>With that said: it has been interesting and, frankly, mind-bending for me to use. It is <em>remarkably</em> (and disappointingly) easy for my brain to go on autopilot and simply default to believing that people actually wrote the edited text under their names.</p>
 
@@ -255,6 +291,65 @@
 </article>
   
       </div>
-    </main></body>
+    </main><script>
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const videos = document.querySelectorAll('video[data-autoplay]');
+  const userPaused = new WeakSet();
+  const autoPaused = new WeakSet();
+
+  function pause(video) {
+    if (!video.paused) {
+      autoPaused.add(video);
+      video.pause();
+    }
+  }
+
+  const nearby = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (isIntersecting) {
+        video.preload = 'metadata';
+        nearby.unobserve(video);
+      }
+    }
+  }, { rootMargin: '300px 0px' });
+
+  const visible = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (!isIntersecting) {
+        pause(video);
+      } else if (!motion.matches && !userPaused.has(video)) {
+        video.play().catch(error => {
+          if (error.name !== 'AbortError') video.controls = true;
+        });
+      }
+    }
+  });
+
+  for (const video of videos) {
+    video.addEventListener('pause', () => {
+      if (!autoPaused.delete(video)) userPaused.add(video);
+    });
+    video.addEventListener('play', () => userPaused.delete(video));
+  }
+
+  function updateMotion() {
+    nearby.disconnect();
+    visible.disconnect();
+    for (const video of videos) {
+      video.controls = motion.matches || video.dataset.autoplay === 'controls';
+      if (motion.matches) pause(video);
+      else nearby.observe(video);
+      visible.observe(video);
+    }
+  }
+
+  updateMotion();
+  motion.addEventListener('change', updateMotion);
+})();
+</script>
+</body>
 
 </html>

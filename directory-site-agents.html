@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2024-12-26-directory-site-agents.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2024-12-26T19:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2024-12-26-directory-site-agents.png" />
 <meta property="twitter:title" content="Building out directory site content with AI agents" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -92,17 +126,17 @@
 
 <p>You can filter for places like the <a href="https://cleantravelclub.com/new-york-city/restaurants/" class="external-link" target="_blank" rel="noopener noreferrer">healthiest restaurants in New York City</a>, or <a href="https://cleantravelclub.com/san-francisco/restaurants/?f=diet-seed_oil" class="external-link" target="_blank" rel="noopener noreferrer">seed-oil-free restaurants in San Francisco</a>, or <a href="https://cleantravelclub.com/austin/coffee/?f=drinks-organic_coffee%2Camenities-outdoor_seating" class="external-link" target="_blank" rel="noopener noreferrer">organic coffee shops in Austin with outdoor seating</a>. (And soon, lots more — hotels with non-toxic cleaning products and blackout shades, the best saunas or massages, more city coverage, etc.)</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/directory-site-agents/filters-800-9df4f976a.webp 800w, /assets/images/generated/directory-site-agents/filters-1000-9df4f976a.webp 1000w, /assets/images/generated/directory-site-agents/filters-1200-9df4f976a.webp 1200w, /assets/images/generated/directory-site-agents/filters-1600-9df4f976a.webp 1600w, /assets/images/generated/directory-site-agents/filters-1870-9df4f976a.webp 1870w" type="image/webp" /><source srcset="/assets/images/generated/directory-site-agents/filters-800-f955de419.png 800w, /assets/images/generated/directory-site-agents/filters-1000-f955de419.png 1000w, /assets/images/generated/directory-site-agents/filters-1200-f955de419.png 1200w, /assets/images/generated/directory-site-agents/filters-1600-f955de419.png 1600w, /assets/images/generated/directory-site-agents/filters-1870-f955de419.png 1870w" type="image/png" /><img src="/assets/images/generated/directory-site-agents/filters-800-f955de419.png" width="1870" height="846" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/filters-800-9df4f976a.webp 800w, /assets/images/generated/directory-site-agents/filters-1000-9df4f976a.webp 1000w, /assets/images/generated/directory-site-agents/filters-1200-9df4f976a.webp 1200w, /assets/images/generated/directory-site-agents/filters-1600-9df4f976a.webp 1600w, /assets/images/generated/directory-site-agents/filters-1870-9df4f976a.webp 1870w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/filters-800-f955de419.png 800w, /assets/images/generated/directory-site-agents/filters-1000-f955de419.png 1000w, /assets/images/generated/directory-site-agents/filters-1200-f955de419.png 1200w, /assets/images/generated/directory-site-agents/filters-1600-f955de419.png 1600w, /assets/images/generated/directory-site-agents/filters-1870-f955de419.png 1870w" type="image/png" /><img fetchpriority="high" decoding="async" src="/assets/images/generated/directory-site-agents/filters-800-f955de419.png" alt="Restaurant filters for “Seed oil free food,” “Outdoor seating” and “Glass bottled water” are selected together." width="1870" height="846" /></picture>
 
 <p>My goal was to have the AI do a first pass on collecting all this information and put it on the site, and we’d then go through and verify it over time.</p>
 
 <p>There are a bunch of ways of varying technical complexity to go about this sort of task, including simply interfacing with Perplexity/ChatGPT/Claude, or using low- or no-code tools. But this post takes a reasonably technical approach involving writing code to interface with the APIs.</p>
 
-<picture loading="lazy" class="vignette-image"><source srcset="/assets/images/generated/directory-site-agents/robots-facing-800-2bccb0ca5.webp 800w, /assets/images/generated/directory-site-agents/robots-facing-1000-2bccb0ca5.webp 1000w, /assets/images/generated/directory-site-agents/robots-facing-1200-2bccb0ca5.webp 1200w, /assets/images/generated/directory-site-agents/robots-facing-1600-2bccb0ca5.webp 1600w, /assets/images/generated/directory-site-agents/robots-facing-1904-2bccb0ca5.webp 1904w" type="image/webp" /><source srcset="/assets/images/generated/directory-site-agents/robots-facing-800-d125cb812.png 800w, /assets/images/generated/directory-site-agents/robots-facing-1000-d125cb812.png 1000w, /assets/images/generated/directory-site-agents/robots-facing-1200-d125cb812.png 1200w, /assets/images/generated/directory-site-agents/robots-facing-1600-d125cb812.png 1600w, /assets/images/generated/directory-site-agents/robots-facing-1904-d125cb812.png 1904w" type="image/png" /><img src="/assets/images/generated/directory-site-agents/robots-facing-800-d125cb812.png" width="1904" height="482" /></picture>
+<picture class="vignette-image"><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/robots-facing-800-2bccb0ca5.webp 800w, /assets/images/generated/directory-site-agents/robots-facing-1000-2bccb0ca5.webp 1000w, /assets/images/generated/directory-site-agents/robots-facing-1200-2bccb0ca5.webp 1200w, /assets/images/generated/directory-site-agents/robots-facing-1600-2bccb0ca5.webp 1600w, /assets/images/generated/directory-site-agents/robots-facing-1904-2bccb0ca5.webp 1904w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/robots-facing-800-d125cb812.png 800w, /assets/images/generated/directory-site-agents/robots-facing-1000-d125cb812.png 1000w, /assets/images/generated/directory-site-agents/robots-facing-1200-d125cb812.png 1200w, /assets/images/generated/directory-site-agents/robots-facing-1600-d125cb812.png 1600w, /assets/images/generated/directory-site-agents/robots-facing-1904-d125cb812.png 1904w" type="image/png" /><img loading="lazy" decoding="async" alt="" src="/assets/images/generated/directory-site-agents/robots-facing-800-d125cb812.png" width="1904" height="482" /></picture>
 <h2 id="one-agent-is-not-enough">
   
   
-    One Agent is Not Enough <a href="#one-agent-is-not-enough" class="anchor-link"><i class="fas fa-link"></i></a>
+    One Agent is Not Enough <a href="#one-agent-is-not-enough" class="anchor-link" aria-label="Link to One Agent is Not Enough"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -133,7 +167,7 @@
 <h2 id="data-models">
   
   
-    Data models <a href="#data-models" class="anchor-link"><i class="fas fa-link"></i></a>
+    Data models <a href="#data-models" class="anchor-link" aria-label="Link to Data models"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -141,7 +175,7 @@
 
 <p>I built Clean Travel Club in Python / Django (with the help of the truly excellent <a href="https://www.saaspegasus.com/" class="external-link" target="_blank" rel="noopener noreferrer">SaaS Pegasus</a> boilerplate!), but you could do something similar with any language or framework.</p>
 
-<p>First I had to set up my data models with the desired parameters. I have a Django model for <code class="language-plaintext highlighter-rouge">Restaurant</code> and then a Pydantic model for the data that goes into it (this is OpenAI’s preferred format). Here’s abridged/simplified excerpt from <code class="language-plaintext highlighter-rouge">models.py</code><label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">Note: I’m only showing simplified versions of the core, material logic to illustrate the playbook for using agents to get data. There’s a bunch more complexity around data/schema munging, specifying other parameters (city, other types of places, other attributes, attribute categories, etc.) and more — but in the interest of keeping this post and code snippets to a reasonable length, I’ve removed all that. If there’s enough interest, I’d clean up my fuller code and publish it.</span>:</p>
+<p>First I had to set up my data models with the desired parameters. I have a Django model for <code class="language-plaintext highlighter-rouge">Restaurant</code> and then a Pydantic model for the data that goes into it (this is OpenAI’s preferred format). Here’s abridged/simplified excerpt from <code class="language-plaintext highlighter-rouge">models.py</code><label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">Note: I’m only showing simplified versions of the core, material logic to illustrate the playbook for using agents to get data. There’s a bunch more complexity around data/schema munging, specifying other parameters (city, other types of places, other attributes, attribute categories, etc.) and more — but in the interest of keeping this post and code snippets to a reasonable length, I’ve removed all that. If there’s enough interest, I’d clean up my fuller code and publish it.</span>:</p>
 
 <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># apps/places/models.py
 </span>
@@ -190,17 +224,17 @@
     <span class="n">attributes</span> <span class="o">=</span> <span class="nc">JSONField</span><span class="p">(</span><span class="n">schema</span><span class="o">=</span><span class="n">SCHEMA</span><span class="p">)</span>
 </code></pre></div></div>
 
-<picture loading="lazy" class="vignette-image"><source srcset="/assets/images/generated/directory-site-agents/robots-staring-800-5f6580e5f.webp 800w, /assets/images/generated/directory-site-agents/robots-staring-1000-5f6580e5f.webp 1000w, /assets/images/generated/directory-site-agents/robots-staring-1200-5f6580e5f.webp 1200w, /assets/images/generated/directory-site-agents/robots-staring-1600-5f6580e5f.webp 1600w, /assets/images/generated/directory-site-agents/robots-staring-1904-5f6580e5f.webp 1904w" type="image/webp" /><source srcset="/assets/images/generated/directory-site-agents/robots-staring-800-01efb013f.png 800w, /assets/images/generated/directory-site-agents/robots-staring-1000-01efb013f.png 1000w, /assets/images/generated/directory-site-agents/robots-staring-1200-01efb013f.png 1200w, /assets/images/generated/directory-site-agents/robots-staring-1600-01efb013f.png 1600w, /assets/images/generated/directory-site-agents/robots-staring-1904-01efb013f.png 1904w" type="image/png" /><img src="/assets/images/generated/directory-site-agents/robots-staring-800-01efb013f.png" width="1904" height="537" /></picture>
+<picture class="vignette-image"><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/robots-staring-800-5f6580e5f.webp 800w, /assets/images/generated/directory-site-agents/robots-staring-1000-5f6580e5f.webp 1000w, /assets/images/generated/directory-site-agents/robots-staring-1200-5f6580e5f.webp 1200w, /assets/images/generated/directory-site-agents/robots-staring-1600-5f6580e5f.webp 1600w, /assets/images/generated/directory-site-agents/robots-staring-1904-5f6580e5f.webp 1904w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/robots-staring-800-01efb013f.png 800w, /assets/images/generated/directory-site-agents/robots-staring-1000-01efb013f.png 1000w, /assets/images/generated/directory-site-agents/robots-staring-1200-01efb013f.png 1200w, /assets/images/generated/directory-site-agents/robots-staring-1600-01efb013f.png 1600w, /assets/images/generated/directory-site-agents/robots-staring-1904-01efb013f.png 1904w" type="image/png" /><img loading="lazy" decoding="async" alt="" src="/assets/images/generated/directory-site-agents/robots-staring-800-01efb013f.png" width="1904" height="537" /></picture>
 <h2 id="the-agents">
   
   
-    The agents <a href="#the-agents" class="anchor-link"><i class="fas fa-link"></i></a>
+    The agents <a href="#the-agents" class="anchor-link" aria-label="Link to The agents"><i class="fas fa-link"></i></a>
   
   
 </h2>
     
 
-<p>Now that we have our structure, let’s set up our agents. Here are the basic components of the key logic<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" /><span class="sidenote">Again: leaving lots of details out of this to keep the post simple and focused on the agents.</span>.</p>
+<p>Now that we have our structure, let’s set up our agents. Here are the basic components of the key logic<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" aria-label="Sidenote 2" /><span class="sidenote">Again: leaving lots of details out of this to keep the post simple and focused on the agents.</span>.</p>
 
 <p>First I get the data out of the input file:</p>
 
@@ -252,7 +286,7 @@
 
 <p>The first function (<code class="language-plaintext highlighter-rouge">generate_prompts</code>) creates schema-specific prompts for the agents with clarifying information for them. These prompts take in the attributes we defined in <code class="language-plaintext highlighter-rouge">models.py</code> and create a prompt inquiring about them, including adding parenthetical notes from the <code class="language-plaintext highlighter-rouge">restaurant_attribute_mapping</code> if they exist.</p>
 
-<p>The notes are useful for making sure the agents know clearly what they’re looking for, as well as ensuring the OpenAI structuring agent knows data format you’re looking for (otherwise sometimes it guesses wrong and the task fails when its output doesn’t match the designated structured format)<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" /><span class="sidenote">I’ve found it really interesting to be working both in the deterministic world of “normal code” and the non-deterministic world of “LLM prompting” in the same project. The “normal code” (usually) either consistently works, or consistently fails. But the prompting requires coaxing and tweaking to get it to <em>reliably</em> return the desired outcome. It’s fun and sometimes frustrating. <br /><br />My prompts here could probably be 10x better with some few-shot examples and other adjustments.</span>.</p>
+<p>The notes are useful for making sure the agents know clearly what they’re looking for, as well as ensuring the OpenAI structuring agent knows data format you’re looking for (otherwise sometimes it guesses wrong and the task fails when its output doesn’t match the designated structured format)<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" aria-label="Sidenote 3" /><span class="sidenote">I’ve found it really interesting to be working both in the deterministic world of “normal code” and the non-deterministic world of “LLM prompting” in the same project. The “normal code” (usually) either consistently works, or consistently fails. But the prompting requires coaxing and tweaking to get it to <em>reliably</em> return the desired outcome. It’s fun and sometimes frustrating. <br /><br />My prompts here could probably be 10x better with some few-shot examples and other adjustments.</span>.</p>
 
 <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># apps/places/management/commands/collect_data.py:Command
 </span>
@@ -323,7 +357,7 @@
 
 <p>Here’s an example of the research prompt that gets generated:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/directory-site-agents/agent-800-12277661e.webp 800w, /assets/images/generated/directory-site-agents/agent-1000-12277661e.webp 1000w, /assets/images/generated/directory-site-agents/agent-1200-12277661e.webp 1200w, /assets/images/generated/directory-site-agents/agent-1600-12277661e.webp 1600w, /assets/images/generated/directory-site-agents/agent-2000-12277661e.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/directory-site-agents/agent-800-62cd090e6.png 800w, /assets/images/generated/directory-site-agents/agent-1000-62cd090e6.png 1000w, /assets/images/generated/directory-site-agents/agent-1200-62cd090e6.png 1200w, /assets/images/generated/directory-site-agents/agent-1600-62cd090e6.png 1600w, /assets/images/generated/directory-site-agents/agent-2000-62cd090e6.png 2000w" type="image/png" /><img src="/assets/images/generated/directory-site-agents/agent-800-62cd090e6.png" width="3044" height="654" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/agent-800-12277661e.webp 800w, /assets/images/generated/directory-site-agents/agent-1000-12277661e.webp 1000w, /assets/images/generated/directory-site-agents/agent-1200-12277661e.webp 1200w, /assets/images/generated/directory-site-agents/agent-1600-12277661e.webp 1600w, /assets/images/generated/directory-site-agents/agent-2000-12277661e.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/agent-800-62cd090e6.png 800w, /assets/images/generated/directory-site-agents/agent-1000-62cd090e6.png 1000w, /assets/images/generated/directory-site-agents/agent-1200-62cd090e6.png 1200w, /assets/images/generated/directory-site-agents/agent-1600-62cd090e6.png 1600w, /assets/images/generated/directory-site-agents/agent-2000-62cd090e6.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/directory-site-agents/agent-800-62cd090e6.png" alt="The “Senior Data Researcher” prompt asks about Souvla in Dogpatch, from ingredients and packaging to outdoor seating and price." width="3044" height="654" /></picture>
 
 <p>The second function (<code class="language-plaintext highlighter-rouge">run_crew</code>) is what we called in the last code snippet, and references those generated prompts.</p>
 
@@ -422,11 +456,11 @@
 
 <p>So again, when I run this, it takes my list of search queries, finds them on Google Places to get basic metadata, then runs to Perplexity to get up-to-date information about the requested attributes, then goes to OpenAI to structure it all, and then dumps it all right in the database.</p>
 
-<picture loading="lazy" class="vignette-image"><source srcset="/assets/images/generated/directory-site-agents/robot-typing-800-4f1477389.webp 800w, /assets/images/generated/directory-site-agents/robot-typing-1000-4f1477389.webp 1000w, /assets/images/generated/directory-site-agents/robot-typing-1200-4f1477389.webp 1200w, /assets/images/generated/directory-site-agents/robot-typing-1600-4f1477389.webp 1600w, /assets/images/generated/directory-site-agents/robot-typing-1904-4f1477389.webp 1904w" type="image/webp" /><source srcset="/assets/images/generated/directory-site-agents/robot-typing-800-61579e7ff.png 800w, /assets/images/generated/directory-site-agents/robot-typing-1000-61579e7ff.png 1000w, /assets/images/generated/directory-site-agents/robot-typing-1200-61579e7ff.png 1200w, /assets/images/generated/directory-site-agents/robot-typing-1600-61579e7ff.png 1600w, /assets/images/generated/directory-site-agents/robot-typing-1904-61579e7ff.png 1904w" type="image/png" /><img src="/assets/images/generated/directory-site-agents/robot-typing-800-61579e7ff.png" width="1904" height="555" /></picture>
+<picture class="vignette-image"><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/robot-typing-800-4f1477389.webp 800w, /assets/images/generated/directory-site-agents/robot-typing-1000-4f1477389.webp 1000w, /assets/images/generated/directory-site-agents/robot-typing-1200-4f1477389.webp 1200w, /assets/images/generated/directory-site-agents/robot-typing-1600-4f1477389.webp 1600w, /assets/images/generated/directory-site-agents/robot-typing-1904-4f1477389.webp 1904w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/robot-typing-800-61579e7ff.png 800w, /assets/images/generated/directory-site-agents/robot-typing-1000-61579e7ff.png 1000w, /assets/images/generated/directory-site-agents/robot-typing-1200-61579e7ff.png 1200w, /assets/images/generated/directory-site-agents/robot-typing-1600-61579e7ff.png 1600w, /assets/images/generated/directory-site-agents/robot-typing-1904-61579e7ff.png 1904w" type="image/png" /><img loading="lazy" decoding="async" alt="" src="/assets/images/generated/directory-site-agents/robot-typing-800-61579e7ff.png" width="1904" height="555" /></picture>
 <h2 id="closing-thoughts">
   
   
-    Closing thoughts <a href="#closing-thoughts" class="anchor-link"><i class="fas fa-link"></i></a>
+    Closing thoughts <a href="#closing-thoughts" class="anchor-link" aria-label="Link to Closing thoughts"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -434,7 +468,7 @@
 
 <p>When I first ran this, I found it pretty magical. I can simply input a list of places, and for a few cents and a couple minutes of waiting, I can get back a whole load of specified data about them, in exactly the format I need, and insert it straight into the site.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/directory-site-agents/springbone-800-2108ce706.webp 800w, /assets/images/generated/directory-site-agents/springbone-1000-2108ce706.webp 1000w, /assets/images/generated/directory-site-agents/springbone-1200-2108ce706.webp 1200w, /assets/images/generated/directory-site-agents/springbone-1600-2108ce706.webp 1600w, /assets/images/generated/directory-site-agents/springbone-1836-2108ce706.webp 1836w" type="image/webp" /><source srcset="/assets/images/generated/directory-site-agents/springbone-800-ee0efba13.png 800w, /assets/images/generated/directory-site-agents/springbone-1000-ee0efba13.png 1000w, /assets/images/generated/directory-site-agents/springbone-1200-ee0efba13.png 1200w, /assets/images/generated/directory-site-agents/springbone-1600-ee0efba13.png 1600w, /assets/images/generated/directory-site-agents/springbone-1836-ee0efba13.png 1836w" type="image/png" /><img src="/assets/images/generated/directory-site-agents/springbone-800-ee0efba13.png" width="1836" height="648" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/springbone-800-2108ce706.webp 800w, /assets/images/generated/directory-site-agents/springbone-1000-2108ce706.webp 1000w, /assets/images/generated/directory-site-agents/springbone-1200-2108ce706.webp 1200w, /assets/images/generated/directory-site-agents/springbone-1600-2108ce706.webp 1600w, /assets/images/generated/directory-site-agents/springbone-1836-2108ce706.webp 1836w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/directory-site-agents/springbone-800-ee0efba13.png 800w, /assets/images/generated/directory-site-agents/springbone-1000-ee0efba13.png 1000w, /assets/images/generated/directory-site-agents/springbone-1200-ee0efba13.png 1200w, /assets/images/generated/directory-site-agents/springbone-1600-ee0efba13.png 1600w, /assets/images/generated/directory-site-agents/springbone-1836-ee0efba13.png 1836w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/directory-site-agents/springbone-800-ee0efba13.png" alt="The AI rates Springbone Kitchen 8.8 and lists attributes including grass-fed meats and seed oil free food." width="1836" height="648" /></picture>
 
 <p>Next up on the data front, aside from improving Clean Travel Club overall, I’m thinking about combining all this with other data sources (like I already do with the Google Maps data), or even using AI agents (phone or email) to reach out directly to places to verify the information and get even more that’s not on the internet.</p>
 
@@ -450,7 +484,7 @@
 <h2 class="no_toc">
   
   
-    Looking for more to read? <a href="#closing-thoughts" class="anchor-link"><i class="fas fa-link"></i></a>
+    Looking for more to read? <a href="#closing-thoughts" class="anchor-link" aria-label="Link to Looking for more to read?"><i class="fas fa-link"></i></a>
   
   
 </h2>

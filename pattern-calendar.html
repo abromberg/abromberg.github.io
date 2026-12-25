@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2026-10-18-pattern-calendar.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-10-18T13:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2026-10-18-pattern-calendar.png" />
 <meta property="twitter:title" content="Pattern: a new calendar" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -80,7 +114,7 @@
 
 <p>I made a calendar app where when you press “join” on a Google Meet link, it automatically joins <em>from the right Google account</em> instead of slamming you face-first into the “request access to this meeting or sign in with another account” screen. My bank account is open for venture capital riches to come flowing in.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/join-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Hovering a board meeting in Pattern and clicking Join, which opens Google Meet signed in as the board account">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/join-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Hovering a board meeting in Pattern and clicking Join, which opens Google Meet signed in as the board account">
 <source src="/assets/images/pattern-calendar/join.mp4" type="video/mp4" />
 </video>
 
@@ -88,7 +122,7 @@
 
 <p>I’m a Google Calendar power user — I structure my day with timeboxes, I schedule reminders and todos and plans for what work I’m going to do, I offer people times and want to hold them, I store meeting prep notes, I look at colleagues’ calendars, and I do all this across a half-dozen work &amp; personal Google accounts. But all of this feels a little janky in Google Calendar — I end up with tons of overlapping, undifferentiated events.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/pattern-calendar/google-calendar-before-800-aef855d77.webp 800w, /assets/images/generated/pattern-calendar/google-calendar-before-1000-aef855d77.webp 1000w, /assets/images/generated/pattern-calendar/google-calendar-before-1200-aef855d77.webp 1200w, /assets/images/generated/pattern-calendar/google-calendar-before-1600-aef855d77.webp 1600w, /assets/images/generated/pattern-calendar/google-calendar-before-2000-aef855d77.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/pattern-calendar/google-calendar-before-800-cd0314f0b.png 800w, /assets/images/generated/pattern-calendar/google-calendar-before-1000-cd0314f0b.png 1000w, /assets/images/generated/pattern-calendar/google-calendar-before-1200-cd0314f0b.png 1200w, /assets/images/generated/pattern-calendar/google-calendar-before-1600-cd0314f0b.png 1600w, /assets/images/generated/pattern-calendar/google-calendar-before-2000-cd0314f0b.png 2000w" type="image/png" /><img src="/assets/images/generated/pattern-calendar/google-calendar-before-800-cd0314f0b.png" alt="A week of my real Google Calendar with event names scrambled: dozens of overlapping, same-looking blocks stacked into every day" width="2842" height="1180" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/google-calendar-before-800-aef855d77.webp 800w, /assets/images/generated/pattern-calendar/google-calendar-before-1000-aef855d77.webp 1000w, /assets/images/generated/pattern-calendar/google-calendar-before-1200-aef855d77.webp 1200w, /assets/images/generated/pattern-calendar/google-calendar-before-1600-aef855d77.webp 1600w, /assets/images/generated/pattern-calendar/google-calendar-before-2000-aef855d77.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/google-calendar-before-800-cd0314f0b.png 800w, /assets/images/generated/pattern-calendar/google-calendar-before-1000-cd0314f0b.png 1000w, /assets/images/generated/pattern-calendar/google-calendar-before-1200-cd0314f0b.png 1200w, /assets/images/generated/pattern-calendar/google-calendar-before-1600-cd0314f0b.png 1600w, /assets/images/generated/pattern-calendar/google-calendar-before-2000-cd0314f0b.png 2000w" type="image/png" /><img fetchpriority="high" decoding="async" src="/assets/images/generated/pattern-calendar/google-calendar-before-800-cd0314f0b.png" alt="A week of my real Google Calendar with event names scrambled: dozens of overlapping, same-looking blocks stacked into every day" width="2842" height="1180" /></picture>
 
 <p>So, meet <a href="https://patterncal.com/" class="external-link" target="_blank" rel="noopener noreferrer">Pattern</a> — a new way to use my Google Calendars. If I was trying to build this for many people to use, I would try to distill it down into a simple, clear, narrow value proposition. But instead, since this is mostly just personal software for myself, let me practice poor salesmanship and rattle off some of the features.</p>
 
@@ -98,25 +132,25 @@
 
 <p>In Pattern, you can design, well, <em>Patterns</em>. These are daily timebox schedules. Elements can vary on a schedule (say, Tuesday gym day is back and biceps, or the weekend days look different from weekdays), or you can set them ad-hoc on specific days.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/pattern-editor-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="The pattern editor: one Maker day pattern whose blocks run differently on Monday and Friday">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/pattern-editor-poster.jpg" style="aspect-ratio:1920/1036;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="The pattern editor: one Maker day pattern whose blocks run differently on Monday and Friday">
 <source src="/assets/images/pattern-calendar/pattern-editor.mp4" type="video/mp4" />
 </video>
 
 <p>The timeboxes have names, but they also have types. These types include deep work (do not disturb), open for meetings, phone calls only (i.e. out for a walk, no video calls), personal, and so on. The timeboxes get put as free/busy on your actual Google Calendar, so your colleagues see the time blocked (or not) appropriately. But in Pattern, they look different:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/pattern-calendar/week-800-44e3f252c.webp 800w, /assets/images/generated/pattern-calendar/week-1000-44e3f252c.webp 1000w, /assets/images/generated/pattern-calendar/week-1200-44e3f252c.webp 1200w, /assets/images/generated/pattern-calendar/week-1600-44e3f252c.webp 1600w, /assets/images/generated/pattern-calendar/week-1920-44e3f252c.webp 1920w" type="image/webp" /><source srcset="/assets/images/generated/pattern-calendar/week-800-54eaf3fcb.png 800w, /assets/images/generated/pattern-calendar/week-1000-54eaf3fcb.png 1000w, /assets/images/generated/pattern-calendar/week-1200-54eaf3fcb.png 1200w, /assets/images/generated/pattern-calendar/week-1600-54eaf3fcb.png 1600w, /assets/images/generated/pattern-calendar/week-1920-54eaf3fcb.png 1920w" type="image/png" /><img src="/assets/images/generated/pattern-calendar/week-800-54eaf3fcb.png" alt="A week in Pattern: each day is a horizontal row, with named timeboxes like Deep work, Meetings and Lunch forming a rail along the top of each day and events laid over them" width="1920" height="938" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/week-800-44e3f252c.webp 800w, /assets/images/generated/pattern-calendar/week-1000-44e3f252c.webp 1000w, /assets/images/generated/pattern-calendar/week-1200-44e3f252c.webp 1200w, /assets/images/generated/pattern-calendar/week-1600-44e3f252c.webp 1600w, /assets/images/generated/pattern-calendar/week-1920-44e3f252c.webp 1920w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/week-800-54eaf3fcb.png 800w, /assets/images/generated/pattern-calendar/week-1000-54eaf3fcb.png 1000w, /assets/images/generated/pattern-calendar/week-1200-54eaf3fcb.png 1200w, /assets/images/generated/pattern-calendar/week-1600-54eaf3fcb.png 1600w, /assets/images/generated/pattern-calendar/week-1920-54eaf3fcb.png 1920w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/pattern-calendar/week-800-54eaf3fcb.png" alt="A week in Pattern: each day is a horizontal row, with named timeboxes like Deep work, Meetings and Lunch forming a rail along the top of each day and events laid over them" width="1920" height="938" /></picture>
 
 <p>Instead of showing up as an “event,” they form a rail that is an overlay on the whole day.</p>
 
 <p>This is helpful just visually, but where it really gets helpful is in the various availability-related features, which respect your timeboxes. For example, there are Calendly-style links you can share which, depending on the type of meeting, respect both events that are blocking on your calendar <em>and</em> the timeboxes overlaying things:</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/booking-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="A public booking page offering only free times inside Meetings timeboxes; a guest picks a day and a time and books it">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/booking-poster.jpg" style="aspect-ratio:1920/954;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="A public booking page offering only free times inside Meetings timeboxes; a guest picks a day and a time and books it">
 <source src="/assets/images/pattern-calendar/booking.mp4" type="video/mp4" />
 </video>
 
 <p>Or you can “suggest times” for a meeting — you put in the title, invitee(s), duration, meeting type, and then hit suggest. Pattern goes through your calendar and finds slots that would work for that meeting. It then lets you copy out the times (or send a link with the times) and optionally marks them all as holds. Once a time is selected, all the other holds for that same meeting go away:</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/suggest-hold-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Creating an event, suggesting times, copying and holding them across the week, then accepting one hold while the others disappear">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/suggest-hold-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Creating an event, suggesting times, copying and holding them across the week, then accepting one hold while the others disappear">
 <source src="/assets/images/pattern-calendar/suggest-hold.mp4" type="video/mp4" />
 </video>
 
@@ -124,7 +158,7 @@
 
 <p>And last on this front: you can paste in a block of times someone has sent you and Pattern parses it and tells you exactly which of them work for you according to your availability and timeboxes. No more squinting at your calendar and tabbing back and forth to your email to see if “Mon 10/18 2pm ET” is open for you.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/check-times-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Pasting an email's proposed times in Eastern time; Pattern marks each one Works or Doesn't work and says why">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/check-times-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Pasting an email's proposed times in Eastern time; Pattern marks each one Works or Doesn't work and says why">
 <source src="/assets/images/pattern-calendar/check-times.mp4" type="video/mp4" />
 </video>
 
@@ -134,25 +168,25 @@
 
 <p><em>Plans</em> are nonblocking events that sit on your calendar so you can plan your day. “Work on pitch deck” could be a plan, so you know when you’re anticipating working on that, but it’s not actually a blocking event (although it might sit inside a deep work timebox, which is blocking itself).</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/plan-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Adding a plan called Work on pitch deck from 9:30 to 11:30; it lands dashed inside a Deep work timebox">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/plan-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Adding a plan called Work on pitch deck from 9:30 to 11:30; it lands dashed inside a Deep work timebox">
 <source src="/assets/images/pattern-calendar/plan.mp4" type="video/mp4" />
 </video>
 
 <p><em>Buffers</em> are optional times before/after a scheduled meeting that “attach” themselves to the scheduled event and move around with it, making sure the time remains reserved. Say you book a 30 minute meeting but think it might run long, or have a 15 minute walk to/from a meeting — you’d add a “buffer.” Nobody else sees it, but it gets blocked on your calendar.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/buffer-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Adding 15 minute buffers on either side of a coffee, then dragging the coffee later while the buffers follow it">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/buffer-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Adding 15 minute buffers on either side of a coffee, then dragging the coffee later while the buffers follow it">
 <source src="/assets/images/pattern-calendar/buffer.mp4" type="video/mp4" />
 </video>
 
 <p><em>Private notes</em> are notes attached to other events — either one-time or recurring — that only you can see. They manifest as an extra event on a separate, private calendar, but they show up in the description of the event in question, only for you. And if the meeting moves or recurs, they stay there.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/private-note-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Writing a private note on a Roadmap review event, then hovering the event to see the note">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/private-note-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Writing a private note on a Roadmap review event, then hovering the event to see the note">
 <source src="/assets/images/pattern-calendar/private-note.mp4" type="video/mp4" />
 </video>
 
 <p><em>Todos</em> are their own little events — either associated with a day or a specific time that are nonblocking/effectively zero-duration. They’re just reminders to do something.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/todos-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Typing Call the bank 2:30pm, which becomes a mark on the timeline, adding a to-do for the day, and ticking one off">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/todos-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Typing Call the bank 2:30pm, which becomes a mark on the timeline, adding a to-do for the day, and ticking one off">
 <source src="/assets/images/pattern-calendar/todos.mp4" type="video/mp4" />
 </video>
 
@@ -162,61 +196,61 @@
 
 <p><em>Time zone features</em> - you can hit <code class="language-plaintext highlighter-rouge">z</code> or a button and a little time zone converter pops up. Type in “3pm PT in London” and it tells you right away. Or, when you’re scheduling an event, you can “add time zones” to it and it shows you the time in all those time zones. And when you’re offering times, you can offer them in multiple time zones. It’s silly how often I’m scheduling something and need to go Google “what’s noon PT in Paris” — it should be in the calendar. (It even lets you know if a DST / time change is coming up that would change the answer.)</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/tz-convert-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Pressing Z to open the time zone converter, typing 3pm PT in London, then noon Fri in Tokyo and NYC">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/tz-convert-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Pressing Z to open the time zone converter, typing 3pm PT in London, then noon Fri in Tokyo and NYC">
 <source src="/assets/images/pattern-calendar/tz-convert.mp4" type="video/mp4" />
 </video>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/event-zones-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="An event's other time zones: adding London, Tokyo and New York shows the meeting's time in each">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/event-zones-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="An event's other time zones: adding London, Tokyo and New York shows the meeting's time in each">
 <source src="/assets/images/pattern-calendar/event-zones.mp4" type="video/mp4" />
 </video>
 
 <p><em>Nonblocking &amp; FYI calendars</em> - there are a bunch of calendars I’m subscribed to that I want to see (always or sometimes), but aren’t actually blocking for me. My wife and I have a shared calendar about stuff happening at the house. I have a bunch of colleagues’ calendars. I want to be able to see these for context — and sometimes convert a specific event to “blocking” — but otherwise they shouldn’t be as prominent as my main events. Pattern supports all this.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/fyi-blocking-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="A household calendar shown as FYI; one plumber visit on it is made blocking">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/fyi-blocking-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="A household calendar shown as FYI; one plumber visit on it is made blocking">
 <source src="/assets/images/pattern-calendar/fyi-blocking.mp4" type="video/mp4" />
 </video>
 
 <p><em>Calendar groups</em> - related to that, I often want to check on a group of colleagues’ calendars to find a free window. Pattern lets you put people in groups and toggle group visibility on or off with a keyboard shortcut so you can peek at the group. You can also see shared availability when scheduling an event (although Google has this latter feature too, so Pattern only gets partial innovation credit).</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/groups-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Pressing V then 2 to show the Design group's calendars under each day, V then 3 to add Product, then turning both off">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/groups-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Pressing V then 2 to show the Design group's calendars under each day, V then 3 to add Product, then turning both off">
 <source src="/assets/images/pattern-calendar/groups.mp4" type="video/mp4" />
 </video>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/shared-availability-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Shared availability while scheduling: three colleagues' days line up under yours">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/shared-availability-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Shared availability while scheduling: three colleagues' days line up under yours">
 <source src="/assets/images/pattern-calendar/shared-availability.mp4" type="video/mp4" />
 </video>
 
 <p><em>Keyboard &amp; speed</em> - speaking of keyboard shortcuts: everything in Pattern is instrumented with keyboard shortcuts so you can get around snappily. And speaking of snappily, I put a ton of work into making navigation and everything really, really fast. You should never be waiting for loading on your calendar.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/keyboard-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Moving between days, weeks and months with keyboard shortcuts, each view appearing instantly">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/keyboard-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Moving between days, weeks and months with keyboard shortcuts, each view appearing instantly">
 <source src="/assets/images/pattern-calendar/keyboard.mp4" type="video/mp4" />
 </video>
 
 <p><em>Multi-account search</em> - Pattern lets you search for events across <em>all</em> your connected Google Calendars, and generally is just way better at supporting the concept of multiple calendars or accounts for a single person.</p>
 
-<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="/assets/images/pattern-calendar/search-poster.jpg" style="display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Searching for coffee and finding events across work, personal and board accounts and a colleague's calendar">
+<video controls="" data-autoplay="" muted="" loop="" playsinline="" preload="none" poster="/assets/images/pattern-calendar/search-poster.jpg" style="aspect-ratio:1920/938;display:block;width:100%;margin:1.5rem auto 1.75rem;border-radius:10px;" aria-label="Searching for coffee and finding events across work, personal and board accounts and a colleague's calendar">
 <source src="/assets/images/pattern-calendar/search.mp4" type="video/mp4" />
 </video>
 
 <p><em>Horizontal</em> - in case you didn’t notice in the screenshots so far… it’s horizontal. Another billion-dollar idea, I think. <a href="https://www.hey.com/calendar/" class="external-link" target="_blank" rel="noopener noreferrer">Hey Calendar</a> kinda did this, but not in the same way. Most computers’ screens are wider than they are tall, and since most events have long-ish names and I usually want to see more than one day at a time… horizontal is much nicer.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/pattern-calendar/week5-800-df6aad1a6.webp 800w, /assets/images/generated/pattern-calendar/week5-1000-df6aad1a6.webp 1000w, /assets/images/generated/pattern-calendar/week5-1200-df6aad1a6.webp 1200w, /assets/images/generated/pattern-calendar/week5-1600-df6aad1a6.webp 1600w, /assets/images/generated/pattern-calendar/week5-1920-df6aad1a6.webp 1920w" type="image/webp" /><source srcset="/assets/images/generated/pattern-calendar/week5-800-c1c2a3563.png 800w, /assets/images/generated/pattern-calendar/week5-1000-c1c2a3563.png 1000w, /assets/images/generated/pattern-calendar/week5-1200-c1c2a3563.png 1200w, /assets/images/generated/pattern-calendar/week5-1600-c1c2a3563.png 1600w, /assets/images/generated/pattern-calendar/week5-1920-c1c2a3563.png 1920w" type="image/png" /><img src="/assets/images/generated/pattern-calendar/week5-800-c1c2a3563.png" alt="A full work week in Pattern, each day a horizontal row with room for long event names" width="1920" height="1054" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/week5-800-df6aad1a6.webp 800w, /assets/images/generated/pattern-calendar/week5-1000-df6aad1a6.webp 1000w, /assets/images/generated/pattern-calendar/week5-1200-df6aad1a6.webp 1200w, /assets/images/generated/pattern-calendar/week5-1600-df6aad1a6.webp 1600w, /assets/images/generated/pattern-calendar/week5-1920-df6aad1a6.webp 1920w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/week5-800-c1c2a3563.png 800w, /assets/images/generated/pattern-calendar/week5-1000-c1c2a3563.png 1000w, /assets/images/generated/pattern-calendar/week5-1200-c1c2a3563.png 1200w, /assets/images/generated/pattern-calendar/week5-1600-c1c2a3563.png 1600w, /assets/images/generated/pattern-calendar/week5-1920-c1c2a3563.png 1920w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/pattern-calendar/week5-800-c1c2a3563.png" alt="A full work week in Pattern, each day a horizontal row with room for long event names" width="1920" height="1054" /></picture>
 
 <p><strong>And more</strong></p>
 
 <p><em>iOS</em> - the iOS app is designed differently (e.g. vertical, not horizontal, because my phone is taller than it is wide), but generally is quite similar, and likewise snappy. Nonblocking calendars and timeboxes are collapsed by default, but you can just tap to see them. It also has an “ad hoc call” feature where I can easily log a call that is happening off-schedule and make it an event — this is useful for when I’m going through followups at the end of the day and don’t want to forget I spoke to someone.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/pattern-calendar/ios-800-bc0be7c83.webp 800w, /assets/images/generated/pattern-calendar/ios-1000-bc0be7c83.webp 1000w, /assets/images/generated/pattern-calendar/ios-1200-bc0be7c83.webp 1200w, /assets/images/generated/pattern-calendar/ios-1600-bc0be7c83.webp 1600w, /assets/images/generated/pattern-calendar/ios-1920-bc0be7c83.webp 1920w" type="image/webp" /><source srcset="/assets/images/generated/pattern-calendar/ios-800-d8ee7e0e4.png 800w, /assets/images/generated/pattern-calendar/ios-1000-d8ee7e0e4.png 1000w, /assets/images/generated/pattern-calendar/ios-1200-d8ee7e0e4.png 1200w, /assets/images/generated/pattern-calendar/ios-1600-d8ee7e0e4.png 1600w, /assets/images/generated/pattern-calendar/ios-1920-d8ee7e0e4.png 1920w" type="image/png" /><img src="/assets/images/generated/pattern-calendar/ios-800-d8ee7e0e4.png" alt="Five screens from the Pattern iOS app: the day timeline, the list view, an event with a Join button, suggested times, and the call list" width="1920" height="811" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/ios-800-bc0be7c83.webp 800w, /assets/images/generated/pattern-calendar/ios-1000-bc0be7c83.webp 1000w, /assets/images/generated/pattern-calendar/ios-1200-bc0be7c83.webp 1200w, /assets/images/generated/pattern-calendar/ios-1600-bc0be7c83.webp 1600w, /assets/images/generated/pattern-calendar/ios-1920-bc0be7c83.webp 1920w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/ios-800-d8ee7e0e4.png 800w, /assets/images/generated/pattern-calendar/ios-1000-d8ee7e0e4.png 1000w, /assets/images/generated/pattern-calendar/ios-1200-d8ee7e0e4.png 1200w, /assets/images/generated/pattern-calendar/ios-1600-d8ee7e0e4.png 1600w, /assets/images/generated/pattern-calendar/ios-1920-d8ee7e0e4.png 1920w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/pattern-calendar/ios-800-d8ee7e0e4.png" alt="Five screens from the Pattern iOS app: the day timeline, the list view, an event with a Join button, suggested times, and the call list" width="1920" height="811" /></picture>
 
 <p><em>iOS live activity</em> - Pattern iOS spawns an always-on lockscreen “live activity” that shows upcoming events, where I am in the timeboxes, and lets me easily log an ad-hoc call. Nice to always have this in my face when I pick up my phone.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/pattern-calendar/ios-lock-800-3c8309475.webp 800w, /assets/images/generated/pattern-calendar/ios-lock-1000-3c8309475.webp 1000w, /assets/images/generated/pattern-calendar/ios-lock-1200-3c8309475.webp 1200w, /assets/images/generated/pattern-calendar/ios-lock-1600-3c8309475.webp 1600w, /assets/images/generated/pattern-calendar/ios-lock-1920-3c8309475.webp 1920w" type="image/webp" /><source srcset="/assets/images/generated/pattern-calendar/ios-lock-800-71db96a5a.png 800w, /assets/images/generated/pattern-calendar/ios-lock-1000-71db96a5a.png 1000w, /assets/images/generated/pattern-calendar/ios-lock-1200-71db96a5a.png 1200w, /assets/images/generated/pattern-calendar/ios-lock-1600-71db96a5a.png 1600w, /assets/images/generated/pattern-calendar/ios-lock-1920-71db96a5a.png 1920w" type="image/png" /><img src="/assets/images/generated/pattern-calendar/ios-lock-800-71db96a5a.png" alt="The Pattern live activity on the iPhone lock screen and in the Dynamic Island, showing the current timebox, upcoming events and a button to log a call" width="1920" height="811" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/ios-lock-800-3c8309475.webp 800w, /assets/images/generated/pattern-calendar/ios-lock-1000-3c8309475.webp 1000w, /assets/images/generated/pattern-calendar/ios-lock-1200-3c8309475.webp 1200w, /assets/images/generated/pattern-calendar/ios-lock-1600-3c8309475.webp 1600w, /assets/images/generated/pattern-calendar/ios-lock-1920-3c8309475.webp 1920w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/ios-lock-800-71db96a5a.png 800w, /assets/images/generated/pattern-calendar/ios-lock-1000-71db96a5a.png 1000w, /assets/images/generated/pattern-calendar/ios-lock-1200-71db96a5a.png 1200w, /assets/images/generated/pattern-calendar/ios-lock-1600-71db96a5a.png 1600w, /assets/images/generated/pattern-calendar/ios-lock-1920-71db96a5a.png 1920w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/pattern-calendar/ios-lock-800-71db96a5a.png" alt="The Pattern live activity on the iPhone lock screen and in the Dynamic Island, showing the current timebox, upcoming events and a button to log a call" width="1920" height="811" /></picture>
 
 <p><em>Call lists</em> - inspired by Sam Lessin’s dedicated <a href="https://calllist.app/" class="external-link" target="_blank" rel="noopener noreferrer">Call List</a> app, Pattern has a call list feature built in. You can save people you want to call, along with any notes and their time zone, and easily see that list and what time it is for all the people. You can also share a “call me” link where people input their phone number and time zone and they get added to your list to call later.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/pattern-calendar/calls-800-d5ac16895.webp 800w, /assets/images/generated/pattern-calendar/calls-1000-d5ac16895.webp 1000w, /assets/images/generated/pattern-calendar/calls-1200-d5ac16895.webp 1200w, /assets/images/generated/pattern-calendar/calls-1600-d5ac16895.webp 1600w, /assets/images/generated/pattern-calendar/calls-1920-d5ac16895.webp 1920w" type="image/webp" /><source srcset="/assets/images/generated/pattern-calendar/calls-800-3c913d2b0.png 800w, /assets/images/generated/pattern-calendar/calls-1000-3c913d2b0.png 1000w, /assets/images/generated/pattern-calendar/calls-1200-3c913d2b0.png 1200w, /assets/images/generated/pattern-calendar/calls-1600-3c913d2b0.png 1600w, /assets/images/generated/pattern-calendar/calls-1920-3c913d2b0.png 1920w" type="image/png" /><img src="/assets/images/generated/pattern-calendar/calls-800-3c913d2b0.png" alt="The call list: people to call, with notes and each person's current local time" width="1920" height="1036" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/calls-800-d5ac16895.webp 800w, /assets/images/generated/pattern-calendar/calls-1000-d5ac16895.webp 1000w, /assets/images/generated/pattern-calendar/calls-1200-d5ac16895.webp 1200w, /assets/images/generated/pattern-calendar/calls-1600-d5ac16895.webp 1600w, /assets/images/generated/pattern-calendar/calls-1920-d5ac16895.webp 1920w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/calls-800-3c913d2b0.png 800w, /assets/images/generated/pattern-calendar/calls-1000-3c913d2b0.png 1000w, /assets/images/generated/pattern-calendar/calls-1200-3c913d2b0.png 1200w, /assets/images/generated/pattern-calendar/calls-1600-3c913d2b0.png 1600w, /assets/images/generated/pattern-calendar/calls-1920-3c913d2b0.png 1920w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/pattern-calendar/calls-800-3c913d2b0.png" alt="The call list: people to call, with notes and each person's current local time" width="1920" height="1036" /></picture>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/pattern-calendar/call-request-800-c08316b37.webp 800w, /assets/images/generated/pattern-calendar/call-request-1000-c08316b37.webp 1000w, /assets/images/generated/pattern-calendar/call-request-1200-c08316b37.webp 1200w, /assets/images/generated/pattern-calendar/call-request-1600-c08316b37.webp 1600w, /assets/images/generated/pattern-calendar/call-request-1920-c08316b37.webp 1920w" type="image/webp" /><source srcset="/assets/images/generated/pattern-calendar/call-request-800-842ea3f11.png 800w, /assets/images/generated/pattern-calendar/call-request-1000-842ea3f11.png 1000w, /assets/images/generated/pattern-calendar/call-request-1200-842ea3f11.png 1200w, /assets/images/generated/pattern-calendar/call-request-1600-842ea3f11.png 1600w, /assets/images/generated/pattern-calendar/call-request-1920-842ea3f11.png 1920w" type="image/png" /><img src="/assets/images/generated/pattern-calendar/call-request-800-842ea3f11.png" alt="The public call me page, where someone enters their phone number and time zone to be added to the call list" width="1920" height="1036" /></picture><hr />
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/call-request-800-c08316b37.webp 800w, /assets/images/generated/pattern-calendar/call-request-1000-c08316b37.webp 1000w, /assets/images/generated/pattern-calendar/call-request-1200-c08316b37.webp 1200w, /assets/images/generated/pattern-calendar/call-request-1600-c08316b37.webp 1600w, /assets/images/generated/pattern-calendar/call-request-1920-c08316b37.webp 1920w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/pattern-calendar/call-request-800-842ea3f11.png 800w, /assets/images/generated/pattern-calendar/call-request-1000-842ea3f11.png 1000w, /assets/images/generated/pattern-calendar/call-request-1200-842ea3f11.png 1200w, /assets/images/generated/pattern-calendar/call-request-1600-842ea3f11.png 1600w, /assets/images/generated/pattern-calendar/call-request-1920-842ea3f11.png 1920w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/pattern-calendar/call-request-800-842ea3f11.png" alt="The public call me page, where someone enters their phone number and time zone to be added to the call list" width="1920" height="1036" /></picture><hr />
 
 <p>Net of everything, Pattern is yet again some delightfully personal software: my dream calendar (and getting better every day). Is it right for anyone else? No idea, and it’s great fun to build without worrying about that.</p><hr class="end-of-article-divider" />
 <h2 class="no_toc">
@@ -269,6 +303,65 @@
 </article>
   
       </div>
-    </main></body>
+    </main><script>
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const videos = document.querySelectorAll('video[data-autoplay]');
+  const userPaused = new WeakSet();
+  const autoPaused = new WeakSet();
+
+  function pause(video) {
+    if (!video.paused) {
+      autoPaused.add(video);
+      video.pause();
+    }
+  }
+
+  const nearby = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (isIntersecting) {
+        video.preload = 'metadata';
+        nearby.unobserve(video);
+      }
+    }
+  }, { rootMargin: '300px 0px' });
+
+  const visible = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (!isIntersecting) {
+        pause(video);
+      } else if (!motion.matches && !userPaused.has(video)) {
+        video.play().catch(error => {
+          if (error.name !== 'AbortError') video.controls = true;
+        });
+      }
+    }
+  });
+
+  for (const video of videos) {
+    video.addEventListener('pause', () => {
+      if (!autoPaused.delete(video)) userPaused.add(video);
+    });
+    video.addEventListener('play', () => userPaused.delete(video));
+  }
+
+  function updateMotion() {
+    nearby.disconnect();
+    visible.disconnect();
+    for (const video of videos) {
+      video.controls = motion.matches || video.dataset.autoplay === 'controls';
+      if (motion.matches) pause(video);
+      else nearby.observe(video);
+      visible.observe(video);
+    }
+  }
+
+  updateMotion();
+  motion.addEventListener('change', updateMotion);
+})();
+</script>
+</body>
 
 </html>

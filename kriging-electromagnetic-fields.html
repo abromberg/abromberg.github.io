@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2025-11-20-kriging-electromagnetic-fields.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2025-11-20T15:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2025-11-20-kriging-electromagnetic-fields.png" />
 <meta property="twitter:title" content="Visualizing electromagnetic fields from sparse measurements" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,33 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" />
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   
-  <link rel="preload" as="video" href="/assets/images/kriging-electromagnetic-fields/interpolation-720p.mp4" type="video/mp4">
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
   
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -62,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -91,7 +121,7 @@
       </div><h2 id="background">
   
   
-    Background <a href="#background" class="anchor-link"><i class="fas fa-link"></i></a>
+    Background <a href="#background" class="anchor-link" aria-label="Link to Background"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -107,7 +137,7 @@
 
 <p>So we created what we believe is a first in the home health assessment industry: a custom app that creates a 3D representation of the home, allows us to log data points at specific points in that 3D space, and then — for EMF-related data — interpolates between those data points to build a visualization of the field. It ends up looking something like this:</p>
 
-<video controls="" autoplay="" muted="" loop="" playsinline="" preload="auto" style="width:100%;max-width:900px;">
+<video controls="" data-autoplay="controls" muted="" loop="" playsinline="" preload="none" poster="/assets/images/kriging-electromagnetic-fields/interpolation-720p-poster.jpg" style="aspect-ratio:1280/584;width:100%;max-width:900px;">
 <source src="/assets/images/kriging-electromagnetic-fields/interpolation-720p.mp4" type="video/mp4" />
 If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-fields/interpolation-720p.mp4">open it directly</a>.
 </video>
@@ -116,7 +146,7 @@ If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-field
 <h2 id="the-process">
   
   
-    The process <a href="#the-process" class="anchor-link"><i class="fas fa-link"></i></a>
+    The process <a href="#the-process" class="anchor-link" aria-label="Link to The process"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -124,11 +154,11 @@ If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-field
 
 <p>When we use this process, we first build a 3D scan of the home via our app:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/kriging-electromagnetic-fields/model-800-3c1b70875.webp 800w, /assets/images/generated/kriging-electromagnetic-fields/model-1000-3c1b70875.webp 1000w, /assets/images/generated/kriging-electromagnetic-fields/model-1200-3c1b70875.webp 1200w, /assets/images/generated/kriging-electromagnetic-fields/model-1600-3c1b70875.webp 1600w, /assets/images/generated/kriging-electromagnetic-fields/model-2000-3c1b70875.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/kriging-electromagnetic-fields/model-800-99b881491.png 800w, /assets/images/generated/kriging-electromagnetic-fields/model-1000-99b881491.png 1000w, /assets/images/generated/kriging-electromagnetic-fields/model-1200-99b881491.png 1200w, /assets/images/generated/kriging-electromagnetic-fields/model-1600-99b881491.png 1600w, /assets/images/generated/kriging-electromagnetic-fields/model-2000-99b881491.png 2000w" type="image/png" /><img src="/assets/images/generated/kriging-electromagnetic-fields/model-800-99b881491.png" width="4000" height="1612" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/kriging-electromagnetic-fields/model-800-3c1b70875.webp 800w, /assets/images/generated/kriging-electromagnetic-fields/model-1000-3c1b70875.webp 1000w, /assets/images/generated/kriging-electromagnetic-fields/model-1200-3c1b70875.webp 1200w, /assets/images/generated/kriging-electromagnetic-fields/model-1600-3c1b70875.webp 1600w, /assets/images/generated/kriging-electromagnetic-fields/model-2000-3c1b70875.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/kriging-electromagnetic-fields/model-800-99b881491.png 800w, /assets/images/generated/kriging-electromagnetic-fields/model-1000-99b881491.png 1000w, /assets/images/generated/kriging-electromagnetic-fields/model-1200-99b881491.png 1200w, /assets/images/generated/kriging-electromagnetic-fields/model-1600-99b881491.png 1600w, /assets/images/generated/kriging-electromagnetic-fields/model-2000-99b881491.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/kriging-electromagnetic-fields/model-800-99b881491.png" alt="A roofless 3D scan shows the rooms and interior walls of a home." width="4000" height="1612" /></picture>
 
 <p>Then we go around with our measurement devices and log data points in that space (this is just an example):</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/kriging-electromagnetic-fields/data-points-800-51d3a5c2d.webp 800w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1000-51d3a5c2d.webp 1000w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1200-51d3a5c2d.webp 1200w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1600-51d3a5c2d.webp 1600w, /assets/images/generated/kriging-electromagnetic-fields/data-points-2000-51d3a5c2d.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/kriging-electromagnetic-fields/data-points-800-11fa617b6.png 800w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1000-11fa617b6.png 1000w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1200-11fa617b6.png 1200w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1600-11fa617b6.png 1600w, /assets/images/generated/kriging-electromagnetic-fields/data-points-2000-11fa617b6.png 2000w" type="image/png" /><img src="/assets/images/generated/kriging-electromagnetic-fields/data-points-800-11fa617b6.png" width="4000" height="1618" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/kriging-electromagnetic-fields/data-points-800-51d3a5c2d.webp 800w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1000-51d3a5c2d.webp 1000w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1200-51d3a5c2d.webp 1200w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1600-51d3a5c2d.webp 1600w, /assets/images/generated/kriging-electromagnetic-fields/data-points-2000-51d3a5c2d.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/kriging-electromagnetic-fields/data-points-800-11fa617b6.png 800w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1000-11fa617b6.png 1000w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1200-11fa617b6.png 1200w, /assets/images/generated/kriging-electromagnetic-fields/data-points-1600-11fa617b6.png 1600w, /assets/images/generated/kriging-electromagnetic-fields/data-points-2000-11fa617b6.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/kriging-electromagnetic-fields/data-points-800-11fa617b6.png" alt="Colored dots mark the locations of individual field measurements in several rooms." width="4000" height="1618" /></picture>
 
 <p>But then you run into the next problem, which is: from a relatively sparse set of measurements throughout the home, how can you approximate a visualization of the field that conveys more fully what is going on? Of course, these electromagnetic fields exist at every point in space, but we can’t measure every point — so interpolating and approximating is the best we can do.</p>
 
@@ -140,7 +170,7 @@ If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-field
 <h2 id="how-to-draw-a-field">
   
   
-    How to draw a field <a href="#how-to-draw-a-field" class="anchor-link"><i class="fas fa-link"></i></a>
+    How to draw a field <a href="#how-to-draw-a-field" class="anchor-link" aria-label="Link to How to draw a field"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -154,7 +184,7 @@ If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-field
 
 <p>For example, here’s a clustered emitter-based model with some distance falloff. See where the arrow is pointing to? Doesn’t look plausible! Way too sharp of a change based on our experience assessing these fields and simple physics intuition.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/kriging-electromagnetic-fields/bad-emitter-800-1d93be136.webp 800w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1000-1d93be136.webp 1000w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1200-1d93be136.webp 1200w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1600-1d93be136.webp 1600w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-2000-1d93be136.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/kriging-electromagnetic-fields/bad-emitter-800-312e58558.png 800w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1000-312e58558.png 1000w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1200-312e58558.png 1200w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1600-312e58558.png 1600w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-2000-312e58558.png 2000w" type="image/png" /><img src="/assets/images/generated/kriging-electromagnetic-fields/bad-emitter-800-312e58558.png" width="4000" height="1624" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/kriging-electromagnetic-fields/bad-emitter-800-1d93be136.webp 800w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1000-1d93be136.webp 1000w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1200-1d93be136.webp 1200w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1600-1d93be136.webp 1600w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-2000-1d93be136.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/kriging-electromagnetic-fields/bad-emitter-800-312e58558.png 800w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1000-312e58558.png 1000w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1200-312e58558.png 1200w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-1600-312e58558.png 1600w, /assets/images/generated/kriging-electromagnetic-fields/bad-emitter-2000-312e58558.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/kriging-electromagnetic-fields/bad-emitter-800-312e58558.png" alt="An arrow flags an implausibly abrupt change from high to low field strength on the interpolated map." width="4000" height="1624" /></picture>
 
 <p>So where to look? How can we model these fields more accurately?</p>
 
@@ -200,7 +230,7 @@ If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-field
 
 <p>We’ve looked at how this performs relative to actual held-back measurements, and it is… really quite impressive. So we’re excited to use it to give people an understanding of what’s going on in their homes! Here’s the example video again:</p>
 
-<video controls="" autoplay="" muted="" loop="" playsinline="" preload="auto" style="width:100%;max-width:900px;">
+<video controls="" data-autoplay="controls" muted="" loop="" playsinline="" preload="none" poster="/assets/images/kriging-electromagnetic-fields/interpolation-720p-poster.jpg" style="aspect-ratio:1280/584;width:100%;max-width:900px;">
 <source src="/assets/images/kriging-electromagnetic-fields/interpolation-720p.mp4" type="video/mp4" />
 If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-fields/interpolation-720p.mp4">open it directly</a>.
 </video>
@@ -209,7 +239,7 @@ If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-field
 <h2 id="the-math">
   
   
-    The math <a href="#the-math" class="anchor-link"><i class="fas fa-link"></i></a>
+    The math <a href="#the-math" class="anchor-link" aria-label="Link to The math"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -229,7 +259,7 @@ If the video doesn't play, <a href="/assets/images/kriging-electromagnetic-field
 
 <p>We then want to consider that, based on how we take measurements, we probably want to allow different degrees of variance / “stretchiness” in different dimensions. Most of our readings are taken at chest/head height, and we only take more vertically-sensitive readings in specific cases. So that leads us to wanting to encode the idea that horizontal variation can be tied to the survey footprint, and we can leave vertical variation a bit smoother since we are sparser in that axis (which in our convention is the <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi></mrow><annotation encoding="application/x-tex">y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span> axis). We also want a nonzero measurement noise floor.</p>
 
-<p>So we fit anisotropic length scales (i.e. length scales that vary depending on the dimension you are considering) based on the bounding box of all points. For now, we use roughly the following values, but will continue to iterate as we collect more data: <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">&#x2113;</mi><mi>x</mi></msub><mo>=</mo><mfrac><msub><mtext>span</mtext><mi>x</mi></msub><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\ell_x = \frac{\text{span}_x}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1425em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7975em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.4961em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">span</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.0417em;"><span style="top:-2.2341em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2659em;"><span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">&#x2113;</mi><mi>z</mi></msub><mo>=</mo><mfrac><msub><mtext>span</mtext><mi>z</mi></msub><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\ell_z = \frac{\text{span}_z}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.04398em;">z</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1425em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7975em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.4961em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">span</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.0417em;"><span style="top:-2.2341em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight" style="margin-right:0.04398em;">z</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2659em;"><span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">&#x2113;</mi><mi>y</mi></msub><mo>=</mo><mi>max</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>1.25</mn><mo>&#x2217;</mo><mi>max</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><msub><mi mathvariant="normal">&#x2113;</mi><mi>x</mi></msub><mo separator="true">,</mo><msub><mi mathvariant="normal">&#x2113;</mi><mi>z</mi></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mn>2.5</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\ell_y = \max(1.25 * \max(\ell_x,\ell_z), 2.5)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9805em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">y</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">max</span><span class="mopen">(</span><span class="mord">1.25</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">&#x2217;</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">max</span><span class="mopen">(</span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.04398em;">z</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2.5</span><span class="mclose">)</span></span></span></span>, with variance <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>&#x3c3;</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">&#x3c3;</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> and nugget <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>&#x3c4;</mi><mn>2</mn></msup><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\tau^2 = 0.05</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1132em;">&#x3c4;</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.05</span></span></span></span>.<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">The reason we are using length scales that are relative to the size of the home for now (even though these fields physically behave the same way anywhere) is that in general, the number of data points collected scales sub-linearly with home size, which means larger homes have sparser data — and so we want to fortify against the modeled field changing too quickly in those situations.<br /><br /> Also, note that these parameters can shift depending on the nuances of the type of radiation we are measuring — as noted above, what I’ve written up is our current approach for ELF magnetic fields specifically.</span></p>
+<p>So we fit anisotropic length scales (i.e. length scales that vary depending on the dimension you are considering) based on the bounding box of all points. For now, we use roughly the following values, but will continue to iterate as we collect more data: <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">&#x2113;</mi><mi>x</mi></msub><mo>=</mo><mfrac><msub><mtext>span</mtext><mi>x</mi></msub><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\ell_x = \frac{\text{span}_x}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1425em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7975em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.4961em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">span</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.0417em;"><span style="top:-2.2341em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2659em;"><span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">&#x2113;</mi><mi>z</mi></msub><mo>=</mo><mfrac><msub><mtext>span</mtext><mi>z</mi></msub><mn>6</mn></mfrac></mrow><annotation encoding="application/x-tex">\ell_z = \frac{\text{span}_z}{6}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.04398em;">z</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1425em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7975em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">6</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.4961em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">span</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.0417em;"><span style="top:-2.2341em;margin-right:0.0714em;"><span class="pstrut" style="height:2.5em;"></span><span class="sizing reset-size3 size1 mtight"><span class="mord mathnormal mtight" style="margin-right:0.04398em;">z</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2659em;"><span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">&#x2113;</mi><mi>y</mi></msub><mo>=</mo><mi>max</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mn>1.25</mn><mo>&#x2217;</mo><mi>max</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><msub><mi mathvariant="normal">&#x2113;</mi><mi>x</mi></msub><mo separator="true">,</mo><msub><mi mathvariant="normal">&#x2113;</mi><mi>z</mi></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mn>2.5</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\ell_y = \max(1.25 * \max(\ell_x,\ell_z), 2.5)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9805em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">y</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">max</span><span class="mopen">(</span><span class="mord">1.25</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">&#x2217;</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">max</span><span class="mopen">(</span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord">&#x2113;</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.04398em;">z</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2.5</span><span class="mclose">)</span></span></span></span>, with variance <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>&#x3c3;</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">&#x3c3;</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> and nugget <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>&#x3c4;</mi><mn>2</mn></msup><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\tau^2 = 0.05</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1132em;">&#x3c4;</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.05</span></span></span></span>.<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">The reason we are using length scales that are relative to the size of the home for now (even though these fields physically behave the same way anywhere) is that in general, the number of data points collected scales sub-linearly with home size, which means larger homes have sparser data — and so we want to fortify against the modeled field changing too quickly in those situations.<br /><br /> Also, note that these parameters can shift depending on the nuances of the type of radiation we are measuring — as noted above, what I’ve written up is our current approach for ELF magnetic fields specifically.</span></p>
 
 <p>In simpler terms, these roughly say:</p>
 <ul>
@@ -305,7 +335,7 @@ l0,-144c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
 <h2 class="no_toc">
   
   
-    Looking for more to read? <a href="#the-math" class="anchor-link"><i class="fas fa-link"></i></a>
+    Looking for more to read? <a href="#the-math" class="anchor-link" aria-label="Link to Looking for more to read?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -352,6 +382,65 @@ l0,-144c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
 </article>
   
       </div>
-    </main></body>
+    </main><script>
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const videos = document.querySelectorAll('video[data-autoplay]');
+  const userPaused = new WeakSet();
+  const autoPaused = new WeakSet();
+
+  function pause(video) {
+    if (!video.paused) {
+      autoPaused.add(video);
+      video.pause();
+    }
+  }
+
+  const nearby = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (isIntersecting) {
+        video.preload = 'metadata';
+        nearby.unobserve(video);
+      }
+    }
+  }, { rootMargin: '300px 0px' });
+
+  const visible = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (!isIntersecting) {
+        pause(video);
+      } else if (!motion.matches && !userPaused.has(video)) {
+        video.play().catch(error => {
+          if (error.name !== 'AbortError') video.controls = true;
+        });
+      }
+    }
+  });
+
+  for (const video of videos) {
+    video.addEventListener('pause', () => {
+      if (!autoPaused.delete(video)) userPaused.add(video);
+    });
+    video.addEventListener('play', () => userPaused.delete(video));
+  }
+
+  function updateMotion() {
+    nearby.disconnect();
+    visible.disconnect();
+    for (const video of videos) {
+      video.controls = motion.matches || video.dataset.autoplay === 'controls';
+      if (motion.matches) pause(video);
+      else nearby.observe(video);
+      visible.observe(video);
+    }
+  }
+
+  updateMotion();
+  motion.addEventListener('change', updateMotion);
+})();
+</script>
+</body>
 
 </html>

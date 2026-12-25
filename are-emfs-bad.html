@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2025-12-24-are-emfs-bad.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2025-12-24T13:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2025-12-24-are-emfs-bad.png" />
 <meta property="twitter:title" content="Are EMFs bad? — assessing the evidence, Part I: RF-EMF" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -184,7 +218,7 @@
           <h2 id="introduction">
   
   
-    Introduction <a href="#introduction" class="anchor-link"><i class="fas fa-link"></i></a>
+    Introduction <a href="#introduction" class="anchor-link" aria-label="Link to Introduction"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -215,7 +249,7 @@
 <h3 id="so-whats-the-question">
   
   
-    So, what’s the question? <a href="#so-whats-the-question" class="anchor-link"><i class="fas fa-link"></i></a>
+    So, what’s the question? <a href="#so-whats-the-question" class="anchor-link" aria-label="Link to So, what’s the question?"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -225,11 +259,11 @@
 
 <p>First: the electromagnetic spectrum is wide. Which parts of it are we talking about?</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-0ec0bd691.webp 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1000-0ec0bd691.webp 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1200-0ec0bd691.webp 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1600-0ec0bd691.webp 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1702-0ec0bd691.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-583548659.png 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1000-583548659.png 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1200-583548659.png 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1600-583548659.png 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1702-583548659.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-583548659.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-0ec0bd691.webp 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1000-0ec0bd691.webp 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1200-0ec0bd691.webp 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1600-0ec0bd691.webp 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1702-0ec0bd691.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-583548659.png 800w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1000-583548659.png 1000w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1200-583548659.png 1200w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1600-583548659.png 1600w, /assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-1702-583548659.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/full-spectrum-frequency-800-583548659.png" alt="Power lines, phones and Wi-Fi appear on the lower-frequency side of visible light, X-rays on the higher-frequency side." width="1702" height="630" /></picture>
 
 <p>There is no dispute that higher-frequency EMFs like x-rays and gamma rays can cause harm — but they do so through directly breaking chemical bonds. This class of EMFs is called “ionizing radiation” and is known to be harmful through this mechanism. But the ionization capacity of EMFs stops around a roughly 120nm wavelength — or the extreme end of the UV part of the spectrum. To the left of that (longer wavelength) there is not ionization potential.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/rational-guide-to-emfs/ionizing-800-c5c8c3d94.webp 800w, /assets/images/generated/rational-guide-to-emfs/ionizing-1000-c5c8c3d94.webp 1000w, /assets/images/generated/rational-guide-to-emfs/ionizing-1200-c5c8c3d94.webp 1200w, /assets/images/generated/rational-guide-to-emfs/ionizing-1600-c5c8c3d94.webp 1600w, /assets/images/generated/rational-guide-to-emfs/ionizing-1702-c5c8c3d94.webp 1702w" type="image/webp" /><source srcset="/assets/images/generated/rational-guide-to-emfs/ionizing-800-a1c55b7c9.png 800w, /assets/images/generated/rational-guide-to-emfs/ionizing-1000-a1c55b7c9.png 1000w, /assets/images/generated/rational-guide-to-emfs/ionizing-1200-a1c55b7c9.png 1200w, /assets/images/generated/rational-guide-to-emfs/ionizing-1600-a1c55b7c9.png 1600w, /assets/images/generated/rational-guide-to-emfs/ionizing-1702-a1c55b7c9.png 1702w" type="image/png" /><img src="/assets/images/generated/rational-guide-to-emfs/ionizing-800-a1c55b7c9.png" width="1702" height="630" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/ionizing-800-c5c8c3d94.webp 800w, /assets/images/generated/rational-guide-to-emfs/ionizing-1000-c5c8c3d94.webp 1000w, /assets/images/generated/rational-guide-to-emfs/ionizing-1200-c5c8c3d94.webp 1200w, /assets/images/generated/rational-guide-to-emfs/ionizing-1600-c5c8c3d94.webp 1600w, /assets/images/generated/rational-guide-to-emfs/ionizing-1702-c5c8c3d94.webp 1702w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/rational-guide-to-emfs/ionizing-800-a1c55b7c9.png 800w, /assets/images/generated/rational-guide-to-emfs/ionizing-1000-a1c55b7c9.png 1000w, /assets/images/generated/rational-guide-to-emfs/ionizing-1200-a1c55b7c9.png 1200w, /assets/images/generated/rational-guide-to-emfs/ionizing-1600-a1c55b7c9.png 1600w, /assets/images/generated/rational-guide-to-emfs/ionizing-1702-a1c55b7c9.png 1702w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/rational-guide-to-emfs/ionizing-800-a1c55b7c9.png" alt="The ionizing range begins in the ultraviolet, at shorter wavelengths than visible light." width="1702" height="630" /></picture>
 
 <p>Moving further down the frequency range from x-rays, there’s also little-to-no dispute that visual light can have biological impacts, including negative ones if used “improperly” — think about blue light disrupting circadian rhythm.</p>
 
@@ -260,7 +294,7 @@
 <h3 id="why-you-probably-think-this-is-nonsense">
   
   
-    Why you probably think this is nonsense <a href="#why-you-probably-think-this-is-nonsense" class="anchor-link"><i class="fas fa-link"></i></a>
+    Why you probably think this is nonsense <a href="#why-you-probably-think-this-is-nonsense" class="anchor-link" aria-label="Link to Why you probably think this is nonsense"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -290,7 +324,7 @@
 <h3 id="bottom-line-up-front">
   
   
-    Bottom line up front <a href="#bottom-line-up-front" class="anchor-link"><i class="fas fa-link"></i></a>
+    Bottom line up front <a href="#bottom-line-up-front" class="anchor-link" aria-label="Link to Bottom line up front"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -327,7 +361,7 @@
 <h2 id="section-i-how-do-we-know-if-something-causes-harm">
   
   
-    Section I: How do we know if something causes harm? <a href="#section-i-how-do-we-know-if-something-causes-harm" class="anchor-link"><i class="fas fa-link"></i></a>
+    Section I: How do we know if something causes harm? <a href="#section-i-how-do-we-know-if-something-causes-harm" class="anchor-link" aria-label="Link to Section I: How do we know if something causes harm?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -335,7 +369,7 @@
 <h3 id="the-problem-with-proving-causation">
   
   
-    The problem with proving causation <a href="#the-problem-with-proving-causation" class="anchor-link"><i class="fas fa-link"></i></a>
+    The problem with proving causation <a href="#the-problem-with-proving-causation" class="anchor-link" aria-label="Link to The problem with proving causation"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -351,7 +385,7 @@
 <h3 id="the-bradford-hill-criteria">
   
   
-    The Bradford Hill Criteria <a href="#the-bradford-hill-criteria" class="anchor-link"><i class="fas fa-link"></i></a>
+    The Bradford Hill Criteria <a href="#the-bradford-hill-criteria" class="anchor-link" aria-label="Link to The Bradford Hill Criteria"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -409,7 +443,7 @@
 <h3 id="what-null-hypothesis-significance-testing-actually-shows">
   
   
-    What “null hypothesis significance testing” actually shows <a href="#what-null-hypothesis-significance-testing-actually-shows" class="anchor-link"><i class="fas fa-link"></i></a>
+    What “null hypothesis significance testing” actually shows <a href="#what-null-hypothesis-significance-testing-actually-shows" class="anchor-link" aria-label="Link to What “null hypothesis significance testing” actually shows"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -456,7 +490,7 @@
 <h3 id="odds-ratios-confidence-and-intuition">
   
   
-    Odds ratios, confidence, and intuition <a href="#odds-ratios-confidence-and-intuition" class="anchor-link"><i class="fas fa-link"></i></a>
+    Odds ratios, confidence, and intuition <a href="#odds-ratios-confidence-and-intuition" class="anchor-link" aria-label="Link to Odds ratios, confidence, and intuition"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -490,7 +524,7 @@
 
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mn>10</mn><mi mathvariant="normal">/</mi><mn>90</mn></mrow><mrow><mn>7</mn><mi mathvariant="normal">/</mi><mn>193</mn></mrow></mfrac><mo>=</mo><mn>3.06</mn></mrow><annotation encoding="application/x-tex">\frac{10 / 90}{7 / 193} = 3.06</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.363em;vertical-align:-0.936em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.427em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">7/193</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">10/90</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.936em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3.06</span></span></span></span></span>
 
-<p>For our purposes, you can <em>roughly</em> think of this as a “tripling” of your likelihood of getting cancer if exposed to that carcinogen. That’s not quite precise, and statisticians would be upset with me for saying so<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">The reason statisticians would be upset is that odds ratios compare <em>odds</em>, not probabilities / risk. These are only roughly equivalent when the probability of the event in question is small, which it is for the cancers we will be talking about. But it can lead to surprises a la <a href="https://en.wikipedia.org/wiki/Simpson%27s_paradox" class="external-link" target="_blank" rel="noopener noreferrer">Simpson’s Paradox</a> if you try to think about odds ratios as similar to relative risk for events with higher probabilities.</span>. But for rare disease like cancer, this is fine for intuition purposes.</p>
+<p>For our purposes, you can <em>roughly</em> think of this as a “tripling” of your likelihood of getting cancer if exposed to that carcinogen. That’s not quite precise, and statisticians would be upset with me for saying so<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">The reason statisticians would be upset is that odds ratios compare <em>odds</em>, not probabilities / risk. These are only roughly equivalent when the probability of the event in question is small, which it is for the cancers we will be talking about. But it can lead to surprises a la <a href="https://en.wikipedia.org/wiki/Simpson%27s_paradox" class="external-link" target="_blank" rel="noopener noreferrer">Simpson’s Paradox</a> if you try to think about odds ratios as similar to relative risk for events with higher probabilities.</span>. But for rare disease like cancer, this is fine for intuition purposes.</p>
 
 <p>Okay so that’s the OR number. Then, in parentheses, I had <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>1.69</mn><mo>&#x2212;</mo><mn>2.92</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(1.69-2.92)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1.69</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">&#x2212;</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2.92</span><span class="mclose">)</span></span></span></span> — this is the 95% confidence interval (CI).</p>
 
@@ -520,7 +554,7 @@
 <h3 id="our-roadmap">
   
   
-    Our roadmap <a href="#our-roadmap" class="anchor-link"><i class="fas fa-link"></i></a>
+    Our roadmap <a href="#our-roadmap" class="anchor-link" aria-label="Link to Our roadmap"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -542,7 +576,7 @@
 <h2 id="section-ii-rf-emf-studies">
   
   
-    Section II: RF-EMF studies <a href="#section-ii-rf-emf-studies" class="anchor-link"><i class="fas fa-link"></i></a>
+    Section II: RF-EMF studies <a href="#section-ii-rf-emf-studies" class="anchor-link" aria-label="Link to Section II: RF-EMF studies"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -550,7 +584,7 @@
 <h3 id="animal-studies">
   
   
-    Animal studies <a href="#animal-studies" class="anchor-link"><i class="fas fa-link"></i></a>
+    Animal studies <a href="#animal-studies" class="anchor-link" aria-label="Link to Animal studies"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -560,13 +594,13 @@
 <h4 id="the-national-toxicology-program-study">
   
   
-    The National Toxicology Program Study <a href="#the-national-toxicology-program-study" class="anchor-link"><i class="fas fa-link"></i></a>
+    The National Toxicology Program Study <a href="#the-national-toxicology-program-study" class="anchor-link" aria-label="Link to The National Toxicology Program Study"><i class="fas fa-link"></i></a>
   
   
 </h4>
     
 
-<p>In 2018, the U.S. National Toxicology Program (NTP) released results from a $30 million, decade-long study — the most comprehensive, rigorous experimental animal assessment of cell phone radiation ever conducted<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" /><span class="sidenote">Also, I believe the only RF-EMF study the US Government has ever conducted, which feels surprising. They were going to do more after this one but cancelled them with this (pretty odd, in my opinion) reasoning: “The research using this small-scale RFR exposure system was technically challenging and more resource intensive than expected. In addition, this exposure system was designed to study the frequencies and modulations used in 2G and 3G devices, but is not representative of newer technologies such as 4G/4G-LTE, or 5G (which is still not fully defined). Taking these factors into consideration, no further work with this RFR exposure system will be conducted and NIEHS has no further plans to conduct additional RFR exposure studies at this time.” You’d think those factors would make them want <em>more</em> studies…</span> (I discuss what led to this study in <a href="/rfr-flawed-assumption">an earlier post</a>).</p>
+<p>In 2018, the U.S. National Toxicology Program (NTP) released results from a $30 million, decade-long study — the most comprehensive, rigorous experimental animal assessment of cell phone radiation ever conducted<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" aria-label="Sidenote 2" /><span class="sidenote">Also, I believe the only RF-EMF study the US Government has ever conducted, which feels surprising. They were going to do more after this one but cancelled them with this (pretty odd, in my opinion) reasoning: “The research using this small-scale RFR exposure system was technically challenging and more resource intensive than expected. In addition, this exposure system was designed to study the frequencies and modulations used in 2G and 3G devices, but is not representative of newer technologies such as 4G/4G-LTE, or 5G (which is still not fully defined). Taking these factors into consideration, no further work with this RFR exposure system will be conducted and NIEHS has no further plans to conduct additional RFR exposure studies at this time.” You’d think those factors would make them want <em>more</em> studies…</span> (I discuss what led to this study in <a href="/rfr-flawed-assumption">an earlier post</a>).</p>
 
 <p>The NTP study exposed rats and mice to cell phone RF-EMF frequencies with common cellular signal modulation schemes (albeit from the early 2000s, since that is when the study was designed). The animals were exposed to levels around and above (although in the same order-of-magnitude) current human limits for 9 hours/day, 7 days/week, for roughly two years (a lifetime for rats). The study was carefully designed, with controlled exposure chambers and sham-exposed concurrent controls.</p>
 
@@ -602,7 +636,7 @@
   <li>the hippocampus of male rat</li>
 </ul>
 
-<p>The NTP studies are among the strongest experimental signals in the literature, and are rightfully seen as extremely compelling evidence for carcinogenicity (in animals) of RF-EMF at levels on the same order as human exposure. And as they conclude<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" /><span class="sidenote">With a similar paragraph for the CDMA-exposed rats, with slight variations.</span>:</p>
+<p>The NTP studies are among the strongest experimental signals in the literature, and are rightfully seen as extremely compelling evidence for carcinogenicity (in animals) of RF-EMF at levels on the same order as human exposure. And as they conclude<label for="sn-3" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-3" class="margin-toggle" aria-label="Sidenote 3" /><span class="sidenote">With a similar paragraph for the CDMA-exposed rats, with slight variations.</span>:</p>
 
 <blockquote>
   <p>Under the conditions of this 2-year whole-body exposure study, there was clear evidence of carcinogenic activity of GSM- modulated cell phone RFR at 900 MHz in male Hsd:Sprague Dawley® SD® rats based on the incidences of malignant schwannoma of the heart. The incidences of malignant glioma of the brain and benign, malignant, or complex pheochromocytoma (combined) of the adrenal medulla were also related to RFR exposure. The incidences of benign or malignant granular cell tumors of the brain, adenoma or carcinoma (combined) of the prostate gland, adenoma of the pars distalis of the pituitary gland, and pancreatic islet cell adenoma or carcinoma (combined) may have been related to RFR exposure.</p>
@@ -610,7 +644,7 @@
 <h4 id="the-ramazzini-institute-study">
   
   
-    The Ramazzini Institute Study <a href="#the-ramazzini-institute-study" class="anchor-link"><i class="fas fa-link"></i></a>
+    The Ramazzini Institute Study <a href="#the-ramazzini-institute-study" class="anchor-link" aria-label="Link to The Ramazzini Institute Study"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -618,15 +652,15 @@
 
 <p>The Ramazzini Institute in Italy — a respected independent toxicology laboratory — then conducted a parallel study examining cell radiation, seeking to reproduce or counter the NTP’s results.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/are-emfs-bad/ri-full-800-3c5f8a66e.webp 800w, /assets/images/generated/are-emfs-bad/ri-full-1000-3c5f8a66e.webp 1000w, /assets/images/generated/are-emfs-bad/ri-full-1200-3c5f8a66e.webp 1200w, /assets/images/generated/are-emfs-bad/ri-full-1600-3c5f8a66e.webp 1600w, /assets/images/generated/are-emfs-bad/ri-full-2000-3c5f8a66e.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/are-emfs-bad/ri-full-800-955671ca9.png 800w, /assets/images/generated/are-emfs-bad/ri-full-1000-955671ca9.png 1000w, /assets/images/generated/are-emfs-bad/ri-full-1200-955671ca9.png 1200w, /assets/images/generated/are-emfs-bad/ri-full-1600-955671ca9.png 1600w, /assets/images/generated/are-emfs-bad/ri-full-2000-955671ca9.png 2000w" type="image/png" /><img src="/assets/images/generated/are-emfs-bad/ri-full-800-955671ca9.png" width="4000" height="1640" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/ri-full-800-3c5f8a66e.webp 800w, /assets/images/generated/are-emfs-bad/ri-full-1000-3c5f8a66e.webp 1000w, /assets/images/generated/are-emfs-bad/ri-full-1200-3c5f8a66e.webp 1200w, /assets/images/generated/are-emfs-bad/ri-full-1600-3c5f8a66e.webp 1600w, /assets/images/generated/are-emfs-bad/ri-full-2000-3c5f8a66e.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/ri-full-800-955671ca9.png 800w, /assets/images/generated/are-emfs-bad/ri-full-1000-955671ca9.png 1000w, /assets/images/generated/are-emfs-bad/ri-full-1200-955671ca9.png 1200w, /assets/images/generated/are-emfs-bad/ri-full-1600-955671ca9.png 1600w, /assets/images/generated/are-emfs-bad/ri-full-2000-955671ca9.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/are-emfs-bad/ri-full-800-955671ca9.png" alt="The Ramazzini Institute’s animal cages form a tall circular array around a central antenna." width="4000" height="1640" /></picture>
 
 <p>They referred to this setup as “wooden circular-shaped devices, as in a sort of condominium” — not the sort of condominium I want to live in, whether RF-EMF harm is real or not!</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/are-emfs-bad/ri-condo-800-521f48b34.webp 800w, /assets/images/generated/are-emfs-bad/ri-condo-1000-521f48b34.webp 1000w, /assets/images/generated/are-emfs-bad/ri-condo-1200-521f48b34.webp 1200w, /assets/images/generated/are-emfs-bad/ri-condo-1600-521f48b34.webp 1600w, /assets/images/generated/are-emfs-bad/ri-condo-2000-521f48b34.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/are-emfs-bad/ri-condo-800-2a43be8ce.png 800w, /assets/images/generated/are-emfs-bad/ri-condo-1000-2a43be8ce.png 1000w, /assets/images/generated/are-emfs-bad/ri-condo-1200-2a43be8ce.png 1200w, /assets/images/generated/are-emfs-bad/ri-condo-1600-2a43be8ce.png 1600w, /assets/images/generated/are-emfs-bad/ri-condo-2000-2a43be8ce.png 2000w" type="image/png" /><img src="/assets/images/generated/are-emfs-bad/ri-condo-800-2a43be8ce.png" width="4000" height="1538" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/ri-condo-800-521f48b34.webp 800w, /assets/images/generated/are-emfs-bad/ri-condo-1000-521f48b34.webp 1000w, /assets/images/generated/are-emfs-bad/ri-condo-1200-521f48b34.webp 1200w, /assets/images/generated/are-emfs-bad/ri-condo-1600-521f48b34.webp 1600w, /assets/images/generated/are-emfs-bad/ri-condo-2000-521f48b34.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/ri-condo-800-2a43be8ce.png 800w, /assets/images/generated/are-emfs-bad/ri-condo-1000-2a43be8ce.png 1000w, /assets/images/generated/are-emfs-bad/ri-condo-1200-2a43be8ce.png 1200w, /assets/images/generated/are-emfs-bad/ri-condo-1600-2a43be8ce.png 1600w, /assets/images/generated/are-emfs-bad/ri-condo-2000-2a43be8ce.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/are-emfs-bad/ri-condo-800-2a43be8ce.png" alt="Stacked wooden compartments hold individual cages facing the antenna." width="4000" height="1538" /></picture>
 
-<p>They subjected rats to GSM-modulated RFR at 1.8Ghz over the course of their lives. However, they subjected them to much lower exposures. The NTP exposure was at Specific Absorption Rates (SAR) ranging from 1.5 to 6 W/kg to simulate near-field exposure (like having a cell phone against your head). The Ramazzini exposures were orders of magnitude less, from roughly<label for="sn-4" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-4" class="margin-toggle" /><span class="sidenote">“Roughly” because the Ramazzini methodology was actually built using a field strength measurement (0, 5, 25, 50 V/m), and converted to SAR estimates via assumptions detailed in section 2.6 of their paper.</span> 0.001 to 0.1 W/kg, to simulate far-field exposure (like being exposed to a cell phone base station or a device further from you).</p>
+<p>They subjected rats to GSM-modulated RFR at 1.8Ghz over the course of their lives. However, they subjected them to much lower exposures. The NTP exposure was at Specific Absorption Rates (SAR) ranging from 1.5 to 6 W/kg to simulate near-field exposure (like having a cell phone against your head). The Ramazzini exposures were orders of magnitude less, from roughly<label for="sn-4" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-4" class="margin-toggle" aria-label="Sidenote 4" /><span class="sidenote">“Roughly” because the Ramazzini methodology was actually built using a field strength measurement (0, 5, 25, 50 V/m), and converted to SAR estimates via assumptions detailed in section 2.6 of their paper.</span> 0.001 to 0.1 W/kg, to simulate far-field exposure (like being exposed to a cell phone base station or a device further from you).</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/are-emfs-bad/ri-ntp-800-b44fe5695.webp 800w, /assets/images/generated/are-emfs-bad/ri-ntp-1000-b44fe5695.webp 1000w, /assets/images/generated/are-emfs-bad/ri-ntp-1200-b44fe5695.webp 1200w, /assets/images/generated/are-emfs-bad/ri-ntp-1600-b44fe5695.webp 1600w, /assets/images/generated/are-emfs-bad/ri-ntp-2000-b44fe5695.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/are-emfs-bad/ri-ntp-800-b58a00245.png 800w, /assets/images/generated/are-emfs-bad/ri-ntp-1000-b58a00245.png 1000w, /assets/images/generated/are-emfs-bad/ri-ntp-1200-b58a00245.png 1200w, /assets/images/generated/are-emfs-bad/ri-ntp-1600-b58a00245.png 1600w, /assets/images/generated/are-emfs-bad/ri-ntp-2000-b58a00245.png 2000w" type="image/png" /><img src="/assets/images/generated/are-emfs-bad/ri-ntp-800-b58a00245.png" width="4000" height="916" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/ri-ntp-800-b44fe5695.webp 800w, /assets/images/generated/are-emfs-bad/ri-ntp-1000-b44fe5695.webp 1000w, /assets/images/generated/are-emfs-bad/ri-ntp-1200-b44fe5695.webp 1200w, /assets/images/generated/are-emfs-bad/ri-ntp-1600-b44fe5695.webp 1600w, /assets/images/generated/are-emfs-bad/ri-ntp-2000-b44fe5695.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/ri-ntp-800-b58a00245.png 800w, /assets/images/generated/are-emfs-bad/ri-ntp-1000-b58a00245.png 1000w, /assets/images/generated/are-emfs-bad/ri-ntp-1200-b58a00245.png 1200w, /assets/images/generated/are-emfs-bad/ri-ntp-1600-b58a00245.png 1600w, /assets/images/generated/are-emfs-bad/ri-ntp-2000-b58a00245.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/are-emfs-bad/ri-ntp-800-b58a00245.png" alt="The Ramazzini study used much lower absorption rates, 0.001 to 0.1 W/kg, than the NTP study’s 1.5 to 6 W/kg." width="4000" height="916" /></picture>
 
 <p><a href="https://www.fcc.gov/ecfs/document/10913119016386/5" class="external-link" target="_blank" rel="noopener noreferrer">They found</a>:</p>
 <ul>
@@ -647,7 +681,7 @@
 <h4 id="further-evidence">
   
   
-    Further evidence <a href="#further-evidence" class="anchor-link"><i class="fas fa-link"></i></a>
+    Further evidence <a href="#further-evidence" class="anchor-link" aria-label="Link to Further evidence"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -671,7 +705,7 @@
 <h3 id="human-studies">
   
   
-    Human studies <a href="#human-studies" class="anchor-link"><i class="fas fa-link"></i></a>
+    Human studies <a href="#human-studies" class="anchor-link" aria-label="Link to Human studies"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -689,7 +723,7 @@
 <h4 id="the-interphone-study">
   
   
-    The INTERPHONE Study <a href="#the-interphone-study" class="anchor-link"><i class="fas fa-link"></i></a>
+    The INTERPHONE Study <a href="#the-interphone-study" class="anchor-link" aria-label="Link to The INTERPHONE Study"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -796,7 +830,7 @@
 <h4 id="the-hardell-studies">
   
   
-    The Hardell Studies <a href="#the-hardell-studies" class="anchor-link"><i class="fas fa-link"></i></a>
+    The Hardell Studies <a href="#the-hardell-studies" class="anchor-link" aria-label="Link to The Hardell Studies"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -844,7 +878,7 @@
 <h4 id="million-women--danish-cohort">
   
   
-    Million Women &amp; Danish cohort <a href="#million-women--danish-cohort" class="anchor-link"><i class="fas fa-link"></i></a>
+    Million Women &amp; Danish cohort <a href="#million-women--danish-cohort" class="anchor-link" aria-label="Link to Million Women &amp; Danish cohort"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -864,7 +898,7 @@
   <p>In INTERPHONE, a modest positive association was seen between glioma risk and the <strong>heaviest (top decile of) cellular telephone use</strong> (odds ratio = 1.40, 95% CI = 1.03 to 1.89). This specific group of cellular telephone users is estimated to represent <strong>not more than 3% of the women in our study</strong>, so that overall, the results of the 2 studies are not in contradiction</p>
 </blockquote>
 
-<p>There are, as usual a variety of letters and rebuttals (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9664171" class="external-link" target="_blank" rel="noopener noreferrer">Moskowitz</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9664184/" class="external-link" target="_blank" rel="noopener noreferrer">Birnbaum et al.</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9664176/" class="external-link" target="_blank" rel="noopener noreferrer">Schüz</a>). I find arguments on various points persuasive on both sides in terms of methodological strengths and weaknesses<label for="sn-5" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-5" class="margin-toggle" /><span class="sidenote">I also note that those opposed to the “no association” conclusions are not cranks — for example, Linda Birnbaum, Ph.D. was director of the National Institute of Environmental Health Sciences (NIEHS) of the National Institutes of Health, and the National Toxicology Program (NTP) from 2009 to 2019, and before that spent 19 years at the EPA where she directed the largest division focusing on environmental health research. Her co-author on the letter is Hugh Taylor, MD, chair of obstetrics, gynecology and reproductive sciences at Yale.</span>.</p>
+<p>There are, as usual a variety of letters and rebuttals (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9664171" class="external-link" target="_blank" rel="noopener noreferrer">Moskowitz</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9664184/" class="external-link" target="_blank" rel="noopener noreferrer">Birnbaum et al.</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9664176/" class="external-link" target="_blank" rel="noopener noreferrer">Schüz</a>). I find arguments on various points persuasive on both sides in terms of methodological strengths and weaknesses<label for="sn-5" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-5" class="margin-toggle" aria-label="Sidenote 5" /><span class="sidenote">I also note that those opposed to the “no association” conclusions are not cranks — for example, Linda Birnbaum, Ph.D. was director of the National Institute of Environmental Health Sciences (NIEHS) of the National Institutes of Health, and the National Toxicology Program (NTP) from 2009 to 2019, and before that spent 19 years at the EPA where she directed the largest division focusing on environmental health research. Her co-author on the letter is Hugh Taylor, MD, chair of obstetrics, gynecology and reproductive sciences at Yale.</span>.</p>
 
 <p>But for me, the piece that really matters — as in my breakdown of the INTERPHONE study — is this “heavy user” question, which today is much closer to “typical use.” It is completely plausible that, given the &lt;3% “heavy users” in the Million Women Study, an association was not observed even if there is an association between “heavy use” (as defined here) and cancer — and that heavy use population was not broken out in the Million Women paper anyway.</p>
 
@@ -898,7 +932,7 @@
 <h4 id="cosmos">
   
   
-    COSMOS <a href="#cosmos" class="anchor-link"><i class="fas fa-link"></i></a>
+    COSMOS <a href="#cosmos" class="anchor-link" aria-label="Link to COSMOS"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -910,7 +944,7 @@
 
 <p>COSMOS is very interesting, and I will be tracking it closely. It was designed specifically to account for shortcomings in the earlier studies I mentioned. Most of all, the two most relevant and specific earlier study series (INTERPHONE &amp; Hardell’s) were case-control studies — meaning roughly that researchers found people with cancer, then found matching controls, and <em>then</em> asked them all about their cell phone usage.</p>
 
-<p>Whereas COSMOS is a <em>prospective</em> study, which means that they simply started following a population, and will note both cell phone usage over time as well as cancer diagnoses. The intention here is to address what is referred to as “recall bias.” The concern is that people diagnosed with brain tumors, searching for explanations, might unconsciously overestimate their historical phone use<label for="sn-6" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-6" class="margin-toggle" /><span class="sidenote">There is evidence for this type of bias. The COSMOS paper cites <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11191551/" class="external-link" target="_blank" rel="noopener noreferrer">Bouaoun et al. (2024), <em>Epidemiology</em></a>, although it’s worth noting that paper shares an author with the COSMOS paper itself. Bouaoun et al. is a simulation study that found a larger variance in reporting errors among INTERPHONE’s cases than its controls.</span>.</p>
+<p>Whereas COSMOS is a <em>prospective</em> study, which means that they simply started following a population, and will note both cell phone usage over time as well as cancer diagnoses. The intention here is to address what is referred to as “recall bias.” The concern is that people diagnosed with brain tumors, searching for explanations, might unconsciously overestimate their historical phone use<label for="sn-6" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-6" class="margin-toggle" aria-label="Sidenote 6" /><span class="sidenote">There is evidence for this type of bias. The COSMOS paper cites <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11191551/" class="external-link" target="_blank" rel="noopener noreferrer">Bouaoun et al. (2024), <em>Epidemiology</em></a>, although it’s worth noting that paper shares an author with the COSMOS paper itself. Bouaoun et al. is a simulation study that found a larger variance in reporting errors among INTERPHONE’s cases than its controls.</span>.</p>
 
 <p>There are trade-offs between prospective and case-control studies. While the prospective ones reduce recall bias, they also can struggle evaluating rare outcomes, especially those with long latency. You need really big populations, long follow-ups, and you risk exposure classification degrading as technology changes. Case-control studies can capture longer latencies and rare outcomes by design, but that comes with recall bias concerns.</p>
 
@@ -920,7 +954,7 @@
 
 <p>This obviously raises the possibility that if even people in the “low exposure” groups are being affected, that could reduce the measured impact on the higher exposure groups and bias towards the null. It’s a limitation of the reality of mobile phone proliferation, but there is a reasonable argument that it would be more appropriate to set the cutoff for “low exposure” much lower than 50%. For instance, I’d be interested in the statistics comparing the bottom decile to the top decile or quartile.</p>
 
-<p>The COSMOS study — as it stands today — has somewhat limited statistical power (especially for certain tumor types like acoustic neuroma), and also is limited by the followup duration (roughly 7 years)<label for="sn-7" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-7" class="margin-toggle" /><span class="sidenote">Although this should not be confused with the duration of phone usage — the followup duration refers to the time between registration and followup. The participants may have been using mobile phones long before that, and many were. They reported this when they were recruited.</span>. There are only 149 glioma, 89 meningioma, and 29 incident cases of acoustic neuroma. These limitations are not a failure of the study design — simply a commentary on the fact that it is early on. Future followups in the study will help to address these.</p>
+<p>The COSMOS study — as it stands today — has somewhat limited statistical power (especially for certain tumor types like acoustic neuroma), and also is limited by the followup duration (roughly 7 years)<label for="sn-7" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-7" class="margin-toggle" aria-label="Sidenote 7" /><span class="sidenote">Although this should not be confused with the duration of phone usage — the followup duration refers to the time between registration and followup. The participants may have been using mobile phones long before that, and many were. They reported this when they were recruited.</span>. There are only 149 glioma, 89 meningioma, and 29 incident cases of acoustic neuroma. These limitations are not a failure of the study design — simply a commentary on the fact that it is early on. Future followups in the study will help to address these.</p>
 
 <p>It would also be great if COSMOS could report on the laterality of the tumors, as well as their locations. From my perspective, the laterality findings in earlier studies are some of the most compelling pieces of evidence against recall bias, and are a key part of the evidentiary puzzle (although it is also argued variously that these can be subject to their own recall biases). In the first COSMOS paper, laterality and location are not mentioned.</p>
 
@@ -932,7 +966,7 @@
 <h4 id="meta-analyses--reviews">
   
   
-    Meta-analyses &amp; reviews <a href="#meta-analyses--reviews" class="anchor-link"><i class="fas fa-link"></i></a>
+    Meta-analyses &amp; reviews <a href="#meta-analyses--reviews" class="anchor-link" aria-label="Link to Meta-analyses &amp; reviews"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -1004,7 +1038,7 @@
 
 <p>But you may be looking at the very-rigorous Karipidis paper and wondering something like “their general use findings are roughly in line with these other analyses, but their duration/intensity findings aren’t. Why is that?” Karipidis did look at cumulative call time and number of calls in some cases, and reported that they didn’t see a consistent upward trend in those strata.</p>
 
-<p>An important piece of context is that Karipidis et al. isn’t a meta-analysis. For a variety of reasons they did not feel comfortable performing a pooled meta-analysis and instead chose to do a systematic review with risk-of-bias / GRADE scoring to come to conclusions on certainty of evidence<label for="sn-8" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-8" class="margin-toggle" /><span class="sidenote">A meta-analysis is a sort of quantitative “pooling” of several studies; a systematic review is a more quantiative-qualitive blended analysis of them, although still procedural and sometimes including subgroup meta-analyses.</span>. So it is also just a different approach to looking at the data than the meta-analyses are.</p>
+<p>An important piece of context is that Karipidis et al. isn’t a meta-analysis. For a variety of reasons they did not feel comfortable performing a pooled meta-analysis and instead chose to do a systematic review with risk-of-bias / GRADE scoring to come to conclusions on certainty of evidence<label for="sn-8" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-8" class="margin-toggle" aria-label="Sidenote 8" /><span class="sidenote">A meta-analysis is a sort of quantitative “pooling” of several studies; a systematic review is a more quantiative-qualitive blended analysis of them, although still procedural and sometimes including subgroup meta-analyses.</span>. So it is also just a different approach to looking at the data than the meta-analyses are.</p>
 
 <p>So the difference arises from a couple places, including their inclusion of cohort studies, not just case-control ones (as in the meta-analyses) and their RoB and evidence certainty scoring. But really, the heart of the disagreement, at least as I read it, is here (emphasis mine):</p>
 
@@ -1042,7 +1076,7 @@
 <h4 id="a-note-on-tumor-concordance">
   
   
-    A note on tumor concordance <a href="#a-note-on-tumor-concordance" class="anchor-link"><i class="fas fa-link"></i></a>
+    A note on tumor concordance <a href="#a-note-on-tumor-concordance" class="anchor-link" aria-label="Link to A note on tumor concordance"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -1064,7 +1098,7 @@
 <h3 id="biological-plausibility">
   
   
-    Biological plausibility <a href="#biological-plausibility" class="anchor-link"><i class="fas fa-link"></i></a>
+    Biological plausibility <a href="#biological-plausibility" class="anchor-link" aria-label="Link to Biological plausibility"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1078,7 +1112,7 @@
 
 <p>But there are of course plenty of established carcinogens that don’t work through direct ionization. Here is, for example, a page from a <a href="https://www.hhs.gov/sites/default/files/oash-alcohol-cancer-risk.pdf" class="external-link" target="_blank" rel="noopener noreferrer">U.S. Surgeon General’s Advisory on Alcohol and Cancer risk</a>:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/are-emfs-bad/alcohol-mechanisms-800-630d8afc6.webp 800w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1000-630d8afc6.webp 1000w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1200-630d8afc6.webp 1200w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1600-630d8afc6.webp 1600w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-2000-630d8afc6.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/are-emfs-bad/alcohol-mechanisms-800-78a995349.png 800w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1000-78a995349.png 1000w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1200-78a995349.png 1200w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1600-78a995349.png 1600w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-2000-78a995349.png 2000w" type="image/png" /><img src="/assets/images/generated/are-emfs-bad/alcohol-mechanisms-800-78a995349.png" width="4000" height="2042" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/alcohol-mechanisms-800-630d8afc6.webp 800w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1000-630d8afc6.webp 1000w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1200-630d8afc6.webp 1200w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1600-630d8afc6.webp 1600w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-2000-630d8afc6.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/alcohol-mechanisms-800-78a995349.png 800w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1000-78a995349.png 1000w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1200-78a995349.png 1200w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-1600-78a995349.png 1600w, /assets/images/generated/are-emfs-bad/alcohol-mechanisms-2000-78a995349.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/are-emfs-bad/alcohol-mechanisms-800-78a995349.png" alt="“Four ways alcohol can cause cancer” lists acetaldehyde, oxidative stress, altered hormone levels and greater absorption of carcinogens." width="4000" height="2042" /></picture>
 
 <p>Alcohol can cause cancer through breaking down acetaldehyde, through inducing oxidative stress, through endocrine disruption, and through amplifying the effects of other carcinogens. Plus even more pathways are proposed in the cited paper (<a href="https://www.mdpi.com/2072-6643/13/9/3173" class="external-link" target="_blank" rel="noopener noreferrer">Rumgay et al. (2021), <em>Nutrients</em></a>).</p>
 
@@ -1088,7 +1122,7 @@
 <h4 id="oxidative-stress">
   
   
-    Oxidative stress <a href="#oxidative-stress" class="anchor-link"><i class="fas fa-link"></i></a>
+    Oxidative stress <a href="#oxidative-stress" class="anchor-link" aria-label="Link to Oxidative stress"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -1106,7 +1140,7 @@
   <p>The evidence on the relation between the exposure to RF-EMF and biomarkers of oxidative stress was of very low certainty, because a majority of the included studies were rated with a high RoB level and provided high heterogeneity</p>
 </blockquote>
 
-<p>They don’t come to any conclusions with anything beyond “low certainty,” citing high risk-of-bias and high heterogeneity between the studies. There have been many studies — why could they not get to certainty? On this front, I find the ICBE-EMF group’s critique of the paper very compelling (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12490090/" class="external-link" target="_blank" rel="noopener noreferrer">Melnick et al. (2025), <em>Environ Health</em></a>). Here are some excerpts (although I suggest reading the whole critique if you are interested<label for="sn-9" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-9" class="margin-toggle" /><span class="sidenote">Note that I don’t endorse all the perspectives in this paper, which is a critique of all 12 of the WHO’s recent systematic reviews on RF-EMF, cited throughout this post. Also note that Melnick led the design of the NTP cell phone carcinogenicity study discussed earlier during his 28 year NIH / NTP tenure.</span>, in addition to the original paper of course):</p>
+<p>They don’t come to any conclusions with anything beyond “low certainty,” citing high risk-of-bias and high heterogeneity between the studies. There have been many studies — why could they not get to certainty? On this front, I find the ICBE-EMF group’s critique of the paper very compelling (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12490090/" class="external-link" target="_blank" rel="noopener noreferrer">Melnick et al. (2025), <em>Environ Health</em></a>). Here are some excerpts (although I suggest reading the whole critique if you are interested<label for="sn-9" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-9" class="margin-toggle" aria-label="Sidenote 9" /><span class="sidenote">Note that I don’t endorse all the perspectives in this paper, which is a critique of all 12 of the WHO’s recent systematic reviews on RF-EMF, cited throughout this post. Also note that Melnick led the design of the NTP cell phone carcinogenicity study discussed earlier during his 28 year NIH / NTP tenure.</span>, in addition to the original paper of course):</p>
 
 <blockquote>
   <p>Much of this discrepancy is due to the excessive exclusion of relevant studies in SR9. Of the 897 articles that Meyer et al. considered eligible for their review, only 52 were included in their MAs; 360 studies were excluded because the only biomarker reported in those articles was claimed to be an invalid measure of oxidative stress</p>
@@ -1140,7 +1174,7 @@
 
 <p>The authors here don’t claim that that RF-EMF does <em>not</em> cause oxidative stress — they simply say there is low certainty of evidence, along with some weak suggestions in each direction (maybe yes for oxidative stress in testes, serum, and thymus; maybe no for brain, liver, blood, etc.).</p>
 
-<p>Also, despite all of this, there are several findings in the paper that report statistically significant impacts, even given the authors’ definitions and criteria. These then get rolled into overall “low certainty” total evidence assessments, but the findings stand, including<label for="sn-10" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-10" class="margin-toggle" /><span class="sidenote">Note that these are Standardized Mean Differences, not Odds Ratios, so null is 0 not 1. Anything more than 0 is a positive finding (rather than more than 1, as in the OR measures), and statistical significance is when the parenthetical 95% CI range is also all greater than 0 rather than greater than 1.</span>:</p>
+<p>Also, despite all of this, there are several findings in the paper that report statistically significant impacts, even given the authors’ definitions and criteria. These then get rolled into overall “low certainty” total evidence assessments, but the findings stand, including<label for="sn-10" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-10" class="margin-toggle" aria-label="Sidenote 10" /><span class="sidenote">Note that these are Standardized Mean Differences, not Odds Ratios, so null is 0 not 1. Anything more than 0 is a positive finding (rather than more than 1, as in the OR measures), and statistical significance is when the parenthetical 95% CI range is also all greater than 0 rather than greater than 1.</span>:</p>
 
 <ul>
   <li>modified proteins and amino acids in the liver of rodents: SMD 0.55 (0.06-1.05)</li>
@@ -1190,7 +1224,7 @@
 <h4 id="vgic-activation">
   
   
-    VGIC activation <a href="#vgic-activation" class="anchor-link"><i class="fas fa-link"></i></a>
+    VGIC activation <a href="#vgic-activation" class="anchor-link" aria-label="Link to VGIC activation"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -1198,7 +1232,7 @@
 
 <p>Cell membranes are observed to contain ion channels that respond to voltage changes — Voltage Gated Ion Channels (VGICs). One proposal for a potential molecular mechanism for biological effects of EMF is the aberrant activation of these channels, causing inappropriate calcium influx (specifically in Voltage Gated Calcium Channels, or VGCCs).</p>
 
-<p>This is a polarizing and hotly disputed perspective. Some researchers say it is central; others dispute the relevance at typical exposure levels<label for="sn-11" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-11" class="margin-toggle" /><span class="sidenote">I’m even aware of some fringe open questions about the ion channel model of the cell that could possibly discredit this mechanism, but also potentially provide more clarity that explains the observed behavior and effects.</span>.</p>
+<p>This is a polarizing and hotly disputed perspective. Some researchers say it is central; others dispute the relevance at typical exposure levels<label for="sn-11" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-11" class="margin-toggle" aria-label="Sidenote 11" /><span class="sidenote">I’m even aware of some fringe open questions about the ion channel model of the cell that could possibly discredit this mechanism, but also potentially provide more clarity that explains the observed behavior and effects.</span>.</p>
 
 <p>It has primarily been advanced by Martin Pall, Ph.D., beginning with Pall (2013), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3780531/" class="external-link" target="_blank" rel="noopener noreferrer"><em>J Cell Mol Med</em></a>; he has since published several other papers on the topic.</p>
 
@@ -1216,13 +1250,13 @@
 
 <p>As always when considering anything about EMFs, distance is the key factor. Electromagnetic fields tend to decrease in strength proportional to the second or third power of distance (depending on near- vs. far-field and the specifics of the source) — which means a very, very rapid decrease as you get further away.</p>
 
-<p>But if the VGCC sensors are being impacted by the fields generated by coherently oscillating in-channel ions (less than a nanometer away from them), that means <em>far</em> less field strength is required to “tip” the sensor, as opposed to an RF-EMF source from outside the body. They argue that the RF-EMF (or more precisely its related ELF/ULF modulation fields), due to its anthropogenic polarized/coherent character, can force ions to move in tandem, and those ions then naturally emit their own field which impacts the sensors<label for="sn-12" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-12" class="margin-toggle" /><span class="sidenote">There is a funny aside here that many so-called “EMF protection” products which I consider to be useless (although there are legitimate ones!) claim to make fields “coherent” — but if this theory is correct, perhaps coherence is the exact opposite of what you want! (And I don’t even believe those “coherence” products can do so, even if it were desireable.)</span>.</p>
+<p>But if the VGCC sensors are being impacted by the fields generated by coherently oscillating in-channel ions (less than a nanometer away from them), that means <em>far</em> less field strength is required to “tip” the sensor, as opposed to an RF-EMF source from outside the body. They argue that the RF-EMF (or more precisely its related ELF/ULF modulation fields), due to its anthropogenic polarized/coherent character, can force ions to move in tandem, and those ions then naturally emit their own field which impacts the sensors<label for="sn-12" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-12" class="margin-toggle" aria-label="Sidenote 12" /><span class="sidenote">There is a funny aside here that many so-called “EMF protection” products which I consider to be useless (although there are legitimate ones!) claim to make fields “coherent” — but if this theory is correct, perhaps coherence is the exact opposite of what you want! (And I don’t even believe those “coherence” products can do so, even if it were desireable.)</span>.</p>
 
 <p>I will not — and frankly, don’t have the capacity to — critically evaluate these theories further than I have above, but I reference the proposal here as one of the leading theories as to the actual molecular / cellular mechanism that could lead to effects such as oxidative stress, which could then impact the chain of potential carcinogenicity.</p>
 <h4 id="dna-damage">
   
   
-    DNA damage <a href="#dna-damage" class="anchor-link"><i class="fas fa-link"></i></a>
+    DNA damage <a href="#dna-damage" class="anchor-link" aria-label="Link to DNA damage"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -1252,7 +1286,7 @@
 <h4 id="and-more">
   
   
-    And more? <a href="#and-more" class="anchor-link"><i class="fas fa-link"></i></a>
+    And more? <a href="#and-more" class="anchor-link" aria-label="Link to And more?"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -1268,7 +1302,7 @@
 <h3 id="an-aside-on-bias">
   
   
-    An aside on bias <a href="#an-aside-on-bias" class="anchor-link"><i class="fas fa-link"></i></a>
+    An aside on bias <a href="#an-aside-on-bias" class="anchor-link" aria-label="Link to An aside on bias"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1290,7 +1324,7 @@
 <h2 id="section-iii-returning-to-the-skeptical-arguments">
   
   
-    Section III: Returning to the skeptical arguments <a href="#section-iii-returning-to-the-skeptical-arguments" class="anchor-link"><i class="fas fa-link"></i></a>
+    Section III: Returning to the skeptical arguments <a href="#section-iii-returning-to-the-skeptical-arguments" class="anchor-link" aria-label="Link to Section III: Returning to the skeptical arguments"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -1302,7 +1336,7 @@
 <h3 id="the-physics-says-its-impossible">
   
   
-    “The physics says it’s impossible” <a href="#the-physics-says-its-impossible" class="anchor-link"><i class="fas fa-link"></i></a>
+    “The physics says it’s impossible” <a href="#the-physics-says-its-impossible" class="anchor-link" aria-label="Link to “The physics says it’s impossible”"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1314,7 +1348,7 @@
 <h3 id="the-authorities-say-its-safe">
   
   
-    “The authorities say it’s safe” <a href="#the-authorities-say-its-safe" class="anchor-link"><i class="fas fa-link"></i></a>
+    “The authorities say it’s safe” <a href="#the-authorities-say-its-safe" class="anchor-link" aria-label="Link to “The authorities say it’s safe”"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1330,13 +1364,13 @@
   <p>The international reference levels established by ICNIRP are also recommended by WHO, IEEE and FCC, and are adopted by most countries. However, some countries such as Canada, Italy, Poland, Switzerland, China, Russia, France, and regions of Belgium establish more restrictive limits than the international ones.</p>
 </blockquote>
 
-<p>There are also more specific precautionary measures that have been taken, including France and Israel’s bans on WiFi in nurseries and mandates that it be minimized in schools (<a href="https://www.assemblee-nationale.fr/14/ta/ta0468.asp" class="external-link" target="_blank" rel="noopener noreferrer">France</a>, <a href="http://cms.education.gov.il/EducationCMS/Applications/Mankal/EtsMedorim/3/3-6/HoraotKeva/K-2013-3-3-6-11.htm" class="external-link" target="_blank" rel="noopener noreferrer">Israel</a>).</p>
+<p>There are also more specific precautionary measures that have been taken, including France and Israel’s bans on WiFi in nurseries and mandates that it be minimized in schools (<a href="https://www.assemblee-nationale.fr/14/ta/ta0468.asp" class="external-link" target="_blank" rel="noopener noreferrer">France</a>, <a href="https://web.archive.org/web/20220805153003/https://cms.education.gov.il/EducationCMS/Applications/Mankal/EtsMedorim/3/3-6/HoraotKeva/K-2013-3-3-6-11.htm" class="external-link" target="_blank" rel="noopener noreferrer">Israel</a>).</p>
 
 <p>The “consensus” is not as solid as it appears, and more generally, I believe the evidence we’ve examined stands on its own without appeals to authority.</p>
 <h3 id="the-results-are-mixed--youre-cherry-picking">
   
   
-    “The results are mixed — you’re cherry-picking” <a href="#the-results-are-mixed--youre-cherry-picking" class="anchor-link"><i class="fas fa-link"></i></a>
+    “The results are mixed — you’re cherry-picking” <a href="#the-results-are-mixed--youre-cherry-picking" class="anchor-link" aria-label="Link to “The results are mixed — you’re cherry-picking”"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1374,7 +1408,7 @@
 <h3 id="the-people-worried-about-this-are-kooks">
   
   
-    “The people worried about this are kooks” <a href="#the-people-worried-about-this-are-kooks" class="anchor-link"><i class="fas fa-link"></i></a>
+    “The people worried about this are kooks” <a href="#the-people-worried-about-this-are-kooks" class="anchor-link" aria-label="Link to “The people worried about this are kooks”"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1386,7 +1420,7 @@
 <h3 id="wed-see-it-in-cancer-statistics">
   
   
-    “We’d see it in cancer statistics” <a href="#wed-see-it-in-cancer-statistics" class="anchor-link"><i class="fas fa-link"></i></a>
+    “We’d see it in cancer statistics” <a href="#wed-see-it-in-cancer-statistics" class="anchor-link" aria-label="Link to “We’d see it in cancer statistics”"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1410,7 +1444,7 @@
 <h4 id="the-evidence">
   
   
-    The evidence <a href="#the-evidence" class="anchor-link"><i class="fas fa-link"></i></a>
+    The evidence <a href="#the-evidence" class="anchor-link" aria-label="Link to The evidence"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -1466,7 +1500,7 @@
 <h4 id="so-what">
   
   
-    So what? <a href="#so-what" class="anchor-link"><i class="fas fa-link"></i></a>
+    So what? <a href="#so-what" class="anchor-link" aria-label="Link to So what?"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -1484,7 +1518,7 @@
   <p>Under the modeled scenarios, an increase in the incidence of malignant brain tumors was shown to be observed around 2020.</p>
 </blockquote>
 
-<p>Said another way: we are <em>just</em> entering the period where (at least according to their assumptions), increased incidence of tumors might begin to be detected. This is the <em>latency</em> issue — even though mobile phones boomed in the 90s and 2000s, one would not expect an immediate rise in cancer diagnoses<label for="sn-13" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-13" class="margin-toggle" /><span class="sidenote">I haven’t been able to find good analysis of Japanese brain tumor trends since 2020, although <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4185635/" class="external-link" target="_blank" rel="noopener noreferrer">Kuratsu et al. (2014), <em>Neuro Oncol.</em></a> (I could not find the full text, apologies) showed that from 1989 through 2013 in Kumamoto Prefecture:<br /><br />“Although the incidence of glioma remains lower in Japan than in Western countries, it is on the increase. Besides the aging of the population, environmental changes may account for the increase in the incidence of malignant gliomas in Japan.”<br /><br />And <a href="/assets/pdf/matsumoto-2021.pdf" class="external-link" target="_blank" rel="noopener noreferrer">Matsumoto et al. (2021), <em>Neurol Med Chir</em></a> looked at Miyazaki Prefecture between 2007 and 2016 in a similar manner to the Kuratsu paper and:<br /><br />“Although there were some differences between the two surveys, the IR [incidence rate] of PIT [primary intracranial tumors] showed a similar pattern in Kumamoto and Miyazaki, which are neighboring districts on Kyushu Island.”<br /><br />These may be chalked up to diagnostic advances. Again: there are many factors at play. </span>.</p>
+<p>Said another way: we are <em>just</em> entering the period where (at least according to their assumptions), increased incidence of tumors might begin to be detected. This is the <em>latency</em> issue — even though mobile phones boomed in the 90s and 2000s, one would not expect an immediate rise in cancer diagnoses<label for="sn-13" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-13" class="margin-toggle" aria-label="Sidenote 13" /><span class="sidenote">I haven’t been able to find good analysis of Japanese brain tumor trends since 2020, although <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4185635/" class="external-link" target="_blank" rel="noopener noreferrer">Kuratsu et al. (2014), <em>Neuro Oncol.</em></a> (I could not find the full text, apologies) showed that from 1989 through 2013 in Kumamoto Prefecture:<br /><br />“Although the incidence of glioma remains lower in Japan than in Western countries, it is on the increase. Besides the aging of the population, environmental changes may account for the increase in the incidence of malignant gliomas in Japan.”<br /><br />And <a href="/assets/pdf/matsumoto-2021.pdf" class="external-link" target="_blank" rel="noopener noreferrer">Matsumoto et al. (2021), <em>Neurol Med Chir</em></a> looked at Miyazaki Prefecture between 2007 and 2016 in a similar manner to the Kuratsu paper and:<br /><br />“Although there were some differences between the two surveys, the IR [incidence rate] of PIT [primary intracranial tumors] showed a similar pattern in Kumamoto and Miyazaki, which are neighboring districts on Kyushu Island.”<br /><br />These may be chalked up to diagnostic advances. Again: there are many factors at play. </span>.</p>
 
 <p>My overall take on this skeptical argument is that it is strong — and moreover, it is the most important place for us to continue to look if we want to falsify a prediction of RF-EMF carcinogenicity.</p>
 
@@ -1494,7 +1528,7 @@
 <h2 id="section-iv-bradford-hill-assessment">
   
   
-    Section IV: Bradford Hill assessment <a href="#section-iv-bradford-hill-assessment" class="anchor-link"><i class="fas fa-link"></i></a>
+    Section IV: Bradford Hill assessment <a href="#section-iv-bradford-hill-assessment" class="anchor-link" aria-label="Link to Section IV: Bradford Hill assessment"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -1510,7 +1544,7 @@
 <h3 id="strength-of-association">
   
   
-    Strength of association <a href="#strength-of-association" class="anchor-link"><i class="fas fa-link"></i></a>
+    Strength of association <a href="#strength-of-association" class="anchor-link" aria-label="Link to Strength of association"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1526,7 +1560,7 @@
 <h3 id="consistency">
   
   
-    Consistency <a href="#consistency" class="anchor-link"><i class="fas fa-link"></i></a>
+    Consistency <a href="#consistency" class="anchor-link" aria-label="Link to Consistency"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1542,7 +1576,7 @@
 <h3 id="specificity">
   
   
-    Specificity <a href="#specificity" class="anchor-link"><i class="fas fa-link"></i></a>
+    Specificity <a href="#specificity" class="anchor-link" aria-label="Link to Specificity"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1558,7 +1592,7 @@
 <h3 id="temporality">
   
   
-    Temporality <a href="#temporality" class="anchor-link"><i class="fas fa-link"></i></a>
+    Temporality <a href="#temporality" class="anchor-link" aria-label="Link to Temporality"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1568,7 +1602,7 @@
 <h3 id="biological-gradient">
   
   
-    Biological gradient <a href="#biological-gradient" class="anchor-link"><i class="fas fa-link"></i></a>
+    Biological gradient <a href="#biological-gradient" class="anchor-link" aria-label="Link to Biological gradient"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1582,7 +1616,7 @@
 <h3 id="plausibility">
   
   
-    Plausibility <a href="#plausibility" class="anchor-link"><i class="fas fa-link"></i></a>
+    Plausibility <a href="#plausibility" class="anchor-link" aria-label="Link to Plausibility"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1594,7 +1628,7 @@
 <h3 id="coherence">
   
   
-    Coherence <a href="#coherence" class="anchor-link"><i class="fas fa-link"></i></a>
+    Coherence <a href="#coherence" class="anchor-link" aria-label="Link to Coherence"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1612,7 +1646,7 @@
 <h3 id="experiment">
   
   
-    Experiment <a href="#experiment" class="anchor-link"><i class="fas fa-link"></i></a>
+    Experiment <a href="#experiment" class="anchor-link" aria-label="Link to Experiment"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1628,7 +1662,7 @@
 <h3 id="analogy">
   
   
-    Analogy <a href="#analogy" class="anchor-link"><i class="fas fa-link"></i></a>
+    Analogy <a href="#analogy" class="anchor-link" aria-label="Link to Analogy"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1643,7 +1677,7 @@
 <h3 id="in-summary">
   
   
-    In summary <a href="#in-summary" class="anchor-link"><i class="fas fa-link"></i></a>
+    In summary <a href="#in-summary" class="anchor-link" aria-label="Link to In summary"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1710,7 +1744,7 @@
 <h2 id="section-v-beyond-carcinogenicity">
   
   
-    Section V: Beyond carcinogenicity <a href="#section-v-beyond-carcinogenicity" class="anchor-link"><i class="fas fa-link"></i></a>
+    Section V: Beyond carcinogenicity <a href="#section-v-beyond-carcinogenicity" class="anchor-link" aria-label="Link to Section V: Beyond carcinogenicity"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -1728,7 +1762,7 @@
 <h3 id="male-fertility">
   
   
-    Male fertility <a href="#male-fertility" class="anchor-link"><i class="fas fa-link"></i></a>
+    Male fertility <a href="#male-fertility" class="anchor-link" aria-label="Link to Male fertility"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1778,7 +1812,7 @@
 <h3 id="pregnancy-and-birth-outcomes">
   
   
-    Pregnancy and birth outcomes <a href="#pregnancy-and-birth-outcomes" class="anchor-link"><i class="fas fa-link"></i></a>
+    Pregnancy and birth outcomes <a href="#pregnancy-and-birth-outcomes" class="anchor-link" aria-label="Link to Pregnancy and birth outcomes"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1800,7 +1834,7 @@
 <h3 id="other-endpoints">
   
   
-    Other endpoints <a href="#other-endpoints" class="anchor-link"><i class="fas fa-link"></i></a>
+    Other endpoints <a href="#other-endpoints" class="anchor-link" aria-label="Link to Other endpoints"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1858,7 +1892,7 @@
 <h2 id="section-vi-a-wrench-and-an-odd-possibility">
   
   
-    Section VI: A wrench, and an odd possibility <a href="#section-vi-a-wrench-and-an-odd-possibility" class="anchor-link"><i class="fas fa-link"></i></a>
+    Section VI: A wrench, and an odd possibility <a href="#section-vi-a-wrench-and-an-odd-possibility" class="anchor-link" aria-label="Link to Section VI: A wrench, and an odd possibility"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -1872,7 +1906,7 @@
 <h3 id="what-is-exposure">
   
   
-    What is “exposure?” <a href="#what-is-exposure" class="anchor-link"><i class="fas fa-link"></i></a>
+    What is “exposure?” <a href="#what-is-exposure" class="anchor-link" aria-label="Link to What is “exposure?”"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1880,7 +1914,7 @@
 
 <p>Let’s look at a single person. Their RF-EMF “exposure” is really the sum of two sub-exposures: near field exposure and far field exposure. We’ll take a moment here to think about the physics of all this.</p>
 
-<p>Near field exposure comes from RF-EMF sources “close by” to you. Far field comes from those further away. You can think of the line between those classifications of exposure as roughly 1/6th the wavelength<label for="sn-14" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-14" class="margin-toggle" /><span class="sidenote">It’s actually <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>&#x3bb;</mi><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>2</mn><mi>&#x3c0;</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\lambda / (2\pi)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">&#x3bb;</span><span class="mord">/</span><span class="mopen">(</span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.03588em;">&#x3c0;</span><span class="mclose">)</span></span></span></span>, and there are multiple “near field” regions (reactive vs. radiating) that depend on antenna size and geometry.</span> of the wave in question. In the near field, there are strong inductive and capacitive effects of the electromagnetic field, and in the far field, these effects are less pronounced.</p>
+<p>Near field exposure comes from RF-EMF sources “close by” to you. Far field comes from those further away. You can think of the line between those classifications of exposure as roughly 1/6th the wavelength<label for="sn-14" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-14" class="margin-toggle" aria-label="Sidenote 14" /><span class="sidenote">It’s actually <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>&#x3bb;</mi><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>2</mn><mi>&#x3c0;</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\lambda / (2\pi)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">&#x3bb;</span><span class="mord">/</span><span class="mopen">(</span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.03588em;">&#x3c0;</span><span class="mclose">)</span></span></span></span>, and there are multiple “near field” regions (reactive vs. radiating) that depend on antenna size and geometry.</span> of the wave in question. In the near field, there are strong inductive and capacitive effects of the electromagnetic field, and in the far field, these effects are less pronounced.</p>
 
 <p>RF-EMF radiation ranges from, say, 800MHz (early 1G cell service) through tens of GHz (the higher-frequency parts of 5G). This corresponds to wavelengths ranging from around 37cm (a bit over a foot) down to around 10mm (roughly half an inch).</p>
 
@@ -1926,7 +1960,7 @@
 <h3 id="on-5g">
   
   
-    On 5G <a href="#on-5g" class="anchor-link"><i class="fas fa-link"></i></a>
+    On 5G <a href="#on-5g" class="anchor-link" aria-label="Link to On 5G"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -1976,7 +2010,7 @@
 <h3 id="sensitivity">
   
   
-    Sensitivity <a href="#sensitivity" class="anchor-link"><i class="fas fa-link"></i></a>
+    Sensitivity <a href="#sensitivity" class="anchor-link" aria-label="Link to Sensitivity"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -2009,13 +2043,13 @@
 
 <p>In fact, if Gandhi et al. are correct, it could be that children using mobile devices would actually absorb more energy than is allowed by the regulatory limits, as those limits are (remarkably) measured assuming the exposed individual is a 220 lb, 6’2” male. Here’s a diagram from the Gandhi paper showing the variance in modeled absorption for children vs. adults:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/are-emfs-bad/child-sar-800-c75a1b678.webp 800w, /assets/images/generated/are-emfs-bad/child-sar-1000-c75a1b678.webp 1000w, /assets/images/generated/are-emfs-bad/child-sar-1200-c75a1b678.webp 1200w, /assets/images/generated/are-emfs-bad/child-sar-1600-c75a1b678.webp 1600w, /assets/images/generated/are-emfs-bad/child-sar-2000-c75a1b678.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/are-emfs-bad/child-sar-800-2df6deb34.png 800w, /assets/images/generated/are-emfs-bad/child-sar-1000-2df6deb34.png 1000w, /assets/images/generated/are-emfs-bad/child-sar-1200-2df6deb34.png 1200w, /assets/images/generated/are-emfs-bad/child-sar-1600-2df6deb34.png 1600w, /assets/images/generated/are-emfs-bad/child-sar-2000-2df6deb34.png 2000w" type="image/png" /><img src="/assets/images/generated/are-emfs-bad/child-sar-800-2df6deb34.png" width="4000" height="962" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/child-sar-800-c75a1b678.webp 800w, /assets/images/generated/are-emfs-bad/child-sar-1000-c75a1b678.webp 1000w, /assets/images/generated/are-emfs-bad/child-sar-1200-c75a1b678.webp 1200w, /assets/images/generated/are-emfs-bad/child-sar-1600-c75a1b678.webp 1600w, /assets/images/generated/are-emfs-bad/child-sar-2000-c75a1b678.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/child-sar-800-2df6deb34.png 800w, /assets/images/generated/are-emfs-bad/child-sar-1000-2df6deb34.png 1000w, /assets/images/generated/are-emfs-bad/child-sar-1200-2df6deb34.png 1200w, /assets/images/generated/are-emfs-bad/child-sar-1600-2df6deb34.png 1600w, /assets/images/generated/are-emfs-bad/child-sar-2000-2df6deb34.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/are-emfs-bad/child-sar-800-2df6deb34.png" alt="The model shows phone radiation reaching proportionally deeper into a five-year-old’s head than an adult’s." width="4000" height="962" /></picture>
 
 <p>Little research has been done specifically on endpoint impact for these sensitive populations, and so I don’t aim to review it here but rather mention it for completeness — and as yet another layer of uncertainty with respect to our original question.</p>
 <h3 id="an-odd-possibility">
   
   
-    An odd possibility <a href="#an-odd-possibility" class="anchor-link"><i class="fas fa-link"></i></a>
+    An odd possibility <a href="#an-odd-possibility" class="anchor-link" aria-label="Link to An odd possibility"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -2086,15 +2120,15 @@
 
 <p>I admire the European Union’s Seventh Framework Programme-funded project <a href="https://cordis.europa.eu/docs/projects/cnect/3/318273/080/deliverables/001-LEXNETWP2D28GlobalwirelessexposuremetricdefAres20155347928.pdf" class="external-link" target="_blank" rel="noopener noreferrer">LEXNET</a>, which ambitiously sought to define something along the lines of my imagined <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mrow><mi>R</mi><mi>F</mi></mrow></msub></mrow><annotation encoding="application/x-tex">E_{RF}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">E</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">RF</span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> exposure metric. May we one day be able to quantitatively measure something like their proposed Exposure Index:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/are-emfs-bad/lexnet-800-fbdd34288.webp 800w, /assets/images/generated/are-emfs-bad/lexnet-1000-fbdd34288.webp 1000w, /assets/images/generated/are-emfs-bad/lexnet-1200-fbdd34288.webp 1200w, /assets/images/generated/are-emfs-bad/lexnet-1600-fbdd34288.webp 1600w, /assets/images/generated/are-emfs-bad/lexnet-2000-fbdd34288.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/are-emfs-bad/lexnet-800-1d9e84177.png 800w, /assets/images/generated/are-emfs-bad/lexnet-1000-1d9e84177.png 1000w, /assets/images/generated/are-emfs-bad/lexnet-1200-1d9e84177.png 1200w, /assets/images/generated/are-emfs-bad/lexnet-1600-1d9e84177.png 1600w, /assets/images/generated/are-emfs-bad/lexnet-2000-1d9e84177.png 2000w" type="image/png" /><img src="/assets/images/generated/are-emfs-bad/lexnet-800-1d9e84177.png" width="4000" height="916" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/lexnet-800-fbdd34288.webp 800w, /assets/images/generated/are-emfs-bad/lexnet-1000-fbdd34288.webp 1000w, /assets/images/generated/are-emfs-bad/lexnet-1200-fbdd34288.webp 1200w, /assets/images/generated/are-emfs-bad/lexnet-1600-fbdd34288.webp 1600w, /assets/images/generated/are-emfs-bad/lexnet-2000-fbdd34288.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/lexnet-800-1d9e84177.png 800w, /assets/images/generated/are-emfs-bad/lexnet-1000-1d9e84177.png 1000w, /assets/images/generated/are-emfs-bad/lexnet-1200-1d9e84177.png 1200w, /assets/images/generated/are-emfs-bad/lexnet-1600-1d9e84177.png 1600w, /assets/images/generated/are-emfs-bad/lexnet-2000-1d9e84177.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/are-emfs-bad/lexnet-800-1d9e84177.png" alt="LEXNET averages exposure across time, age groups, user profiles, environments, networks, postures and activities." width="4000" height="916" /></picture>
 
 <p>We’d just need to find out a few of these parameters:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/are-emfs-bad/lexnet-2-800-a14ce5bef.webp 800w, /assets/images/generated/are-emfs-bad/lexnet-2-1000-a14ce5bef.webp 1000w, /assets/images/generated/are-emfs-bad/lexnet-2-1200-a14ce5bef.webp 1200w, /assets/images/generated/are-emfs-bad/lexnet-2-1600-a14ce5bef.webp 1600w, /assets/images/generated/are-emfs-bad/lexnet-2-2000-a14ce5bef.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/are-emfs-bad/lexnet-2-800-edcb9f310.png 800w, /assets/images/generated/are-emfs-bad/lexnet-2-1000-edcb9f310.png 1000w, /assets/images/generated/are-emfs-bad/lexnet-2-1200-edcb9f310.png 1200w, /assets/images/generated/are-emfs-bad/lexnet-2-1600-edcb9f310.png 1600w, /assets/images/generated/are-emfs-bad/lexnet-2-2000-edcb9f310.png 2000w" type="image/png" /><img src="/assets/images/generated/are-emfs-bad/lexnet-2-800-edcb9f310.png" width="4000" height="1646" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/lexnet-2-800-a14ce5bef.webp 800w, /assets/images/generated/are-emfs-bad/lexnet-2-1000-a14ce5bef.webp 1000w, /assets/images/generated/are-emfs-bad/lexnet-2-1200-a14ce5bef.webp 1200w, /assets/images/generated/are-emfs-bad/lexnet-2-1600-a14ce5bef.webp 1600w, /assets/images/generated/are-emfs-bad/lexnet-2-2000-a14ce5bef.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/lexnet-2-800-edcb9f310.png 800w, /assets/images/generated/are-emfs-bad/lexnet-2-1000-edcb9f310.png 1000w, /assets/images/generated/are-emfs-bad/lexnet-2-1200-edcb9f310.png 1200w, /assets/images/generated/are-emfs-bad/lexnet-2-1600-edcb9f310.png 1600w, /assets/images/generated/are-emfs-bad/lexnet-2-2000-edcb9f310.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/are-emfs-bad/lexnet-2-800-edcb9f310.png" alt="The Exposure Index equation sums uplink and downlink doses across many combinations of users, networks and devices." width="4000" height="1646" /></picture>
 
 <p>And these:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/are-emfs-bad/lexnet-3-800-4667d0c9c.webp 800w, /assets/images/generated/are-emfs-bad/lexnet-3-1000-4667d0c9c.webp 1000w, /assets/images/generated/are-emfs-bad/lexnet-3-1200-4667d0c9c.webp 1200w, /assets/images/generated/are-emfs-bad/lexnet-3-1600-4667d0c9c.webp 1600w, /assets/images/generated/are-emfs-bad/lexnet-3-2000-4667d0c9c.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/are-emfs-bad/lexnet-3-800-7e2745185.png 800w, /assets/images/generated/are-emfs-bad/lexnet-3-1000-7e2745185.png 1000w, /assets/images/generated/are-emfs-bad/lexnet-3-1200-7e2745185.png 1200w, /assets/images/generated/are-emfs-bad/lexnet-3-1600-7e2745185.png 1600w, /assets/images/generated/are-emfs-bad/lexnet-3-2000-7e2745185.png 2000w" type="image/png" /><img src="/assets/images/generated/are-emfs-bad/lexnet-3-800-7e2745185.png" width="4000" height="1112" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/lexnet-3-800-4667d0c9c.webp 800w, /assets/images/generated/are-emfs-bad/lexnet-3-1000-4667d0c9c.webp 1000w, /assets/images/generated/are-emfs-bad/lexnet-3-1200-4667d0c9c.webp 1200w, /assets/images/generated/are-emfs-bad/lexnet-3-1600-4667d0c9c.webp 1600w, /assets/images/generated/are-emfs-bad/lexnet-3-2000-4667d0c9c.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/are-emfs-bad/lexnet-3-800-7e2745185.png 800w, /assets/images/generated/are-emfs-bad/lexnet-3-1000-7e2745185.png 1000w, /assets/images/generated/are-emfs-bad/lexnet-3-1200-7e2745185.png 1200w, /assets/images/generated/are-emfs-bad/lexnet-3-1600-7e2745185.png 1600w, /assets/images/generated/are-emfs-bad/lexnet-3-2000-7e2745185.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/are-emfs-bad/lexnet-3-800-7e2745185.png" alt="A second equation breaks the uplink coefficient into factors including duration of use and normalized absorption rate." width="4000" height="1112" /></picture>
 
 <p>Ah, well. Maybe one day.</p>
 
@@ -2106,7 +2140,7 @@
 <h2 id="in-conclusion">
   
   
-    In conclusion <a href="#in-conclusion" class="anchor-link"><i class="fas fa-link"></i></a>
+    In conclusion <a href="#in-conclusion" class="anchor-link" aria-label="Link to In conclusion"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -2116,7 +2150,7 @@
 <h3 id="my-takeaway">
   
   
-    My takeaway <a href="#my-takeaway" class="anchor-link"><i class="fas fa-link"></i></a>
+    My takeaway <a href="#my-takeaway" class="anchor-link" aria-label="Link to My takeaway"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -2144,7 +2178,7 @@
 <h3 id="evidence--precaution">
   
   
-    Evidence &amp; precaution <a href="#evidence--precaution" class="anchor-link"><i class="fas fa-link"></i></a>
+    Evidence &amp; precaution <a href="#evidence--precaution" class="anchor-link" aria-label="Link to Evidence &amp; precaution"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -2168,7 +2202,7 @@
 <h3 id="what-would-change-my-priors">
   
   
-    What would change my priors <a href="#what-would-change-my-priors" class="anchor-link"><i class="fas fa-link"></i></a>
+    What would change my priors <a href="#what-would-change-my-priors" class="anchor-link" aria-label="Link to What would change my priors"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -2181,7 +2215,7 @@
   <li>the COSMOS study followups, and others like it</li>
 </ol>
 
-<p>If ecological studies and prospective studies like COSMOS do not show increases in endpoint outcomes over the coming decade or two that would be consistent with RF-EMF causing harm (ipsilateral, temporal lobe gliomas; possibly endpoints associated with phones being in pockets<label for="sn-15" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-15" class="margin-toggle" /><span class="sidenote">Worth noting that male fertility seems to be on the decline broadly, and there are suggestions that this is linked to RF-EMF.</span>, etc.), especially among heaviest-user cohorts, that would weaken the argument that RF-EMF exposures over the last decade or two have those specific negative health impacts.</p>
+<p>If ecological studies and prospective studies like COSMOS do not show increases in endpoint outcomes over the coming decade or two that would be consistent with RF-EMF causing harm (ipsilateral, temporal lobe gliomas; possibly endpoints associated with phones being in pockets<label for="sn-15" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-15" class="margin-toggle" aria-label="Sidenote 15" /><span class="sidenote">Worth noting that male fertility seems to be on the decline broadly, and there are suggestions that this is linked to RF-EMF.</span>, etc.), especially among heaviest-user cohorts, that would weaken the argument that RF-EMF exposures over the last decade or two have those specific negative health impacts.</p>
 
 <p>Of course, this only applies <em>backwards</em> to the technology then, not now. But if it turns out that <em>those</em> technologies didn’t do it, then that should also weaken your priors on more moderns ones having related effects. It doesn’t eliminate the possibility, but should reduce the likelihood.</p>
 
@@ -2191,7 +2225,7 @@
 <h3 id="what-this-means-practically">
   
   
-    What this means practically <a href="#what-this-means-practically" class="anchor-link"><i class="fas fa-link"></i></a>
+    What this means practically <a href="#what-this-means-practically" class="anchor-link" aria-label="Link to What this means practically"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -2223,7 +2257,7 @@
 <h2 class="no_toc">
   
   
-    Looking for more to read? <a href="#what-this-means-practically" class="anchor-link"><i class="fas fa-link"></i></a>
+    Looking for more to read? <a href="#what-this-means-practically" class="anchor-link" aria-label="Link to Looking for more to read?"><i class="fas fa-link"></i></a>
   
   
 </h2>

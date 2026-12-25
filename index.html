@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="Andy Bromberg" />
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/og_default.png" />
 <meta property="og:type" content="website" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/og_default.png" />
 <meta property="twitter:title" content="Andy Bromberg" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -26,29 +26,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  
+  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -57,7 +91,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -66,9 +100,9 @@
         <div class="home">
 <!-- Category Filter -->
   <div class="category-filter-container">
+    <input type="checkbox" id="category-filter-toggle" class="category-filter-toggle-input">
     <input type="radio" id="filter-all" name="category-filter" value="all" checked>
-    <input type="radio" id="filter-best-of" name="category-filter" value="best-of"><input type="radio" id="filter-ai" name="category-filter" value="ai"><input type="radio" id="filter-health" name="category-filter" value="health"><input type="radio" id="filter-math-science" name="category-filter" value="math-science"><input type="radio" id="filter-startups" name="category-filter" value="startups"><input type="radio" id="filter-tinkering" name="category-filter" value="tinkering"><input type="radio" id="filter-ways-of-looking" name="category-filter" value="ways-of-looking"><div class="category-filter">
-      <input type="checkbox" id="category-filter-toggle" class="category-filter-toggle-input">
+    <input type="radio" id="filter-best-of" name="category-filter" value="best-of"><input type="radio" id="filter-tinkering" name="category-filter" value="tinkering"><input type="radio" id="filter-ways-of-looking" name="category-filter" value="ways-of-looking"><input type="radio" id="filter-health" name="category-filter" value="health"><input type="radio" id="filter-ai" name="category-filter" value="ai"><input type="radio" id="filter-math-science" name="category-filter" value="math-science"><input type="radio" id="filter-startups" name="category-filter" value="startups"><div class="category-filter">
       <div class="category-filter-header">
         <label for="category-filter-toggle" class="category-filter-toggle-label">
           <i class="fa-solid fa-filter"></i>
@@ -181,7 +215,7 @@
         </div>
       </div><hr class="home-article-divider"></li><li class="post-item post-item--series" data-categories="tinkering startups best-of">
       <div class="series-entry">
-        <input type="checkbox" id="series-toggle-congruence" class="series-entry-toggle">
+        <input type="checkbox" id="series-toggle-congruence" class="series-entry-toggle" aria-label="Show chapters for Congruence: a very personal app">
         <label for="series-toggle-congruence" class="series-entry-header">
           <div class="series-entry-left">
             <span class="series-entry-title semi-bold">Congruence: a very personal app</span>

@@ -13,6 +13,19 @@
 }
 
 /* Checked state styling for category filter labels */
+#filter-all:focus-visible ~ .category-filter label[for="filter-all"],
+#filter-ai:focus-visible ~ .category-filter label[for="filter-ai"],
+#filter-health:focus-visible ~ .category-filter label[for="filter-health"],
+#filter-math-science:focus-visible ~ .category-filter label[for="filter-math-science"],
+#filter-startups:focus-visible ~ .category-filter label[for="filter-startups"],
+#filter-tinkering:focus-visible ~ .category-filter label[for="filter-tinkering"],
+#filter-ways-of-looking:focus-visible ~ .category-filter label[for="filter-ways-of-looking"],
+#filter-best-of:focus-visible ~ .category-filter label[for="filter-best-of"],
+#filter-uncategorized:focus-visible ~ .category-filter label[for="filter-uncategorized"] {
+  outline: 2px solid #2a7ae2;
+  outline-offset: 2px;
+}
+
 #filter-all:checked ~ .category-filter label[for="filter-all"],
 #filter-ai:checked ~ .category-filter label[for="filter-ai"],
 #filter-health:checked ~ .category-filter label[for="filter-health"],

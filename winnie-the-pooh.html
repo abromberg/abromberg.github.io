@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2026-08-19-winnie-the-pooh.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-08-20T13:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2026-08-19-winnie-the-pooh.png" />
 <meta property="twitter:title" content="Winnie-the-Pooh, customized for my daughter" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,33 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" />
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   
-  <link rel="preload" as="video" href="/assets/images/winnie-the-pooh/fullturn-blurred.mp4" type="video/mp4">
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
   
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -62,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -88,16 +118,16 @@
 
 <p>Here’s the outside (with her name blurred, as throughout this post):</p>
 
-<video controls="" autoplay="" muted="" loop="" playsinline="" preload="auto" style="width:100%;max-width:900px;">
+<video controls="" data-autoplay="controls" muted="" loop="" playsinline="" preload="none" poster="/assets/images/winnie-the-pooh/fullturn-blurred-poster.jpg" style="aspect-ratio:1920/1080;width:100%;max-width:900px;">
 <source src="/assets/images/winnie-the-pooh/fullturn-blurred.mp4" type="video/mp4" />
 If the video doesn't play, <a href="/assets/images/winnie-the-pooh/fullturn-blurred.mp4">open it directly</a>.
 </video>
 
 <p>And representative pages:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/goodbye-blurred-800-2fc656cd9.webp 800w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1000-2fc656cd9.webp 1000w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1200-2fc656cd9.webp 1200w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1600-2fc656cd9.webp 1600w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-2000-2fc656cd9.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/goodbye-blurred-800-00c41bed7.jpg 800w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1000-00c41bed7.jpg 1000w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1200-00c41bed7.jpg 1200w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1600-00c41bed7.jpg 1600w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-2000-00c41bed7.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/winnie-the-pooh/goodbye-blurred-800-00c41bed7.jpg" width="5712" height="4284" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/goodbye-blurred-800-2fc656cd9.webp 800w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1000-2fc656cd9.webp 1000w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1200-2fc656cd9.webp 1200w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1600-2fc656cd9.webp 1600w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-2000-2fc656cd9.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/goodbye-blurred-800-00c41bed7.jpg 800w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1000-00c41bed7.jpg 1000w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1200-00c41bed7.jpg 1200w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-1600-00c41bed7.jpg 1600w, /assets/images/generated/winnie-the-pooh/goodbye-blurred-2000-00c41bed7.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/goodbye-blurred-800-00c41bed7.jpg" alt="A color illustration at the start of Chapter X shows the author’s daughter looking up at Pooh in a tree." width="5712" height="4284" /></picture>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/northpole-blurred-800-4daaaf811.webp 800w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1000-4daaaf811.webp 1000w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1200-4daaaf811.webp 1200w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1600-4daaaf811.webp 1600w, /assets/images/generated/winnie-the-pooh/northpole-blurred-2000-4daaaf811.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/northpole-blurred-800-0ee9e89c3.jpg 800w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1000-0ee9e89c3.jpg 1000w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1200-0ee9e89c3.jpg 1200w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1600-0ee9e89c3.jpg 1600w, /assets/images/generated/winnie-the-pooh/northpole-blurred-2000-0ee9e89c3.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/winnie-the-pooh/northpole-blurred-800-0ee9e89c3.jpg" width="5712" height="4284" /></picture><hr />
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/northpole-blurred-800-4daaaf811.webp 800w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1000-4daaaf811.webp 1000w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1200-4daaaf811.webp 1200w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1600-4daaaf811.webp 1600w, /assets/images/generated/winnie-the-pooh/northpole-blurred-2000-4daaaf811.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/northpole-blurred-800-0ee9e89c3.jpg 800w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1000-0ee9e89c3.jpg 1000w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1200-0ee9e89c3.jpg 1200w, /assets/images/generated/winnie-the-pooh/northpole-blurred-1600-0ee9e89c3.jpg 1600w, /assets/images/generated/winnie-the-pooh/northpole-blurred-2000-0ee9e89c3.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/northpole-blurred-800-0ee9e89c3.jpg" alt="The girl in a pink dress stands with Pooh and friends beside a sign reading “North Pole discovered by Pooh.”" width="5712" height="4284" /></picture><hr />
 
 <p>In showing this to a few people, I’ve been amused by the reactions. The first response is invariably them thinking I just got a bespoke cover with my daughter’s name for the classic book (pretty cool by itself!). But when they realize the degree of customization, they then ask where I bought it / what service I used to make it.</p>
 
@@ -111,7 +141,7 @@ If the video doesn't play, <a href="/assets/images/winnie-the-pooh/fullturn-blur
 
 <p>I’ve already been playing around with <em>[my daughter] in Wonderland</em> as a next edition, but if you have any other good public domain ideas, let me know…</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/cover-blurred-800-d1e8c8765.webp 800w, /assets/images/generated/winnie-the-pooh/cover-blurred-1000-d1e8c8765.webp 1000w, /assets/images/generated/winnie-the-pooh/cover-blurred-1200-d1e8c8765.webp 1200w, /assets/images/generated/winnie-the-pooh/cover-blurred-1600-d1e8c8765.webp 1600w, /assets/images/generated/winnie-the-pooh/cover-blurred-2000-d1e8c8765.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/cover-blurred-800-bcf0a3800.jpg 800w, /assets/images/generated/winnie-the-pooh/cover-blurred-1000-bcf0a3800.jpg 1000w, /assets/images/generated/winnie-the-pooh/cover-blurred-1200-bcf0a3800.jpg 1200w, /assets/images/generated/winnie-the-pooh/cover-blurred-1600-bcf0a3800.jpg 1600w, /assets/images/generated/winnie-the-pooh/cover-blurred-2000-bcf0a3800.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/winnie-the-pooh/cover-blurred-800-bcf0a3800.jpg" width="4032" height="3024" /></picture><hr />
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/cover-blurred-800-d1e8c8765.webp 800w, /assets/images/generated/winnie-the-pooh/cover-blurred-1000-d1e8c8765.webp 1000w, /assets/images/generated/winnie-the-pooh/cover-blurred-1200-d1e8c8765.webp 1200w, /assets/images/generated/winnie-the-pooh/cover-blurred-1600-d1e8c8765.webp 1600w, /assets/images/generated/winnie-the-pooh/cover-blurred-2000-d1e8c8765.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/cover-blurred-800-bcf0a3800.jpg 800w, /assets/images/generated/winnie-the-pooh/cover-blurred-1000-bcf0a3800.jpg 1000w, /assets/images/generated/winnie-the-pooh/cover-blurred-1200-bcf0a3800.jpg 1200w, /assets/images/generated/winnie-the-pooh/cover-blurred-1600-bcf0a3800.jpg 1600w, /assets/images/generated/winnie-the-pooh/cover-blurred-2000-bcf0a3800.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/cover-blurred-800-bcf0a3800.jpg" alt="A dark green hardcover with gold borders shows the girl and Pooh looking out over the trees." width="4032" height="3024" /></picture><hr />
 
 <p>At the highest level, the pipeline is built as a series of scripts that process various stages of the book creation process. That way I can make modifications at different points and resume the pipeline from there, or even “fork” off and try a different experiment. It’s also built to make it easier to later swap in another child instead of my daughter if I wanted to.</p>
 
@@ -131,7 +161,7 @@ If the video doesn't play, <a href="/assets/images/winnie-the-pooh/fullturn-blur
 
 <p>Here’s an example of the original illustration and a photograph of the final version in the book:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/sidebyside-800-f566bcf41.webp 800w, /assets/images/generated/winnie-the-pooh/sidebyside-1000-f566bcf41.webp 1000w, /assets/images/generated/winnie-the-pooh/sidebyside-1200-f566bcf41.webp 1200w, /assets/images/generated/winnie-the-pooh/sidebyside-1600-f566bcf41.webp 1600w, /assets/images/generated/winnie-the-pooh/sidebyside-1656-f566bcf41.webp 1656w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/sidebyside-800-a2c932de6.png 800w, /assets/images/generated/winnie-the-pooh/sidebyside-1000-a2c932de6.png 1000w, /assets/images/generated/winnie-the-pooh/sidebyside-1200-a2c932de6.png 1200w, /assets/images/generated/winnie-the-pooh/sidebyside-1600-a2c932de6.png 1600w, /assets/images/generated/winnie-the-pooh/sidebyside-1656-a2c932de6.png 1656w" type="image/png" /><img src="/assets/images/generated/winnie-the-pooh/sidebyside-800-a2c932de6.png" width="1656" height="1024" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/sidebyside-800-f566bcf41.webp 800w, /assets/images/generated/winnie-the-pooh/sidebyside-1000-f566bcf41.webp 1000w, /assets/images/generated/winnie-the-pooh/sidebyside-1200-f566bcf41.webp 1200w, /assets/images/generated/winnie-the-pooh/sidebyside-1600-f566bcf41.webp 1600w, /assets/images/generated/winnie-the-pooh/sidebyside-1656-f566bcf41.webp 1656w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/sidebyside-800-a2c932de6.png 800w, /assets/images/generated/winnie-the-pooh/sidebyside-1000-a2c932de6.png 1000w, /assets/images/generated/winnie-the-pooh/sidebyside-1200-a2c932de6.png 1200w, /assets/images/generated/winnie-the-pooh/sidebyside-1600-a2c932de6.png 1600w, /assets/images/generated/winnie-the-pooh/sidebyside-1656-a2c932de6.png 1656w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/sidebyside-800-a2c932de6.png" alt="The original ink drawing of Christopher Robin pulling Pooh downstairs sits beside the color version starring the author’s daughter." width="1656" height="1024" /></picture>
 
 <p>Finally, I needed to make the images blend into the page. The generated images typically had a subtly different assumed paper color as a background. The image models don’t seem to do well with transparency requirements. So I built out a deterministic page-tone stage that analyzed the artwork and separated “painted/inked” areas from the background, and then everything in the background is set to exactly the same cream color I use for the book layout. This way the images “float” on the page, just like the original line drawings.</p>
 
@@ -139,19 +169,19 @@ If the video doesn't play, <a href="/assets/images/winnie-the-pooh/fullturn-blur
 
 <p>I also changed all the front matter — the title page, dedication, introduction, colophon, and so on. I wrote my own copy for all of these.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/dedication-blurred-800-fc483254e.webp 800w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1000-fc483254e.webp 1000w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1200-fc483254e.webp 1200w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1600-fc483254e.webp 1600w, /assets/images/generated/winnie-the-pooh/dedication-blurred-2000-fc483254e.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/dedication-blurred-800-beeacbe3f.jpg 800w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1000-beeacbe3f.jpg 1000w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1200-beeacbe3f.jpg 1200w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1600-beeacbe3f.jpg 1600w, /assets/images/generated/winnie-the-pooh/dedication-blurred-2000-beeacbe3f.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/winnie-the-pooh/dedication-blurred-800-beeacbe3f.jpg" width="5712" height="4284" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/dedication-blurred-800-fc483254e.webp 800w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1000-fc483254e.webp 1000w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1200-fc483254e.webp 1200w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1600-fc483254e.webp 1600w, /assets/images/generated/winnie-the-pooh/dedication-blurred-2000-fc483254e.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/dedication-blurred-800-beeacbe3f.jpg 800w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1000-beeacbe3f.jpg 1000w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1200-beeacbe3f.jpg 1200w, /assets/images/generated/winnie-the-pooh/dedication-blurred-1600-beeacbe3f.jpg 1600w, /assets/images/generated/winnie-the-pooh/dedication-blurred-2000-beeacbe3f.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/dedication-blurred-800-beeacbe3f.jpg" alt="A custom dedication poem faces the book’s copyright page, with the recipient’s name blurred." width="5712" height="4284" /></picture>
 
 <p>Then the Markdown chapters are converted into Typst and combined with the final / toned illustrations, mostly exactly in line with the 1926 original’s layout (this took quite a bit of fiddling!). I also added some details — sunk chapter headings and stacked subtitles, drop caps to start the chapters, period-appropriate indentation, running heads, and some nice custom treatments for poems, songs, signs, and display text outside of the normal prose. (Crafting these details, along with the custom dedication poem and introduction, were some of the most fun parts.)</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/bang-blurred-800-72e144ea7.webp 800w, /assets/images/generated/winnie-the-pooh/bang-blurred-1000-72e144ea7.webp 1000w, /assets/images/generated/winnie-the-pooh/bang-blurred-1200-72e144ea7.webp 1200w, /assets/images/generated/winnie-the-pooh/bang-blurred-1600-72e144ea7.webp 1600w, /assets/images/generated/winnie-the-pooh/bang-blurred-2000-72e144ea7.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/bang-blurred-800-686d161cb.jpg 800w, /assets/images/generated/winnie-the-pooh/bang-blurred-1000-686d161cb.jpg 1000w, /assets/images/generated/winnie-the-pooh/bang-blurred-1200-686d161cb.jpg 1200w, /assets/images/generated/winnie-the-pooh/bang-blurred-1600-686d161cb.jpg 1600w, /assets/images/generated/winnie-the-pooh/bang-blurred-2000-686d161cb.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/winnie-the-pooh/bang-blurred-800-686d161cb.jpg" width="5712" height="4284" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/bang-blurred-800-72e144ea7.webp 800w, /assets/images/generated/winnie-the-pooh/bang-blurred-1000-72e144ea7.webp 1000w, /assets/images/generated/winnie-the-pooh/bang-blurred-1200-72e144ea7.webp 1200w, /assets/images/generated/winnie-the-pooh/bang-blurred-1600-72e144ea7.webp 1600w, /assets/images/generated/winnie-the-pooh/bang-blurred-2000-72e144ea7.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/bang-blurred-800-686d161cb.jpg 800w, /assets/images/generated/winnie-the-pooh/bang-blurred-1000-686d161cb.jpg 1000w, /assets/images/generated/winnie-the-pooh/bang-blurred-1200-686d161cb.jpg 1200w, /assets/images/generated/winnie-the-pooh/bang-blurred-1600-686d161cb.jpg 1600w, /assets/images/generated/winnie-the-pooh/bang-blurred-2000-686d161cb.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/bang-blurred-800-686d161cb.jpg" alt="The word “BANG” bursts across the bottom of the page in oversized type." width="5712" height="4284" /></picture>
 
 <p>Then I spent a bunch of time learning about the various requirements for printing the book well, and adjusted the Typst layout accordingly — binding margins, bleed, background color and page thickness considerations, and so on.</p>
 
 <p>After that, there’s a whole bunch of other things to be designed. The case itself, the dust jacket, masks for the gold foil on both of those (which I love), the spine, customized endpapers of the original Pooh map (featuring my daughter at her home instead of Christopher Robin), the built-in ribbon, head/tail bands, and — a nice final touch — sprayed edges on the sides of the book pages that show bees flying.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/endpaper-blurred-800-9749f715c.webp 800w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1000-9749f715c.webp 1000w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1200-9749f715c.webp 1200w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1600-9749f715c.webp 1600w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-2000-9749f715c.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/endpaper-blurred-800-7fb2c4161.jpg 800w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1000-7fb2c4161.jpg 1000w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1200-7fb2c4161.jpg 1200w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1600-7fb2c4161.jpg 1600w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-2000-7fb2c4161.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/winnie-the-pooh/endpaper-blurred-800-7fb2c4161.jpg" width="5712" height="4284" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/endpaper-blurred-800-9749f715c.webp 800w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1000-9749f715c.webp 1000w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1200-9749f715c.webp 1200w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1600-9749f715c.webp 1600w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-2000-9749f715c.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/endpaper-blurred-800-7fb2c4161.jpg 800w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1000-7fb2c4161.jpg 1000w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1200-7fb2c4161.jpg 1200w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-1600-7fb2c4161.jpg 1600w, /assets/images/generated/winnie-the-pooh/endpaper-blurred-2000-7fb2c4161.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/endpaper-blurred-800-7fb2c4161.jpg" alt="The illustrated endpaper map of the Hundred Acre Wood includes the girl beside her tree." width="5712" height="4284" /></picture>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/sprayededges-blurred-800-981db903b.webp 800w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1000-981db903b.webp 1000w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1200-981db903b.webp 1200w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1600-981db903b.webp 1600w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-2000-981db903b.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/sprayededges-blurred-800-68f45cc56.jpg 800w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1000-68f45cc56.jpg 1000w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1200-68f45cc56.jpg 1200w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1600-68f45cc56.jpg 1600w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-2000-68f45cc56.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/winnie-the-pooh/sprayededges-blurred-800-68f45cc56.jpg" width="4032" height="3024" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/sprayededges-blurred-800-981db903b.webp 800w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1000-981db903b.webp 1000w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1200-981db903b.webp 1200w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1600-981db903b.webp 1600w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-2000-981db903b.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/sprayededges-blurred-800-68f45cc56.jpg 800w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1000-68f45cc56.jpg 1000w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1200-68f45cc56.jpg 1200w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-1600-68f45cc56.jpg 1600w, /assets/images/generated/winnie-the-pooh/sprayededges-blurred-2000-68f45cc56.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/sprayededges-blurred-800-68f45cc56.jpg" alt="Tiny bees dot the gold-colored page edges of the closed book." width="4032" height="3024" /></picture>
 
 <p>Finally, it all gets converted to printer-ready files using the right file formats, color schemes (first time I’ve ever heard of “Coated FOGRA39”), embedded fonts, and so on. I have a lots of test scripts here to make sure everything passes all the quality requirements discovered along the way.</p>
 
@@ -169,7 +199,7 @@ If the video doesn't play, <a href="/assets/images/winnie-the-pooh/fullturn-blur
 
 <p>Like I said above — there’s no way I would have tackled this project without AI — it just would have taken way too much time. But I also found the most fun and interesting parts were where I was injecting my taste and crafting things myself (iterating on output styles, coming up with ideas for special formatting and surprises, writing, putting a twist on elements of the original). I’m very excited for more projects at this intersection.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/winnie-the-pooh/dustjacket-blurred-800-7d179e0e0.webp 800w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1000-7d179e0e0.webp 1000w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1200-7d179e0e0.webp 1200w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1600-7d179e0e0.webp 1600w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-2000-7d179e0e0.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/winnie-the-pooh/dustjacket-blurred-800-83f8f538f.jpg 800w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1000-83f8f538f.jpg 1000w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1200-83f8f538f.jpg 1200w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1600-83f8f538f.jpg 1600w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-2000-83f8f538f.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/winnie-the-pooh/dustjacket-blurred-800-83f8f538f.jpg" width="5712" height="4284" /></picture><hr class="end-of-article-divider" />
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/dustjacket-blurred-800-7d179e0e0.webp 800w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1000-7d179e0e0.webp 1000w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1200-7d179e0e0.webp 1200w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1600-7d179e0e0.webp 1600w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-2000-7d179e0e0.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/winnie-the-pooh/dustjacket-blurred-800-83f8f538f.jpg 800w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1000-83f8f538f.jpg 1000w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1200-83f8f538f.jpg 1200w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-1600-83f8f538f.jpg 1600w, /assets/images/generated/winnie-the-pooh/dustjacket-blurred-2000-83f8f538f.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/winnie-the-pooh/dustjacket-blurred-800-83f8f538f.jpg" alt="The cream dust jacket frames the girl and Pooh watching bees fly above the trees." width="5712" height="4284" /></picture><hr class="end-of-article-divider" />
 <h2 class="no_toc">
   
   
@@ -220,6 +250,65 @@ If the video doesn't play, <a href="/assets/images/winnie-the-pooh/fullturn-blur
 </article>
   
       </div>
-    </main></body>
+    </main><script>
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const videos = document.querySelectorAll('video[data-autoplay]');
+  const userPaused = new WeakSet();
+  const autoPaused = new WeakSet();
+
+  function pause(video) {
+    if (!video.paused) {
+      autoPaused.add(video);
+      video.pause();
+    }
+  }
+
+  const nearby = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (isIntersecting) {
+        video.preload = 'metadata';
+        nearby.unobserve(video);
+      }
+    }
+  }, { rootMargin: '300px 0px' });
+
+  const visible = new IntersectionObserver(entries => {
+    for (const { target: video, isIntersecting } of entries) {
+      if (!isIntersecting) {
+        pause(video);
+      } else if (!motion.matches && !userPaused.has(video)) {
+        video.play().catch(error => {
+          if (error.name !== 'AbortError') video.controls = true;
+        });
+      }
+    }
+  });
+
+  for (const video of videos) {
+    video.addEventListener('pause', () => {
+      if (!autoPaused.delete(video)) userPaused.add(video);
+    });
+    video.addEventListener('play', () => userPaused.delete(video));
+  }
+
+  function updateMotion() {
+    nearby.disconnect();
+    visible.disconnect();
+    for (const video of videos) {
+      video.controls = motion.matches || video.dataset.autoplay === 'controls';
+      if (motion.matches) pause(video);
+      else nearby.observe(video);
+      visible.observe(video);
+    }
+  }
+
+  updateMotion();
+  motion.addEventListener('change', updateMotion);
+})();
+</script>
+</body>
 
 </html>

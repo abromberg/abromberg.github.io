@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2026-04-04-picking-air-purifiers.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2026-04-04T13:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2026-04-04-picking-air-purifiers.png" />
 <meta property="twitter:title" content="How to pick the best air purifier, objectively" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -91,7 +125,7 @@
 <h2 id="the-basics-of-air-purification">
   
   
-    The basics of air purification <a href="#the-basics-of-air-purification" class="anchor-link"><i class="fas fa-link"></i></a>
+    The basics of air purification <a href="#the-basics-of-air-purification" class="anchor-link" aria-label="Link to The basics of air purification"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -125,7 +159,7 @@
 
 <p>And so, combined, the efficacy curve looks like a “U,” as in the diagram below (<a href="https://pubmed.ncbi.nlm.nih.gov/32662746/" class="external-link" target="_blank" rel="noopener noreferrer">Christopherson et al. (2020), <em>Otolaryngol Head Neck Surg.</em></a>). The purifier has the lowest filtration rate around 0.15-0.3 microns. This is referred to in the industry as the “Most Penetrating Particle Size,” or MPPS.</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/picking-air-purifiers/hepa-components-800-14c3bf9cc.webp 800w, /assets/images/generated/picking-air-purifiers/hepa-components-1000-14c3bf9cc.webp 1000w, /assets/images/generated/picking-air-purifiers/hepa-components-1200-14c3bf9cc.webp 1200w, /assets/images/generated/picking-air-purifiers/hepa-components-1600-14c3bf9cc.webp 1600w, /assets/images/generated/picking-air-purifiers/hepa-components-1888-14c3bf9cc.webp 1888w" type="image/webp" /><source srcset="/assets/images/generated/picking-air-purifiers/hepa-components-800-c74c212c4.png 800w, /assets/images/generated/picking-air-purifiers/hepa-components-1000-c74c212c4.png 1000w, /assets/images/generated/picking-air-purifiers/hepa-components-1200-c74c212c4.png 1200w, /assets/images/generated/picking-air-purifiers/hepa-components-1600-c74c212c4.png 1600w, /assets/images/generated/picking-air-purifiers/hepa-components-1888-c74c212c4.png 1888w" type="image/png" /><img src="/assets/images/generated/picking-air-purifiers/hepa-components-800-c74c212c4.png" width="1888" height="1062" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/picking-air-purifiers/hepa-components-800-14c3bf9cc.webp 800w, /assets/images/generated/picking-air-purifiers/hepa-components-1000-14c3bf9cc.webp 1000w, /assets/images/generated/picking-air-purifiers/hepa-components-1200-14c3bf9cc.webp 1200w, /assets/images/generated/picking-air-purifiers/hepa-components-1600-14c3bf9cc.webp 1600w, /assets/images/generated/picking-air-purifiers/hepa-components-1888-14c3bf9cc.webp 1888w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/picking-air-purifiers/hepa-components-800-c74c212c4.png 800w, /assets/images/generated/picking-air-purifiers/hepa-components-1000-c74c212c4.png 1000w, /assets/images/generated/picking-air-purifiers/hepa-components-1200-c74c212c4.png 1200w, /assets/images/generated/picking-air-purifiers/hepa-components-1600-c74c212c4.png 1600w, /assets/images/generated/picking-air-purifiers/hepa-components-1888-c74c212c4.png 1888w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/picking-air-purifiers/hepa-components-800-c74c212c4.png" alt="Combined HEPA filtration efficiency dips near 0.15 microns and rises for both smaller and larger particles." width="1888" height="1062" /></picture>
 
 <p>But how bad is <em>low efficacy</em> in this situation? It turns out that any HEPA filter (which is the filter standard all reputable air purifiers use) in the US must filter at least 99.97% of particles at 0.3 microns.</p>
 
@@ -146,13 +180,13 @@
 <div class="ap-viz">
   <div class="ap-controls">
     <div class="ap-control">
-      <span class="ap-label">Room size</span>
+      <label class="ap-label" for="ap-room">Room size</label>
       <input type="range" id="ap-room" min="100" max="800" value="250" step="25" />
       <span class="ap-val" id="ap-room-val">250</span>
       <span class="ap-unit">sq ft</span>
     </div>
     <div class="ap-control">
-      <span class="ap-label">Incoming pollution</span>
+      <label class="ap-label" for="ap-source">Incoming pollution</label>
       <select id="ap-source">
         <option value="0">None (sealed room)</option>
         <option value="7.5">Light (typical)</option>
@@ -478,7 +512,7 @@
 <h2 id="the-real-world-twist">
   
   
-    The real-world twist <a href="#the-real-world-twist" class="anchor-link"><i class="fas fa-link"></i></a>
+    The real-world twist <a href="#the-real-world-twist" class="anchor-link" aria-label="Link to The real-world twist"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -503,7 +537,7 @@
 
 <p>Unfortunately, CADR is typically not reported at the different fan speeds. Manufacturers only report full-speed CADR, and that is usually <em>very</em> loud.</p>
 
-<p>So we came up with a metric that we refer to as “Quiet CADR.” We’ve defined this as “Clean Air Delivery Rate at 41 decibels of volume or less.” We’ve found by talking to clients and evaluating their response to various units that 41 decibels<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">Note that we will use “decibels” and “dBA” interchangeably throughout this post. dBA specifically refers to sound intensity adjusted to match human ear sensitivity (as opposed to e.g. dBC, dBZ, or plain dB). But since we’re focused on humans here we’ll use the generic “decibels” to refer to dBA.</span> seems about right. It’s about the noise level of a library.</p>
+<p>So we came up with a metric that we refer to as “Quiet CADR.” We’ve defined this as “Clean Air Delivery Rate at 41 decibels of volume or less.” We’ve found by talking to clients and evaluating their response to various units that 41 decibels<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">Note that we will use “decibels” and “dBA” interchangeably throughout this post. dBA specifically refers to sound intensity adjusted to match human ear sensitivity (as opposed to e.g. dBC, dBZ, or plain dB). But since we’re focused on humans here we’ll use the generic “decibels” to refer to dBA.</span> seems about right. It’s about the noise level of a library.</p>
 
 <p>So here’s what we’ve done. It gets a little math-y, so feel free to <a href="#our-algorithm">skip ahead</a>.</p>
 
@@ -552,7 +586,7 @@
 <h2 id="our-algorithm">
   
   
-    Our algorithm <a href="#our-algorithm" class="anchor-link"><i class="fas fa-link"></i></a>
+    Our algorithm <a href="#our-algorithm" class="anchor-link" aria-label="Link to Our algorithm"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -570,7 +604,7 @@
 
 <p>It comes out with something like this:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/picking-air-purifiers/living-room-800-c85ee215b.webp 800w, /assets/images/generated/picking-air-purifiers/living-room-1000-c85ee215b.webp 1000w, /assets/images/generated/picking-air-purifiers/living-room-1200-c85ee215b.webp 1200w, /assets/images/generated/picking-air-purifiers/living-room-1600-c85ee215b.webp 1600w, /assets/images/generated/picking-air-purifiers/living-room-2000-c85ee215b.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/picking-air-purifiers/living-room-800-f67e3588f.png 800w, /assets/images/generated/picking-air-purifiers/living-room-1000-f67e3588f.png 1000w, /assets/images/generated/picking-air-purifiers/living-room-1200-f67e3588f.png 1200w, /assets/images/generated/picking-air-purifiers/living-room-1600-f67e3588f.png 1600w, /assets/images/generated/picking-air-purifiers/living-room-2000-f67e3588f.png 2000w" type="image/png" /><img src="/assets/images/generated/picking-air-purifiers/living-room-800-f67e3588f.png" width="2240" height="1260" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/picking-air-purifiers/living-room-800-c85ee215b.webp 800w, /assets/images/generated/picking-air-purifiers/living-room-1000-c85ee215b.webp 1000w, /assets/images/generated/picking-air-purifiers/living-room-1200-c85ee215b.webp 1200w, /assets/images/generated/picking-air-purifiers/living-room-1600-c85ee215b.webp 1600w, /assets/images/generated/picking-air-purifiers/living-room-2000-c85ee215b.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/picking-air-purifiers/living-room-800-f67e3588f.png 800w, /assets/images/generated/picking-air-purifiers/living-room-1000-f67e3588f.png 1000w, /assets/images/generated/picking-air-purifiers/living-room-1200-f67e3588f.png 1200w, /assets/images/generated/picking-air-purifiers/living-room-1600-f67e3588f.png 1600w, /assets/images/generated/picking-air-purifiers/living-room-2000-f67e3588f.png 2000w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/picking-air-purifiers/living-room-800-f67e3588f.png" alt="For a 200-square-foot room, the tool names the $300 Blueair Blue Signature Medium best value and the $820 Coway Airmega ProX the upgrade." width="2240" height="1260" /></picture>
 
 <p>The upgrade pick is an option for <em>really</em> clean air (without going overboard). Also, bigger units with higher throughput can usually get <em>even</em> quieter for the necessary performance since they are effectively oversized for the room.</p>
 
@@ -584,7 +618,7 @@
 
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>L</mi><mtext>source</mtext></msub><mo>=</mo><mn>10</mn><mtext>&#x2009;</mtext><msub><mrow><mi>log</mi><mo>&#x2061;</mo></mrow><mn>10</mn></msub><mtext>&#x2009;&#x2063;</mtext><mrow><mo fence="true">(</mo><mfrac><mi>I</mi><msub><mi>I</mi><mn>0</mn></msub></mfrac><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">L_{\text{source}} = 10\,\log_{10}\!\left(\frac{I}{I_0}\right)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">source</span></span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">10</span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:-0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span></span></span></span></span>
 
-<p>If we’re assuming two equal sources together<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" /><span class="sidenote">This is a simplification. In practice, sound waves from two sources at different positions in a room interact in complex ways — they can constructively or destructively interfere depending on frequency and listener position, and reflections off walls add further complexity. But for a rough noise budget, simply adding the intensities is a reasonable and slightly conservative approximation.</span>, that means they produce <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2I</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span> intensity, and so:</p>
+<p>If we’re assuming two equal sources together<label for="sn-2" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-2" class="margin-toggle" aria-label="Sidenote 2" /><span class="sidenote">This is a simplification. In practice, sound waves from two sources at different positions in a room interact in complex ways — they can constructively or destructively interfere depending on frequency and listener position, and reflections off walls add further complexity. But for a rough noise budget, simply adding the intensities is a reasonable and slightly conservative approximation.</span>, that means they produce <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">2I</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span> intensity, and so:</p>
 
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>L</mi><mtext>double</mtext></msub><mo>=</mo><mn>10</mn><mtext>&#x2009;</mtext><msub><mrow><mi>log</mi><mo>&#x2061;</mo></mrow><mn>10</mn></msub><mtext>&#x2009;&#x2063;</mtext><mrow><mo fence="true">(</mo><mfrac><mrow><mn>2</mn><mi>I</mi></mrow><msub><mi>I</mi><mn>0</mn></msub></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mn>10</mn><mtext>&#x2009;</mtext><msub><mrow><mi>log</mi><mo>&#x2061;</mo></mrow><mn>10</mn></msub><mn>2</mn><mo>+</mo><mn>10</mn><mtext>&#x2009;</mtext><msub><mrow><mi>log</mi><mo>&#x2061;</mo></mrow><mn>10</mn></msub><mtext>&#x2009;&#x2063;</mtext><mrow><mo fence="true">(</mo><mfrac><mi>I</mi><msub><mi>I</mi><mn>0</mn></msub></mfrac><mo fence="true">)</mo></mrow><mo>&#x2248;</mo><mn>3.01</mn><mo>+</mo><msub><mi>L</mi><mtext>source</mtext></msub></mrow><annotation encoding="application/x-tex">L_{\text{double}} = 10\,\log_{10}\!\left(\frac{2I}{I_0}\right) = 10\,\log_{10} 2 + 10\,\log_{10}\!\left(\frac{I}{I_0}\right) \approx 3.01 + L_{\text{source}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">double</span></span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">10</span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:-0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.9386em;vertical-align:-0.2441em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">10</span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop"><span class="mop">lo<span style="margin-right:0.01389em;">g</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.207em;"><span style="top:-2.4559em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">10</span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.2441em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:-0.1667em;"></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">I</span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.836em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&#x2248;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">3.01</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">source</span></span></span></span></span></span><span class="vlist-s">&#x200b;</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>
 
@@ -594,7 +628,7 @@
 <h2 id="the-voc-problem">
   
   
-    The VOC problem <a href="#the-voc-problem" class="anchor-link"><i class="fas fa-link"></i></a>
+    The VOC problem <a href="#the-voc-problem" class="anchor-link" aria-label="Link to The VOC problem"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -618,7 +652,7 @@
 <h2 id="so-what-do-we-recommend">
   
   
-    So… what do we recommend? <a href="#so-what-do-we-recommend" class="anchor-link"><i class="fas fa-link"></i></a>
+    So… what do we recommend? <a href="#so-what-do-we-recommend" class="anchor-link" aria-label="Link to So… what do we recommend?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -634,7 +668,7 @@
 <h2 class="no_toc">
   
   
-    Looking for more to read? <a href="#so-what-do-we-recommend" class="anchor-link"><i class="fas fa-link"></i></a>
+    Looking for more to read? <a href="#so-what-do-we-recommend" class="anchor-link" aria-label="Link to Looking for more to read?"><i class="fas fa-link"></i></a>
   
   
 </h2>

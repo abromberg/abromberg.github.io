@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://andybromberg.com/assets/images/og/2025-03-28-all-light.png" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2025-03-28T18:00:00+00:00" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta property="twitter:image" content="https://andybromberg.com/assets/images/og/2025-03-28-all-light.png" />
 <meta property="twitter:title" content="All light is not created equal" />
 <meta name="twitter:site" content="@andy_bromberg" />
@@ -27,29 +27,63 @@
 <!-- End Jekyll SEO tag -->
 
 
-  <link rel="stylesheet" href="/assets/main.css?v=1797440763">
-  <link rel="stylesheet" href="/assets/css/generated-category-filters.css?v=1797440763">
-  <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Andy Bromberg"/><link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH"></script>
+  <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="preload" href="/assets/fonts/andada-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+  
+  <link rel="stylesheet" href="/assets/main.css?v=1798225577">
+  <link type="application/atom+xml" rel="alternate" href="https://andybromberg.com/feed.xml" title="Andy Bromberg" /><!-- Google tag (gtag.js), loaded once the page itself has finished loading -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JCTL6LCYXH');
-</script><svg width="0" height="0" style="position: absolute;">
-    <defs>
-      <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
-        <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
-      </clipPath>
-    </defs>
-  </svg>
+
+  (function () {
+    function load() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JCTL6LCYXH';
+      document.head.appendChild(s);
+    }
+    function afterLoad() {
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', load);
+    }
+    // A prerendered page counts as a view only if the reader opens it.
+    if (document.prerendering) document.addEventListener('prerenderingchange', afterLoad, { once: true });
+    else afterLoad();
+  })();
+</script>
+<script type="speculationrules">
+{
+  "prerender": [{
+    "where": {
+      "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": ["/assets/*", "/*.xml", "/newsletter"] } },
+        { "not": { "selector_matches": "[target=_blank], [rel~=nofollow], [download]" } }
+      ]
+    },
+    "eagerness": "moderate"
+  }]
+}
+</script>
+
 
 </head>
-<body><header class="" role="banner">
+<body>
+
+    <svg width="0" height="0" style="position: absolute;">
+      <defs>
+        <clipPath id="highlighter-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.02 0.1 Q0.02 0.02, 0.08 0.02 L0.92 0.01 Q0.99 0.01, 0.99 0.08 L0.98 0.92 Q0.98 0.99, 0.92 0.99 L0.08 0.98 Q0.01 0.98, 0.01 0.92 Z" />
+        </clipPath>
+      </defs>
+    </svg><header class="" role="banner">
 
   <div class="wrapper"><a class="site-title extra-bold" href="/">andy bromberg</a><nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Navigation menu" />
         <label for="nav-trigger">
           <span class="menu-icon">
             <svg viewBox="0 0 18 15" width="18px" height="15px">
@@ -58,7 +92,7 @@
           </span>
         </label>
 
-        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml"><i class="fa-solid fa-square-rss"></i></a>
+        <div class="trigger"><a class="page-link" href="/about">about</a><a class="page-link" href="/recommendations">recommendations</a><a class="page-link external-link" href="/newsletter">newsletter</a><a class="page-link rss-link" href="/feed.xml" aria-label="RSS feed"><i class="fa-solid fa-square-rss" aria-hidden="true"></i></a>
         </div>
       </nav></div>
 </header>
@@ -80,13 +114,13 @@
 
 <p>If you’ve even been under a sickly-feeling fluorescent light in a hospital or office or school, you know what I’m talking about. The bluish-greenish-white tint, the subtle flickering, the buzzing…</p>
 
-<picture loading="lazy" class="vignette-image"><source srcset="/assets/images/generated/all-light/fluorescent-classroom-800-c286af8d1.webp 800w, /assets/images/generated/all-light/fluorescent-classroom-846-c286af8d1.webp 846w" type="image/webp" /><source srcset="/assets/images/generated/all-light/fluorescent-classroom-800-f4f327be1.png 800w, /assets/images/generated/all-light/fluorescent-classroom-846-f4f327be1.png 846w" type="image/png" /><img src="/assets/images/generated/all-light/fluorescent-classroom-800-f4f327be1.png" width="846" height="224" /></picture>
+<picture class="vignette-image"><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/fluorescent-classroom-800-c286af8d1.webp 800w, /assets/images/generated/all-light/fluorescent-classroom-846-c286af8d1.webp 846w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/fluorescent-classroom-800-f4f327be1.png 800w, /assets/images/generated/all-light/fluorescent-classroom-846-f4f327be1.png 846w" type="image/png" /><img fetchpriority="high" decoding="async" src="/assets/images/generated/all-light/fluorescent-classroom-800-f4f327be1.png" alt="Rows of fluorescent tubes cast a greenish light over a classroom." width="846" height="224" /></picture>
 
 <p>When you’re in that environment, faces look tired and flat and discolored. Objects in your peripheral vision <span class="vibrate">vibrate slightly</span>. Everything looks a little off.</p>
 
 <p>But when you’re out on the beach on a gorgeous day, it’s the opposite. Everyone looks vibrant. There’s a feeling of visual evenness and smoothness and clarity.</p>
 
-<picture loading="lazy" class="vignette-image"><source srcset="/assets/images/generated/all-light/sun-beach-800-55d470f8f.webp 800w, /assets/images/generated/all-light/sun-beach-847-55d470f8f.webp 847w" type="image/webp" /><source srcset="/assets/images/generated/all-light/sun-beach-800-dde7732ae.png 800w, /assets/images/generated/all-light/sun-beach-847-dde7732ae.png 847w" type="image/png" /><img src="/assets/images/generated/all-light/sun-beach-800-dde7732ae.png" width="847" height="300" /></picture>
+<picture class="vignette-image"><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/sun-beach-800-55d470f8f.webp 800w, /assets/images/generated/all-light/sun-beach-847-55d470f8f.webp 847w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/sun-beach-800-dde7732ae.png 800w, /assets/images/generated/all-light/sun-beach-847-dde7732ae.png 847w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/all-light/sun-beach-800-dde7732ae.png" alt="Sunlight brings out the deep blues and greens of a tropical beach." width="847" height="300" /></picture>
 
 <p>Why is this?</p>
 
@@ -102,20 +136,20 @@
 <h2 id="light-spectra">
   
   
-    Light spectra <a href="#light-spectra" class="anchor-link"><i class="fas fa-link"></i></a>
+    Light spectra <a href="#light-spectra" class="anchor-link" aria-label="Link to Light spectra"><i class="fas fa-link"></i></a>
   
   
 </h2>
     
 
-<p>Our eyes are capable of visually seeing the entire rainbow spectrum — from violet to indigo to blue, green, yellow, orange, and red. Anything outside the bounds isn’t perceived by our visual system (but certainly still has an effect on us!)<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" /><span class="sidenote">I covered what is beyond the edges of this spectrum in my post on <a href="/rational-guide-to-emfs">EMF science</a>.</span>.</p>
+<p>Our eyes are capable of visually seeing the entire rainbow spectrum — from violet to indigo to blue, green, yellow, orange, and red. Anything outside the bounds isn’t perceived by our visual system (but certainly still has an effect on us!)<label for="sn-1" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-1" class="margin-toggle" aria-label="Sidenote 1" /><span class="sidenote">I covered what is beyond the edges of this spectrum in my post on <a href="/rational-guide-to-emfs">EMF science</a>.</span>.</p>
 
 <p>To describe a light’s overall color and visual perception, you can plot a spectrum diagram that shows the intensity of each color of light. The colors are described by wavelengths (from very violet 380 nm to very red 780 nm). For example, here’s a spectrum diagram for a pure-blue light:</p>
 
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-3" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -128,12 +162,12 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-3">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
-    <path fill="url(#spectrum)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area)" d="
+    <path fill="url(#spectrum-3)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area-3)" d="
         M 80,340
         
           
@@ -2045,7 +2079,7 @@
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-4" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -2058,12 +2092,12 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-4">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
-    <path fill="url(#spectrum)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area)" d="
+    <path fill="url(#spectrum-4)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area-4)" d="
         M 80,340
         
           
@@ -3975,7 +4009,7 @@
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-5" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -3988,12 +4022,12 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-5">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
-    <path fill="url(#spectrum)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area)" d="
+    <path fill="url(#spectrum-5)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area-5)" d="
         M 80,340
         
           
@@ -5907,7 +5941,7 @@
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-6" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -5920,12 +5954,12 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-6">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
-    <path fill="url(#spectrum)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area)" d="
+    <path fill="url(#spectrum-6)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area-6)" d="
         M 80,340
         
           
@@ -7471,7 +7505,7 @@
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-7" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -7484,14 +7518,14 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-7">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
 
     
-    <path class="melanopic-curve" fill="none" stroke="#2E5A88" stroke-width="2" stroke-dasharray="5,5" clip-path="url(#chart-area)" d="
+    <path class="melanopic-curve" fill="none" stroke="#2E5A88" stroke-width="2" stroke-dasharray="5,5" clip-path="url(#chart-area-7)" d="
         
         
           
@@ -7762,7 +7796,7 @@
     
 
     
-    <path class="photopic-curve" fill="none" stroke="#4CAF50" stroke-width="2" stroke-dasharray="3,3" clip-path="url(#chart-area)" d="
+    <path class="photopic-curve" fill="none" stroke="#4CAF50" stroke-width="2" stroke-dasharray="3,3" clip-path="url(#chart-area-7)" d="
         
         
           
@@ -8260,7 +8294,7 @@
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-8" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -8273,12 +8307,12 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-8">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
-    <path fill="url(#spectrum)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area)" d="
+    <path fill="url(#spectrum-8)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area-8)" d="
         M 80,340
         
           
@@ -10192,7 +10226,7 @@
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-9" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -10205,12 +10239,12 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-9">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
-    <path fill="url(#spectrum)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area)" d="
+    <path fill="url(#spectrum-9)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area-9)" d="
         M 80,340
         
           
@@ -10705,7 +10739,7 @@
     
 
     
-    <path class="melanopic-curve" fill="none" stroke="#2E5A88" stroke-width="2" stroke-dasharray="5,5" clip-path="url(#chart-area)" d="
+    <path class="melanopic-curve" fill="none" stroke="#2E5A88" stroke-width="2" stroke-dasharray="5,5" clip-path="url(#chart-area-9)" d="
         
         
           
@@ -12404,7 +12438,7 @@
 <h3 id="why-blue-leds">
   
   
-    Why blue LEDs? <a href="#why-blue-leds" class="anchor-link"><i class="fas fa-link"></i></a>
+    Why blue LEDs? <a href="#why-blue-leds" class="anchor-link" aria-label="Link to Why blue LEDs?"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -12414,13 +12448,13 @@
 
 <p>LEDs — or light-emitting diodes — are tiny little devices (technically semiconductors) that, as the name suggests, emit light when current is passed through them. This is what a couple types of LEDs look like:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/all-light/led-chip-800-301ac1769.webp 800w, /assets/images/generated/all-light/led-chip-1000-301ac1769.webp 1000w, /assets/images/generated/all-light/led-chip-1200-301ac1769.webp 1200w, /assets/images/generated/all-light/led-chip-1288-301ac1769.webp 1288w" type="image/webp" /><source srcset="/assets/images/generated/all-light/led-chip-800-2d9df1b43.png 800w, /assets/images/generated/all-light/led-chip-1000-2d9df1b43.png 1000w, /assets/images/generated/all-light/led-chip-1200-2d9df1b43.png 1200w, /assets/images/generated/all-light/led-chip-1288-2d9df1b43.png 1288w" type="image/png" /><img src="/assets/images/generated/all-light/led-chip-800-2d9df1b43.png" width="1288" height="652" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/led-chip-800-301ac1769.webp 800w, /assets/images/generated/all-light/led-chip-1000-301ac1769.webp 1000w, /assets/images/generated/all-light/led-chip-1200-301ac1769.webp 1200w, /assets/images/generated/all-light/led-chip-1288-301ac1769.webp 1288w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/led-chip-800-2d9df1b43.png 800w, /assets/images/generated/all-light/led-chip-1000-2d9df1b43.png 1000w, /assets/images/generated/all-light/led-chip-1200-2d9df1b43.png 1200w, /assets/images/generated/all-light/led-chip-1288-2d9df1b43.png 1288w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/all-light/led-chip-800-2d9df1b43.png" alt="Two square LED chips with circular yellow and orange emitting surfaces." width="1288" height="652" /></picture>
 
 <p>The LED bulbs in your house are actually just mostly-empty chambers with a bunch of these diodes inside of them. When LED bulbs were invented, we decided to make them mostly look like traditional bulbs in order to maintain backwards-compatibility with existing fixtures and designs, even though the shape isn’t necessary. Here’s a couple photos of an LED bulb I broke apart:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/all-light/led-inside-1-800-52a25575c.webp 800w, /assets/images/generated/all-light/led-inside-1-1000-52a25575c.webp 1000w, /assets/images/generated/all-light/led-inside-1-1200-52a25575c.webp 1200w, /assets/images/generated/all-light/led-inside-1-1600-52a25575c.webp 1600w, /assets/images/generated/all-light/led-inside-1-2000-52a25575c.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/all-light/led-inside-1-800-f2cf5bf07.jpg 800w, /assets/images/generated/all-light/led-inside-1-1000-f2cf5bf07.jpg 1000w, /assets/images/generated/all-light/led-inside-1-1200-f2cf5bf07.jpg 1200w, /assets/images/generated/all-light/led-inside-1-1600-f2cf5bf07.jpg 1600w, /assets/images/generated/all-light/led-inside-1-2000-f2cf5bf07.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/all-light/led-inside-1-800-f2cf5bf07.jpg" width="2977" height="2172" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/led-inside-1-800-52a25575c.webp 800w, /assets/images/generated/all-light/led-inside-1-1000-52a25575c.webp 1000w, /assets/images/generated/all-light/led-inside-1-1200-52a25575c.webp 1200w, /assets/images/generated/all-light/led-inside-1-1600-52a25575c.webp 1600w, /assets/images/generated/all-light/led-inside-1-2000-52a25575c.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/led-inside-1-800-f2cf5bf07.jpg 800w, /assets/images/generated/all-light/led-inside-1-1000-f2cf5bf07.jpg 1000w, /assets/images/generated/all-light/led-inside-1-1200-f2cf5bf07.jpg 1200w, /assets/images/generated/all-light/led-inside-1-1600-f2cf5bf07.jpg 1600w, /assets/images/generated/all-light/led-inside-1-2000-f2cf5bf07.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/all-light/led-inside-1-800-f2cf5bf07.jpg" alt="Removing the bulb’s diffuser reveals a ring of small LEDs around the driver electronics." width="2977" height="2172" /></picture>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/all-light/led-inside-2-800-7353dfc90.webp 800w, /assets/images/generated/all-light/led-inside-2-1000-7353dfc90.webp 1000w, /assets/images/generated/all-light/led-inside-2-1200-7353dfc90.webp 1200w, /assets/images/generated/all-light/led-inside-2-1600-7353dfc90.webp 1600w, /assets/images/generated/all-light/led-inside-2-2000-7353dfc90.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/all-light/led-inside-2-800-219b4e12c.jpg 800w, /assets/images/generated/all-light/led-inside-2-1000-219b4e12c.jpg 1000w, /assets/images/generated/all-light/led-inside-2-1200-219b4e12c.jpg 1200w, /assets/images/generated/all-light/led-inside-2-1600-219b4e12c.jpg 1600w, /assets/images/generated/all-light/led-inside-2-2000-219b4e12c.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/all-light/led-inside-2-800-219b4e12c.jpg" width="2701" height="2233" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/led-inside-2-800-7353dfc90.webp 800w, /assets/images/generated/all-light/led-inside-2-1000-7353dfc90.webp 1000w, /assets/images/generated/all-light/led-inside-2-1200-7353dfc90.webp 1200w, /assets/images/generated/all-light/led-inside-2-1600-7353dfc90.webp 1600w, /assets/images/generated/all-light/led-inside-2-2000-7353dfc90.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/led-inside-2-800-219b4e12c.jpg 800w, /assets/images/generated/all-light/led-inside-2-1000-219b4e12c.jpg 1000w, /assets/images/generated/all-light/led-inside-2-1200-219b4e12c.jpg 1200w, /assets/images/generated/all-light/led-inside-2-1600-219b4e12c.jpg 1600w, /assets/images/generated/all-light/led-inside-2-2000-219b4e12c.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/all-light/led-inside-2-800-219b4e12c.jpg" alt="Lifting the LED board exposes wires running down the hollow bulb housing." width="2701" height="2233" /></picture>
 
 <p>The light-emitting diodes are the tiny little squares on there. They emit all the light.</p>
 
@@ -12429,7 +12463,7 @@
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-10" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -12442,12 +12476,12 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-10">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
-    <path fill="url(#spectrum)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area)" d="
+    <path fill="url(#spectrum-10)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area-10)" d="
         M 80,340
         
           
@@ -14379,7 +14413,7 @@
 <div class="spectrum-chart-container">
   <svg class="spectrum-chart" width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
     <defs>
-        <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="spectrum-11" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" style="stop-color:rgb(97,0,255);stop-opacity:1" />
             <stop offset="15%" style="stop-color:rgb(0,0,255);stop-opacity:1" />
             <stop offset="25%" style="stop-color:rgb(0,255,255);stop-opacity:1" />
@@ -14392,12 +14426,12 @@
         </linearGradient>    
     </defs>
 
-    <clipPath id="chart-area">
+    <clipPath id="chart-area-11">
       <rect x="80" y="60" width="640" height="280" />
     </clipPath>
 
     
-    <path fill="url(#spectrum)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area)" d="
+    <path fill="url(#spectrum-11)" fill-opacity="0.7" stroke="none" clip-path="url(#chart-area-11)" d="
         M 80,340
         
           
@@ -14892,7 +14926,7 @@
     
 
     
-    <path class="melanopic-curve" fill="none" stroke="#2E5A88" stroke-width="2" stroke-dasharray="5,5" clip-path="url(#chart-area)" d="
+    <path class="melanopic-curve" fill="none" stroke="#2E5A88" stroke-width="2" stroke-dasharray="5,5" clip-path="url(#chart-area-11)" d="
         
         
           
@@ -16597,7 +16631,7 @@
 <h2 id="and-then-theres-flicker">
   
   
-    And then there’s flicker <a href="#and-then-theres-flicker" class="anchor-link"><i class="fas fa-link"></i></a>
+    And then there’s flicker <a href="#and-then-theres-flicker" class="anchor-link" aria-label="Link to And then there’s flicker"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -16625,7 +16659,7 @@
 
 <p>But LEDs function differently. The diode itself requires DC power to run, not AC power. And to solve this, LED bulbs have a circuit board and some electrical components inside the bulb — a “power supply.” Here’s a photo:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/all-light/led-inside-3-800-0c5532167.webp 800w, /assets/images/generated/all-light/led-inside-3-1000-0c5532167.webp 1000w, /assets/images/generated/all-light/led-inside-3-1200-0c5532167.webp 1200w, /assets/images/generated/all-light/led-inside-3-1600-0c5532167.webp 1600w, /assets/images/generated/all-light/led-inside-3-2000-0c5532167.webp 2000w" type="image/webp" /><source srcset="/assets/images/generated/all-light/led-inside-3-800-7d914a8d9.jpg 800w, /assets/images/generated/all-light/led-inside-3-1000-7d914a8d9.jpg 1000w, /assets/images/generated/all-light/led-inside-3-1200-7d914a8d9.jpg 1200w, /assets/images/generated/all-light/led-inside-3-1600-7d914a8d9.jpg 1600w, /assets/images/generated/all-light/led-inside-3-2000-7d914a8d9.jpg 2000w" type="image/jpeg" /><img src="/assets/images/generated/all-light/led-inside-3-800-7d914a8d9.jpg" width="2937" height="1278" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/led-inside-3-800-0c5532167.webp 800w, /assets/images/generated/all-light/led-inside-3-1000-0c5532167.webp 1000w, /assets/images/generated/all-light/led-inside-3-1200-0c5532167.webp 1200w, /assets/images/generated/all-light/led-inside-3-1600-0c5532167.webp 1600w, /assets/images/generated/all-light/led-inside-3-2000-0c5532167.webp 2000w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/led-inside-3-800-7d914a8d9.jpg 800w, /assets/images/generated/all-light/led-inside-3-1000-7d914a8d9.jpg 1000w, /assets/images/generated/all-light/led-inside-3-1200-7d914a8d9.jpg 1200w, /assets/images/generated/all-light/led-inside-3-1600-7d914a8d9.jpg 1600w, /assets/images/generated/all-light/led-inside-3-2000-7d914a8d9.jpg 2000w" type="image/jpeg" /><img loading="lazy" decoding="async" src="/assets/images/generated/all-light/led-inside-3-800-7d914a8d9.jpg" alt="With the screw base removed, the power supply is visible inside the bulb’s narrow neck." width="2937" height="1278" /></picture>
 
 <p>These electronics convert the AC power from the electrical grid into DC power for the LED. In <em>theory</em> this can be done very effectively.</p>
 
@@ -16643,7 +16677,7 @@
 <h2 id="so-what-should-i-do">
   
   
-    So what should I do? <a href="#so-what-should-i-do" class="anchor-link"><i class="fas fa-link"></i></a>
+    So what should I do? <a href="#so-what-should-i-do" class="anchor-link" aria-label="Link to So what should I do?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -16665,7 +16699,7 @@
 <h3 id="in-defense-of-incandescents">
   
   
-    In defense of incandescents <a href="#in-defense-of-incandescents" class="anchor-link"><i class="fas fa-link"></i></a>
+    In defense of incandescents <a href="#in-defense-of-incandescents" class="anchor-link" aria-label="Link to In defense of incandescents"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -16682,7 +16716,7 @@
 <h4 id="the-phoebus-cartel">
   
   
-    The Phoebus Cartel <a href="#the-phoebus-cartel" class="anchor-link"><i class="fas fa-link"></i></a>
+    The Phoebus Cartel <a href="#the-phoebus-cartel" class="anchor-link" aria-label="Link to The Phoebus Cartel"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -16694,13 +16728,13 @@
 
 <p>They even inspected each others’ bulbs and were fined when they made ones that lasted longer than 1,000 hours.</p>
 
-<picture loading="lazy" class="vignette-image"><source srcset="/assets/images/generated/all-light/phoebus-800-550b34866.webp 800w, /assets/images/generated/all-light/phoebus-1000-550b34866.webp 1000w, /assets/images/generated/all-light/phoebus-1200-550b34866.webp 1200w, /assets/images/generated/all-light/phoebus-1536-550b34866.webp 1536w" type="image/webp" /><source srcset="/assets/images/generated/all-light/phoebus-800-ab076301d.png 800w, /assets/images/generated/all-light/phoebus-1000-ab076301d.png 1000w, /assets/images/generated/all-light/phoebus-1200-ab076301d.png 1200w, /assets/images/generated/all-light/phoebus-1536-ab076301d.png 1536w" type="image/png" /><img src="/assets/images/generated/all-light/phoebus-800-ab076301d.png" width="1536" height="816" /></picture>
+<picture class="vignette-image"><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/phoebus-800-550b34866.webp 800w, /assets/images/generated/all-light/phoebus-1000-550b34866.webp 1000w, /assets/images/generated/all-light/phoebus-1200-550b34866.webp 1200w, /assets/images/generated/all-light/phoebus-1536-550b34866.webp 1536w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/all-light/phoebus-800-ab076301d.png 800w, /assets/images/generated/all-light/phoebus-1000-ab076301d.png 1000w, /assets/images/generated/all-light/phoebus-1200-ab076301d.png 1200w, /assets/images/generated/all-light/phoebus-1536-ab076301d.png 1536w" type="image/png" /><img loading="lazy" decoding="async" alt="" src="/assets/images/generated/all-light/phoebus-800-ab076301d.png" width="1536" height="816" /></picture>
 
 <p>The Phoebus Cartel is <em>long</em> gone, but its spectre and narrative remains. Today there exist long-life incandescent bulbs, but in most people’s minds, incandescents die near-immediately.</p>
 <h4 id="dimming">
   
   
-    Dimming <a href="#dimming" class="anchor-link"><i class="fas fa-link"></i></a>
+    Dimming <a href="#dimming" class="anchor-link" aria-label="Link to Dimming"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -16718,7 +16752,7 @@
 <h4 id="leds-do-die">
   
   
-    LEDs do die <a href="#leds-do-die" class="anchor-link"><i class="fas fa-link"></i></a>
+    LEDs do die <a href="#leds-do-die" class="anchor-link" aria-label="Link to LEDs do die"><i class="fas fa-link"></i></a>
   
   
 </h4>
@@ -16738,7 +16772,7 @@
 <h3 id="other-characteristics">
   
   
-    Other characteristics <a href="#other-characteristics" class="anchor-link"><i class="fas fa-link"></i></a>
+    Other characteristics <a href="#other-characteristics" class="anchor-link" aria-label="Link to Other characteristics"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -16752,7 +16786,7 @@
 
 <p>Here’s a diagram from <a href="https://map.simonsarris.com/p/designing-a-new-old-home-light" class="external-link" target="_blank" rel="noopener noreferrer">Simon Sarris</a>:</p>
 
-<picture loading="lazy"><source srcset="/assets/images/generated/illegal-light/sarris_spectrum-800-c6a04803e.webp 800w, /assets/images/generated/illegal-light/sarris_spectrum-991-c6a04803e.webp 991w" type="image/webp" /><source srcset="/assets/images/generated/illegal-light/sarris_spectrum-800-91e0e9a7b.png 800w, /assets/images/generated/illegal-light/sarris_spectrum-991-91e0e9a7b.png 991w" type="image/png" /><img src="/assets/images/generated/illegal-light/sarris_spectrum-800-91e0e9a7b.png" width="991" height="229" /></picture>
+<picture><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/illegal-light/sarris_spectrum-800-c6a04803e.webp 800w, /assets/images/generated/illegal-light/sarris_spectrum-991-c6a04803e.webp 991w" type="image/webp" /><source sizes="(max-width: 820px) calc(100vw - 60px), 760px" srcset="/assets/images/generated/illegal-light/sarris_spectrum-800-91e0e9a7b.png 800w, /assets/images/generated/illegal-light/sarris_spectrum-991-91e0e9a7b.png 991w" type="image/png" /><img loading="lazy" decoding="async" src="/assets/images/generated/illegal-light/sarris_spectrum-800-91e0e9a7b.png" alt="Candlelight is around 1700 K, incandescent light 2700 K and daylight roughly 5000 to 6000 K." width="991" height="229" /></picture>
 
 <p>CRI is a little tricky (for more, see <a href="/illegal-light">this article</a>). For bulbs that are designed to eliminate certain parts of the spectrum — like Soraa bulbs without blue light — they will have a low CRI as a byproduct of that choice. But, in general, absent some specific reason for CRI to be low, a higher CRI is better. It’s a flawed metric, but it’s the one all the manufacturers use, so unless you’re willing to deep dive into color-rendering alternatives, it’s fine to look at.</p>
 
@@ -16760,7 +16794,7 @@
 <h3 id="light-height">
   
   
-    Light height <a href="#light-height" class="anchor-link"><i class="fas fa-link"></i></a>
+    Light height <a href="#light-height" class="anchor-link" aria-label="Link to Light height"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -16776,7 +16810,7 @@
 <h2 id="in-summary">
   
   
-    In summary <a href="#in-summary" class="anchor-link"><i class="fas fa-link"></i></a>
+    In summary <a href="#in-summary" class="anchor-link" aria-label="Link to In summary"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -16803,7 +16837,7 @@
 <h2 class="no_toc">
   
   
-    Looking for more to read? <a href="#in-summary" class="anchor-link"><i class="fas fa-link"></i></a>
+    Looking for more to read? <a href="#in-summary" class="anchor-link" aria-label="Link to Looking for more to read?"><i class="fas fa-link"></i></a>
   
   
 </h2>
@@ -16840,7 +16874,7 @@
 <h3 class="no_toc" id="or-more-on-light">
   
   
-    Or, more on light: <a href="#or-more-on-light" class="anchor-link"><i class="fas fa-link"></i></a>
+    Or, more on light: <a href="#or-more-on-light" class="anchor-link" aria-label="Link to Or, more on light:"><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -16854,7 +16888,7 @@
 <h3 class="no_toc">
   
   
-    And for even more... <a href="#or-more-on-light" class="anchor-link"><i class="fas fa-link"></i></a>
+    And for even more... <a href="#or-more-on-light" class="anchor-link" aria-label="Link to And for even more..."><i class="fas fa-link"></i></a>
   
   
 </h3>
@@ -16862,7 +16896,7 @@
 <h3>
   
   
-     <a href="#or-more-on-light" class="anchor-link"><i class="fas fa-link"></i></a>
+     <a href="#or-more-on-light" class="anchor-link" aria-label="Link to "><i class="fas fa-link"></i></a>
   
   
 </h3>
